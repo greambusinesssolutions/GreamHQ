@@ -33,7 +33,7 @@ export default function CaseCard({ entry, variant = "grid", dark = false, level 
           <b className={`t-section ${s.big}`}>{result.value}</b>
           <span className={`t-small ${s.resLabel}`}>{result.label}</span>
         </span>
-        {variant === "grid" && <span className={`t-small ${s.more}`}>Read the case <span className="arr-slide">→</span></span>}
+        {variant === "grid" && <span className={`t-small ${s.more}`}>Read the case</span>}
       </span>
     </Link>
   );

@@ -11,7 +11,7 @@
 .owed { width: 90%; background: var(--action); transform-origin: left; }
 .large .bar { height: 22px; }
 .balance { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-2); color: var(--ink-on-dark); font: 600 15px/1 var(--font-sans); }
-.balLabel { font: 500 11.5px/1 var(--font-mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--label-on-dark); }
+.balLabel { font: 500 13px/1 var(--font-sans); color: var(--label-on-dark); }
 .swap { display: inline-grid; }
 .swap > * { grid-area: 1 / 1; }
 .to { opacity: 0; }

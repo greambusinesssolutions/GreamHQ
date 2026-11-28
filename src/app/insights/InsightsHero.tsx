@@ -7,7 +7,7 @@ export default function InsightsHero({ current }: { current?: string }) {
   return (
     <section className={`ledger-grid ${s.hero}`} aria-labelledby="ins-h">
       <div className="wrap">
-        <SectionHeading eyebrow="Insights" heading="Practical thinking for growing businesses." accent="growing businesses." level={1} size="display" id="ins-h" />
+        <SectionHeading heading="Practical thinking for growing businesses." level={1} size="display" id="ins-h" />
         <nav className={s.filters} aria-label="Insight types">
           <Link className={s.filter} href="/insights" aria-current={!current ? "page" : undefined}>All</Link>
           {types.map((t) => (

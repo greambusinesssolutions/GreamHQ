@@ -6,9 +6,7 @@ summary: "Have an idea your market needs? We bring it to life and grow it with y
 seoTitle: "Products, built together · GREAM Business Solutions"
 description: "You bring the idea, the market or the customers. We bring it to life and grow it with you, on terms agreed up front."
 hero:
-  eyebrow: "What we do · Products, built together"
   heading: "Have an idea your market needs? We bring it to life and grow it with you."
-  accent: "grow it with you."
   lede: "You bring the idea, the market or the customers. We design, build, launch and keep improving it, as a long-term partner."
   cta: "Talk to us about your idea"
   secondary: { label: "See partnership models", href: "/partners#ways" }
@@ -18,7 +16,6 @@ stats:
   - { value: "—", label: "Countries" }
   - { value: "1", label: "Team that stays" }
 stages:
-  eyebrow: "Where ideas get stuck"
   heading: "Most good ideas never reach the people who need them."
   items:
     - { label: "Stage 1", title: "An idea", text: "You know the problem, and who has it." }
@@ -27,9 +24,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "A product that grows", text: "Improved every month, with a team that stays.", ours: true }
 rows:
   id: "how"
-  eyebrow: "What each side brings"
   heading: "A partnership, not a project."
-  accent: "not a project."
   items:
     - { title: "You bring the idea", text: "The problem, the market and the people who have it.", approves: "What the product is for" }
     - { title: "We build it", text: "Design, build and testing, so it works from day one.", approves: "Each release" }
@@ -37,7 +32,6 @@ rows:
     - { title: "We keep growing it", text: "New features, support and improvement, month after month.", approves: "What comes next" }
     - { title: "We share the upside", text: "Revenue or equity, agreed per product before work begins.", approves: "The terms, in writing" }
 steps:
-  eyebrow: "How it works"
   heading: "From idea to a product people pay for."
   items:
     - { label: "01 · Talk", text: "A short call about the idea and who it's for.", gets: "You get: an honest view of whether it's worth building" }
@@ -67,7 +61,6 @@ pricing:
 faqs: ["product-with-us", "ownership", "time-zones"]
 cta:
   heading: "Build what comes next with us."
-  accent: "with us."
   button: "Become a partner"
   href: "/partners#apply"
 ---

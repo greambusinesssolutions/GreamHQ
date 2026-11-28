@@ -26,7 +26,7 @@ export default function MobileBar() {
   }, [path]);
   return (
     <Link className={`${s.bar} ${hidden ? s.hidden : ""} btn btn-primary`} href={bookHref} aria-hidden={hidden || undefined} tabIndex={hidden ? -1 : undefined}>
-      Book a free business check <span className="arr" aria-hidden="true">→</span>
+      Book a free business check
     </Link>
   );
 }

@@ -7,7 +7,7 @@ import Logo from "./Logo";
 import { nav, bookHref } from "@/data/nav";
 import s from "./Header.module.css";
 
-// Phone menu: under 1000px a "Menu" button opens a full-width panel of large serif links.
+// Phone menu: under 1000px a hamburger button (it turns into a cross when open) opens a full-width panel of large serif links.
 const mobileLinks = [{ href: "/", label: "Home", match: "" }, ...nav];
 
 export default function Header() {
@@ -44,8 +44,10 @@ export default function Header() {
           ))}
         </nav>
         <div className={s.actions}>
-          <button ref={btn} className={s.menuBtn} type="button" aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen((o) => !o)}>
-            Menu
+          <button ref={btn} className={s.menuBtn} type="button" aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Menu"} onClick={() => setOpen((o) => !o)}>
+            <svg className={s.burger} width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false">
+              <path d="M3 6h16" /><path d="M3 11h16" /><path d="M3 16h16" />
+            </svg>
           </button>
           <Link className={`btn btn-ink btn-sm ${s.cta}`} href={bookHref}>
             <span className={s.long}>Book a free business check</span>

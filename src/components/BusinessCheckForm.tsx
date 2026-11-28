@@ -184,7 +184,7 @@ export default function BusinessCheckForm({ endpoint, email, bookingUrl }: { end
             <div className={s.btns}>
               {step > 1 && <button type="button" className={s.back} onClick={() => go(step - 1)}>Back</button>}
               <button type="submit" className={`btn ${step === 4 ? "btn-primary" : "btn-ink"}`} disabled={busy}>
-                {busy ? "Sending" : step === 4 ? "Book my free check" : "Continue"} <span className="arr" aria-hidden="true">→</span>
+                {busy ? "Sending" : step === 4 ? "Book my free check" : "Continue"}
               </button>
             </div>
           </div>

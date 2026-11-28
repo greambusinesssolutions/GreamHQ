@@ -46,7 +46,7 @@ export default function About() {
     <>
       <section className={`ledger-grid ${s.hero}`} aria-labelledby="about-h">
         <div className="wrap">
-          <SectionHeading eyebrow="About us" heading="We build what businesses run on." accent="run on." level={1} size="display" id="about-h" />
+          <SectionHeading heading="We build what businesses run on." level={1} size="display" id="about-h" />
           <p className={`t-lede ${s.lede}`}>
             GREAM Business Solutions helps businesses around the world stop losing customers, get paid on time and see how they are really doing, through products, solutions and long-term partnerships.
           </p>
@@ -56,7 +56,7 @@ export default function About() {
 
       <section className="section" aria-labelledby="why-h">
         <div className="wrap cols-2">
-          <SectionHeading eyebrow="Why we exist" heading="Built from real business problems." accent="business problems." id="why-h" />
+          <SectionHeading heading="Built from real business problems." id="why-h" />
           <div className={`t-lede ${s.story}`}>
             <p>Across every market we work in, we saw the same thing. Customers lost between the first message and the payment. Teams chasing information instead of serving people. Owners unable to see how their business was really doing.</p>
             <p>So we focus on fixing exactly that, with products you can start using this week, solutions set up around how you work, and partners who stay for the long run.</p>
@@ -66,8 +66,7 @@ export default function About() {
 
       <section className="section dark ledger-grid" aria-labelledby="going-h">
         <div className="wrap">
-          <p className="eyebrow">Where we&apos;re going</p>
-          <h2 className="t-display" id="going-h">Every ambitious business, in any market, running as well as <em>the best in the world.</em></h2>
+          <h2 className="t-display" id="going-h">Every ambitious business, in any market, running as well as the best in the world.</h2>
           <div className={s.directions}>
             {directions.map((d, i) => (
               <article key={d.label} className={i === 0 ? s.first : undefined}>
@@ -82,14 +81,14 @@ export default function About() {
 
       <section className="section" aria-labelledby="count-h">
         <div className="wrap">
-          <SectionHeading eyebrow="What you can count on" heading="Five promises, every time." accent="every time." id="count-h" className="head-block" />
+          <SectionHeading heading="Five promises, every time." id="count-h" className="head-block" />
           <IndexRows rows={promises} />
         </div>
       </section>
 
       <section className="section ground-sage" aria-labelledby="choose-h">
         <div className="wrap">
-          <SectionHeading eyebrow="Why businesses choose us" heading="More than a supplier." accent="supplier." id="choose-h" className="head-block" />
+          <SectionHeading heading="More than a supplier." id="choose-h" className="head-block" />
           <div className={s.scroll}>
             <table className={`t-body ${s.table}`}>
               <caption className="sr-only">How GREAM Business Solutions differs from a typical supplier</caption>
@@ -117,7 +116,7 @@ export default function About() {
       <section className="section" aria-labelledby="team-h">
         <div className="wrap">
           <div className={`head-split ${s.teamHead}`}>
-            <SectionHeading eyebrow="The team" heading="The people behind the work." accent="the work." id="team-h" />
+            <SectionHeading heading="The people behind the work." id="team-h" />
             <p className="t-lede">A focused team that works across time zones and uses the best tools available, including AI, to move faster without cutting corners. You speak directly to the people doing the work.</p>
           </div>
           <IndexRows rows={team} />
@@ -129,12 +128,12 @@ export default function About() {
           <Link className={`lift ${s.linkCard}`} href="/partners">
             <span className="t-label">Partners</span>
             <span className="t-section">Build products and grow with us</span>
-            <span className={s.linkGo}>Become a partner <span className="arr-slide">→</span></span>
+            <span className={s.linkGo}>Become a partner</span>
           </Link>
         </div>
       </section>
 
-      <DarkCta heading="Build what comes next with us." accent="with us." />
+      <DarkCta heading="Build what comes next with us." />
     </>
   );
 }

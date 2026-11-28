@@ -82,7 +82,7 @@ export default function RiskCalculator() {
           <b>{missed.toLocaleString("en-GB")}</b> of your {enquiries.toLocaleString("en-GB")} enquiries a month get no reply. At {money(cur, sale)} each, that&apos;s {money(cur, risk)} that could be walking away every month.
         </p>
         <p className={`t-caption ${s.note}`}>A rough estimate, assuming each unanswered enquiry would have bought once. On the free check we work out your real number together.</p>
-        <Link className="btn btn-primary" href={bookHref}>Find out your real number <span className="arr" aria-hidden="true">→</span></Link>
+        <Link className="btn btn-primary" href={bookHref}>Find out your real number</Link>
       </div>
     </div>
   );

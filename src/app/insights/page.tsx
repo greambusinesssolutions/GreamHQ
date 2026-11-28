@@ -27,7 +27,7 @@ export default function Insights() {
               <span className={`t-label ${s.featureKind}`}>Featured {featured.data.type.toLowerCase()} · {featured.minutes} min read</span>
               <span className="t-section">{featured.data.title}</span>
               <span className="t-body muted">{featured.data.summary}</span>
-              <span className={s.featureGo}>Read the {featured.data.type.toLowerCase()} →</span>
+              <span className={s.featureGo}>Read the {featured.data.type.toLowerCase()}</span>
             </Link>
             <div className={s.list}>
               {side.map((x) => (

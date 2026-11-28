@@ -46,6 +46,7 @@ a {
 }
 a:hover {
   color: var(--green);
+  text-decoration-thickness: 2px;
 }
 .dark :where(a:not(.btn)) {
   color: var(--accent-on-dark);
@@ -147,10 +148,9 @@ textarea {
 .t-caption {
   font: 400 13.5px / 1.45 var(--font-sans);
 }
+/* Small labels: sentence case in the sans, so they read as words, not chrome. */
 .t-label {
-  font: 500 11.5px / 1.3 var(--font-mono);
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font: 500 13px / 1.35 var(--font-sans);
   color: var(--text-muted);
 }
 @container page (max-width: 760px) {
@@ -160,11 +160,8 @@ textarea {
   }
 }
 :where(.t-display, .t-section, .t-title) em {
-  font-style: italic;
-  color: var(--accent-text);
-}
-.dark :where(.t-display, .t-section, .t-title) em {
-  color: var(--accent-on-dark);
+  font-style: inherit;
+  color: inherit;
 }
 .muted {
   color: var(--text);
@@ -177,26 +174,6 @@ textarea {
   color: var(--label-on-dark);
 }
 
-/* ---------- Eyebrow: short rule before an uppercase mono label ---------- */
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: var(--space-6);
-  font: 500 12px / 1.3 var(--font-mono);
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--accent-text);
-}
-.eyebrow::before {
-  content: "";
-  flex: 0 0 32px;
-  height: 1px;
-  background: currentColor;
-}
-.dark .eyebrow {
-  color: var(--accent-on-dark);
-}
 
 /* ---------- Sections and grounds ---------- */
 .section {
@@ -360,7 +337,7 @@ textarea {
 .text-page h2 { font: 400 clamp(28px, 2.4cqi, 34px) / 1.15 var(--font-display); margin-top: var(--space-8); }
 .text-page table { width: 100%; border-collapse: collapse; border-top: 2px solid var(--line-strong); font-size: 15px; }
 .text-page th, .text-page td { text-align: left; vertical-align: top; padding: var(--space-3) var(--space-3) var(--space-3) 0; border-bottom: 1px solid var(--line); }
-.text-page th { font: 500 11.5px/1.3 var(--font-mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--text-muted); }
+.text-page th { font: 500 13px/1.35 var(--font-sans); color: var(--text-muted); }
 .text-page ul { padding-left: 20px; }
 .text-page li + li { margin-top: var(--space-2); }
 @container page (max-width: 760px) { .text-page table { display: block; overflow-x: auto; } }
@@ -378,18 +355,7 @@ textarea {
 main h1 { animation: riseIn 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 main h1 ~ *, main :has(> h1) ~ * { animation: riseIn 0.9s 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
-/* Sections after the hero fade and rise in as they scroll into view. */
-@supports (animation-timeline: view()) {
-  main section:not(:first-of-type) > .wrap > :not(h2, .eyebrow, :has(h2)),
-  main section:not(:first-of-type) > .wrap > div > :not(h2, .eyebrow, :has(h2)) {
-    animation: rev linear both;
-    animation-timeline: view();
-    animation-range: entry 0% cover 22%;
-  }
-}
-/* Fallback for browsers without scroll-driven animations (see components/Reveal.tsx). */
-.reveal-js main section:not(:first-of-type) > .wrap > :not(h2, .eyebrow, :has(h2)):not(.revealed) { opacity: 0; transform: translateY(36px); }
-.reveal-js main section:not(:first-of-type) > .wrap > :not(h2, :has(h2)) { transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+/* Sections after the hero render as they are: no scroll fade-ins. */
 
 /* Links, buttons and cards press in slightly when tapped. */
 a, button, summary { transition: transform 0.15s ease, background-color 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.25s; }
@@ -406,26 +372,22 @@ a:active, button:active, summary:active { transform: scale(0.97); }
 
 
 
-/* Section headings reveal line by line (words grouped into lines by components/Reveal.tsx). */
-.split-heading .w { display: inline-block; opacity: 0; transform: translateY(0.5em); transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: calc(var(--l, 0) * 110ms); }
-.split-heading.shown .w { opacity: 1; transform: none; }
 
 /* A faint ledger grid drifts slowly behind each page's hero. */
 @keyframes drift { to { transform: translateX(110px); } }
 main > section:first-of-type.ledger-grid { position: relative; isolation: isolate; overflow: hidden; background-image: none; }
-main > section:first-of-type.ledger-grid::before { content: ""; position: absolute; inset: 0 0 0 -110px; z-index: -1; pointer-events: none; background-image: repeating-linear-gradient(90deg, rgba(13, 43, 35, 0.05) 0 1px, transparent 1px 110px); animation: drift 60s linear infinite; }
+main > section:first-of-type.ledger-grid::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: repeating-linear-gradient(90deg, rgba(13, 43, 35, 0.05) 0 1px, transparent 1px 110px); }
 
 /* Hover and touch: cards lift with a soft shadow; arrows slide 4px. */
 @media (hover: hover) {
-  .lift { transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s, border-color 0.2s, background-color 0.2s; }
-  .lift:hover { transform: translateY(-4px); box-shadow: 0 22px 40px -28px rgba(13, 43, 35, 0.45); }
-  .lift:hover .arr-slide, a:hover > .arr-slide { transform: translateX(4px); }
+  /* Clickable cards answer the pointer: the border darkens and the card's title underlines. */
+  .lift { transition: border-color 0.2s, background-color 0.2s; }
+  .lift:hover { border-color: var(--line-strong); }
+  .lift :is(h2, h3, h4) { text-decoration: underline transparent 1px; text-underline-offset: 6px; transition: text-decoration-color 0.2s; }
+  .lift:hover :is(h2, h3, h4) { text-decoration-color: currentColor; }
 }
-.arr-slide { display: inline-block; transition: transform 0.2s; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal-js main section > .wrap > * { opacity: 1 !important; transform: none !important; }
-  .split-heading .w { opacity: 1 !important; transform: none !important; }
   .lift:hover { transform: none; }
 }

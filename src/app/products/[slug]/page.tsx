@@ -37,7 +37,7 @@ export default async function ProductPage({ params }: Params) {
             <p className="t-body"><span className="t-label">Status</span><br />{p.status}</p>
           </div>
           <div className={`actions ${s.detailActions}`}>
-            <Link className="btn btn-ink" href={bookHref}>{p.cta} <span className="arr" aria-hidden="true">→</span></Link>
+            <Link className="btn btn-ink" href={bookHref}>{p.cta}</Link>
             <Link className="btn btn-line" href="/products">All products</Link>
           </div>
         </div>
@@ -45,7 +45,7 @@ export default async function ProductPage({ params }: Params) {
       <section className="section" aria-label={`About ${p.name}`}>
         <div className="wrap"><div className={`t-lede ${s.prose}`} dangerouslySetInnerHTML={{ __html: html }} /></div>
       </section>
-      <DarkCta heading={`Not sure ${p.name} is the right fit?`} accent="the right fit?" text="Book a free 20-minute business check. We'll tell you honestly what will make the biggest difference." />
+      <DarkCta heading={`Not sure ${p.name} is the right fit?`} text="Book a free 20-minute business check. We'll tell you honestly what will make the biggest difference." />
     </>
   );
 }

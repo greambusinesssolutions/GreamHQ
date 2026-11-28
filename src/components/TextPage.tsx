@@ -7,7 +7,7 @@ export default function TextPage({ slug }: { slug: string }) {
   return (
     <section className="section ledger-grid" aria-labelledby="tp-h">
       <div className="wrap stack">
-        <SectionHeading eyebrow="Legal" heading={data.title} level={1} size="display" id="tp-h" />
+        <SectionHeading heading={data.title} level={1} size="display" id="tp-h" />
         <div className="t-body text-page" dangerouslySetInnerHTML={{ __html: html }} />
       </div>
     </section>

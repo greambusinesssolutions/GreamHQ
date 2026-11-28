@@ -22,7 +22,7 @@ export default function Work() {
     <>
       <section className={`ledger-grid ${s.hero}`} aria-labelledby="work-h">
         <div className="wrap">
-          <SectionHeading eyebrow="Work" heading="Real results, around the world." accent="around the world." level={1} size="display" id="work-h" />
+          <SectionHeading heading="Real results, around the world." level={1} size="display" id="work-h" />
           <p className={`t-lede ${s.lede}`}>What we built, who for, and what changed.</p>
           <NumberStrip items={stats} className={s.strip} />
         </div>
@@ -35,7 +35,7 @@ export default function Work() {
           </ShowMore>
         </div>
       </section>
-      <DarkCta heading="Want results like these in your business?" accent="your business?" />
+      <DarkCta heading="Want results like these in your business?" />
     </>
   );
 }

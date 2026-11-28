@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
-import Accent from "@/components/Accent";
 import NumberStrip from "@/components/NumberStrip";
 import IndexRows from "@/components/IndexRows";
 import Faq from "@/components/Faq";
@@ -36,11 +35,10 @@ export default async function ServicePage({ params }: Params) {
         <div className="wrap">
           <div className={`${s.heroGrid} ${h.example ? "" : s.heroSolo}`}>
             <div>
-              <p className="eyebrow">{h.eyebrow}</p>
-              <h1 className="t-display" id="svc-h"><Accent text={h.heading} accent={h.accent} /></h1>
+              <h1 className="t-display" id="svc-h">{h.heading}</h1>
               <p className={`t-lede ${s.lede}`}>{h.lede}</p>
               <div className={`actions ${s.actions}`}>
-                <Link className="btn btn-primary" href={bookHref}>{h.cta} <span className="arr" aria-hidden="true">→</span></Link>
+                <Link className="btn btn-primary" href={bookHref}>{h.cta}</Link>
                 {h.secondary && <Link className="btn btn-line" href={h.secondary.href}>{h.secondary.label}</Link>}
               </div>
               {h.proof && <p className={`t-label ${s.proof}`}>{h.proof}</p>}
@@ -64,7 +62,7 @@ export default async function ServicePage({ params }: Params) {
       {d.stages && (
         <section className="section ground-sage" aria-labelledby="stages-h">
           <div className="wrap">
-            <SectionHeading eyebrow={d.stages.eyebrow} heading={d.stages.heading} id="stages-h" className="head-block" />
+            <SectionHeading heading={d.stages.heading} id="stages-h" className="head-block" />
             <div className={s.stages}>
               {d.stages.items.map((x) => (
                 <div key={x.label} className={`${s.stage} ${x.ours ? s.ours : ""}`}>
@@ -81,7 +79,7 @@ export default async function ServicePage({ params }: Params) {
       {d.rows && (
         <section className="section" id={d.rows.id} aria-labelledby="rows-h">
           <div className="wrap">
-            <SectionHeading eyebrow={d.rows.eyebrow} heading={d.rows.heading} accent={d.rows.accent} id="rows-h" className="head-block" />
+            <SectionHeading heading={d.rows.heading} id="rows-h" className="head-block" />
             <IndexRows rows={d.rows.items.map((r) => ({ title: r.title, text: r.text, aside: r.approves ? { label: "A person approves", text: r.approves } : undefined }))} />
           </div>
         </section>
@@ -90,7 +88,7 @@ export default async function ServicePage({ params }: Params) {
       {d.steps && (
         <section className="section dark" aria-labelledby="steps-h">
           <div className="wrap">
-            <SectionHeading eyebrow={d.steps.eyebrow} heading={d.steps.heading} id="steps-h" className="head-block" />
+            <SectionHeading heading={d.steps.heading} id="steps-h" className="head-block" />
             <ol className={s.steps}>
               {d.steps.items.map((x) => (
                 <li key={x.label} className={s.step}>
@@ -107,7 +105,7 @@ export default async function ServicePage({ params }: Params) {
       {d.shortAnswer && (
         <section className="section" aria-labelledby="answer-h">
           <div className="wrap cols-2">
-            <SectionHeading eyebrow="The short answer" heading={d.shortAnswer.heading} id="answer-h" />
+            <SectionHeading heading={d.shortAnswer.heading} id="answer-h" />
             <div>
               <p className="t-lede">{d.shortAnswer.text}</p>
               {d.shortAnswer.checks.length > 0 && (
@@ -130,7 +128,7 @@ export default async function ServicePage({ params }: Params) {
                 <p className="t-label">Client story · {story.data.industry} · {story.data.region}</p>
                 <h2 className="t-title">{d.storyCard?.title ?? story.data.title}</h2>
                 <p className="t-small muted">{d.storyCard?.text ?? <><b>{story.data.result.value}</b> {story.data.result.label}</>}</p>
-                <Link className={`t-small ${s.storyLink}`} href={`/work/${story.slug}`}>Read the case →</Link>
+                <Link className={`t-small ${s.storyLink}`} href={`/work/${story.slug}`}>Read the case</Link>
               </article>
             )}
             {d.questions && (
@@ -147,7 +145,7 @@ export default async function ServicePage({ params }: Params) {
         <section className="section tight-top" aria-labelledby="price-h">
           <div className="wrap cols-2">
             <div>
-              <SectionHeading eyebrow={d.pricing ? "Pricing and timeline" : "Questions"} heading={d.pricing?.heading ?? "Questions buyers ask us."} id="price-h" />
+              <SectionHeading heading={d.pricing?.heading ?? "Questions buyers ask us."} id="price-h" />
               {d.pricing && <p className={`t-lede ${s.pricingText}`}>{d.pricing.text}</p>}
             </div>
             {faqs.length > 0 && <Faq items={faqs} />}
@@ -155,7 +153,7 @@ export default async function ServicePage({ params }: Params) {
         </section>
       )}
 
-      <DarkCta id="contact" heading={d.cta.heading} accent={d.cta.accent} text={d.cta.text} button={d.cta.button} href={d.cta.href} />
+      <DarkCta id="contact" heading={d.cta.heading} text={d.cta.text} button={d.cta.button} href={d.cta.href} />
     </>
   );
 }

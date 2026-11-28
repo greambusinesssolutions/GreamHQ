@@ -6,9 +6,7 @@ summary: "When nothing off the shelf fits, we make it fit your business, and kee
 seoTitle: "Custom software · GREAM Business Solutions"
 description: "When nothing off the shelf fits how your business works, we build the tool that does, and keep it running."
 hero:
-  eyebrow: "What we do · Custom software"
   heading: "When nothing off the shelf fits, we make it fit your business."
-  accent: "we make it fit your business."
   lede: "Built around how you work, and kept running after launch."
   cta: "Book a free business check"
   secondary: { label: "See our work", href: "/work" }
@@ -18,7 +16,6 @@ stats:
   - { value: "—", label: "Enquiries from the website" }
   - { value: "100%", label: "Yours to keep" }
 stages:
-  eyebrow: "Where businesses are"
   heading: "Most businesses bend their work around their tools."
   items:
     - { label: "Stage 1", title: "Workarounds", text: "Spreadsheets and copy-paste fill the gaps." }
@@ -27,9 +24,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "It keeps improving", text: "Changes as your business grows.", ours: true }
 rows:
   id: "build"
-  eyebrow: "What we build"
   heading: "Tools your team actually wants to use."
-  accent: "actually wants to use."
   items:
     - { title: "Quoting and pricing tools", text: "Quotes in hours, not days, with your prices and rules built in.", approves: "Prices and discounts" }
     - { title: "Client onboarding", text: "New clients set up in a day, without chasing forms and documents.", approves: "What you ask for" }
@@ -37,7 +32,6 @@ rows:
     - { title: "Customer portals", text: "Ordering, booking and account pages that carry your brand.", approves: "What customers can see" }
     - { title: "Reports and dashboards", text: "One trusted view across sales, operations and finance.", approves: "What goes in them" }
 steps:
-  eyebrow: "How it works"
   heading: "Built around how you work, then kept working."
   items:
     - { label: "01 · Business check", text: "We learn how the work really gets done today.", gets: "You get: what's worth building" }
@@ -68,6 +62,5 @@ pricing:
 faqs: ["ownership", "existing-tools", "cost", "time-zones"]
 cta:
   heading: "Tell us what doesn't fit."
-  accent: "doesn't fit."
   button: "Book a free business check"
 ---

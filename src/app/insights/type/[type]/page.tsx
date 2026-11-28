@@ -36,7 +36,7 @@ export default async function InsightType({ params }: Params) {
               ))}
             </div>
           ) : (
-            <p className={`t-lede ${s.empty}`}>Nothing here yet. <Link href="/insights">See all insights →</Link></p>
+            <p className={`t-lede ${s.empty}`}>Nothing here yet. <Link href="/insights">See all insights</Link></p>
           )}
         </div>
       </section>
