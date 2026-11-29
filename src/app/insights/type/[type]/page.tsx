@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import InsightsHero from "../../InsightsHero";
-import Subscribe from "../../Subscribe";
 import { getInsights } from "@/lib/content";
 import { types } from "../../types";
 import { pageMeta } from "@/lib/seo";
@@ -36,11 +35,10 @@ export default async function InsightType({ params }: Params) {
               ))}
             </div>
           ) : (
-            <p className={`t-lede ${s.empty}`}>Nothing here yet. <Link href="/insights">See all insights →</Link></p>
+            <p className={`t-lede ${s.empty}`}>Nothing here yet. <Link href="/insights">See all insights</Link></p>
           )}
         </div>
       </section>
-      <Subscribe />
     </>
   );
 }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CaseCard from "@/components/CaseCard";
 import Quote from "@/components/Quote";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import { bySlug, getWork } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import s from "../work.module.css";
@@ -28,7 +28,7 @@ export default async function CasePage({ params }: Params) {
     <>
       <section className={`ledger-grid ${s.hero}`} aria-labelledby="case-h">
         <div className="wrap">
-          <SectionHeading eyebrow={`Work · ${c.service}`} heading={c.title} level={1} size="display" id="case-h" />
+          <SectionHeading heading={c.title} level={1} size="display" id="case-h" />
           <dl className={s.facts}>
             {[["Client", c.client], ["Industry", c.industry], ["Region", c.region], ["What we did", c.service]].map(([k, v]) => (
               <div className={s.fact} key={k}><dt className="t-label">{k}</dt><dd className="t-body">{v}</dd></div>
@@ -57,14 +57,14 @@ export default async function CasePage({ params }: Params) {
         </section>
       )}
 
-      <section className="section" aria-labelledby="rel-h">
+      <section className="section ground-paper" aria-labelledby="rel-h">
         <div className="wrap">
-          <SectionHeading eyebrow="Related work" heading="More results like this." accent="like this." id="rel-h" className="head-block" />
+          <SectionHeading heading="More results like this." id="rel-h" className="head-block" />
           <div className={s.related}>{related.map((w) => <CaseCard key={w.slug} entry={w} variant="grid" />)}</div>
         </div>
       </section>
 
-      <DarkCta heading="Want results like these in your business?" accent="your business?" />
+      <ClosingCta heading="Want results like these in your business?" />
     </>
   );
 }

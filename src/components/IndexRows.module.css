@@ -2,6 +2,9 @@
 .row { display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-8); align-items: center; padding: var(--space-8) 0; border-bottom: 1px solid var(--line); color: var(--green); text-decoration: none; transition: background-color 0.3s; }
 .withAside .row { grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 0.8fr); }
 .linked .row { grid-template-columns: 80px minmax(0, 1.1fr) minmax(0, 1fr) 56px; }
+.plain .row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.plain.withAside .row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 0.8fr); }
+.plain.linked .row { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 56px; }
 .row:hover { background: var(--mist-deep); color: var(--green); }
 .title { display: block; line-height: 1.05; font-size: clamp(40px, 3.4cqi, 44px); }
 .large .title { font-size: clamp(40px, 4cqi, 52px); line-height: 1; }
@@ -11,6 +14,6 @@
 .go { font-size: 28px; color: var(--accent-text); transition: transform 0.2s; }
 .row:hover .go { transform: translateX(4px); }
 @container page (max-width: 1000px) {
-  .row, .withAside .row, .linked .row { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); padding: var(--space-6) 0; }
+  .row, .withAside .row, .linked .row, .plain .row, .plain.withAside .row, .plain.linked .row { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); padding: var(--space-6) 0; }
   .go { display: none; }
 }

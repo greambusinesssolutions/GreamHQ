@@ -1,20 +1,19 @@
 import Link from "next/link";
-import Accent from "./Accent";
 import s from "./IndexRows.module.css";
 
-export type IndexRow = { title: string; accent?: string; text: string; meta?: string; aside?: { label: string; text: string }; href?: string };
+export type IndexRow = { title: string; text: string; meta?: string; aside?: { label: string; text: string }; href?: string };
 
-/** Numbered index rows that highlight on hover. Rows with an href are links. */
-export default function IndexRows({ rows, size = "medium" }: { rows: IndexRow[]; size?: "large" | "medium" }) {
-  const cls = [s.rows, size === "large" && s.large, rows.some((r) => r.aside) && s.withAside, rows.some((r) => r.href) && s.linked].filter(Boolean).join(" ");
+/** Index rows (numbered only when the content is a sequence) that highlight on hover. Rows with an href are links. */
+export default function IndexRows({ rows, size = "medium", numbered = false }: { rows: IndexRow[]; size?: "large" | "medium"; numbered?: boolean }) {
+  const cls = [s.rows, size === "large" && s.large, rows.some((r) => r.aside) && s.withAside, rows.some((r) => r.href) && s.linked, !numbered && s.plain].filter(Boolean).join(" ");
   return (
     <ol className={cls}>
       {rows.map((r, i) => {
         const inner = (
           <>
-            <span className="t-label">{String(i + 1).padStart(2, "0")}</span>
+            {numbered && <span className="t-label">{String(i + 1).padStart(2, "0")}</span>}
             <span>
-              <span className={`t-section ${s.title}`}><Accent text={r.title} accent={r.accent} /></span>
+              <span className={`t-section ${s.title}`}>{r.title}</span>
               {r.meta && <span className={`t-label ${s.meta}`}>{r.meta}</span>}
             </span>
             <span className={`t-small ${s.text}`}>{r.text}</span>

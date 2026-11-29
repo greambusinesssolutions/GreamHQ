@@ -33,7 +33,7 @@ export default function PartnerForm() {
         <input type="checkbox" name="consent" required />
         <span>I agree to GREAM Business Solutions <a href="/privacy">using these details</a> to respond to my application.</span>
       </label>
-      <button className="btn btn-ink" type="submit">Send application <span className="arr" aria-hidden="true">→</span></button>
+      <button className="btn btn-ink" type="submit">Send application</button>
     </SimpleForm>
   );
 }

@@ -6,9 +6,7 @@ summary: "Know who asked, what happens next and who has paid, all in one place, 
 seoTitle: "Business systems · GREAM Business Solutions"
 description: "Every enquiry, follow-up, order and payment in one place, so you always know who asked, what happens next and who has paid."
 hero:
-  eyebrow: "What we do · Business systems"
   heading: "Know who asked, what happens next and who has paid."
-  accent: "who has paid."
   lede: "Every enquiry, order and payment in one place, with numbers you can trust."
   cta: "Book a free business check"
   secondary: { label: "See our work", href: "/work" }
@@ -18,7 +16,6 @@ stats:
   - { value: "—", label: "Unpaid stays since launch" }
   - { value: "100%", label: "Yours to keep" }
 stages:
-  eyebrow: "Where businesses are"
   heading: "Most businesses are stuck at the first two stages."
   items:
     - { label: "Stage 1", title: "Chats and spreadsheets", text: "Work lives in people's phones and memory." }
@@ -27,9 +24,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "Routine work handled for you", text: "Your team spends its time on customers.", ours: true }
 rows:
   id: "included"
-  eyebrow: "What you get"
   heading: "Everything between the first message and the money in the bank."
-  accent: "the money in the bank."
   items:
     - { title: "Every enquiry in one place", text: "WhatsApp, Instagram, email, phone and website enquiries land in one list, with nothing to copy across.", approves: "Who handles each one" }
     - { title: "Follow-ups that happen on time", text: "The right person is reminded at the right time, so interested customers don't go quiet.", approves: "When and how often" }
@@ -37,13 +32,14 @@ rows:
     - { title: "Who has paid, at a glance", text: "Paid, part paid and overdue, for every customer, without scrolling through screenshots.", approves: "Anything that doesn't match" }
     - { title: "Your numbers, without asking anyone", text: "Sales, income and what you're owed, whenever you need them.", approves: "What goes in your reports" }
 steps:
-  eyebrow: "How it works"
   heading: "From scattered chats to one clear system."
   items:
-    - { label: "01 · Business check", text: "We look at how enquiries, orders and payments run today.", gets: "You get: where customers and money slip" }
-    - { label: "02 · Design", text: "We agree what will change, in writing, before anything is built.", gets: "You get: a fixed price and timeline" }
-    - { label: "03 · Build and train", text: "We set it up around how you work and train your team.", gets: "You get: a system your team uses" }
-    - { label: "04 · Keep it working", text: "Support and improvement after launch.", gets: "You get: a system that keeps up as you grow" }
+    - { text: "We look at how enquiries, orders and payments run today.", gets: "You get: one picture of how it all fits together" }
+    - { text: "We mark where enquiries go quiet and payments wait.", gets: "You get: where customers and money slip" }
+    - { text: "We agree what will change, in writing, before anything is built.", gets: "You get: a fixed price and timeline" }
+    - { text: "We set it up around how you work and test it with real orders.", gets: "You get: a system that works from day one" }
+    - { text: "We train your team until it's part of the everyday.", gets: "You get: a system your team uses" }
+    - { text: "Support and improvement after launch.", gets: "You get: a system that keeps up as you grow" }
 shortAnswer:
   heading: "What is a business system, for a business like yours?"
   text: "It's one place where every enquiry, follow-up, order and payment is recorded, so nothing depends on someone's memory or a pile of screenshots. It works with the channels you already use, and shows you at any time who asked, what happens next and who has paid."
@@ -68,6 +64,5 @@ pricing:
 faqs: ["existing-tools", "ownership", "cost", "time-zones"]
 cta:
   heading: "Let's find what's costing you customers."
-  accent: "customers."
   button: "Book a free business check"
 ---

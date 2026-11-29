@@ -2,14 +2,11 @@
 order: 2
 short: "AI agents and automation"
 title: "Reply faster, chase less"
-titleAccent: "chase less"
 summary: "Routine replies, reminders and payment checks handled for you, day and night, with your team approving what matters."
 seoTitle: "AI agents and automation · GREAM Business Solutions"
 description: "Routine replies, follow-ups, payment checks and your daily numbers, handled for you. Your team approves anything that matters."
 hero:
-  eyebrow: "What we do · AI agents and automation"
   heading: "Take the repetitive work off your team, without losing control."
-  accent: "without losing control."
   lede: "Routine replies, follow-ups, payment checks and your daily numbers, handled for you. Your team approves anything that matters."
   cta: "Book a free workflow check"
   secondary: { label: "See the agents", href: "#agents" }
@@ -25,7 +22,6 @@ stats:
   - { value: "—", label: "Manual admin" }
   - { value: "100%", label: "Sensitive replies approved" }
 stages:
-  eyebrow: "Where businesses are"
   heading: "Most businesses are stuck at the first two stages."
   items:
     - { label: "Stage 1", title: "Chats and spreadsheets", text: "Work lives in people's phones and memory." }
@@ -34,9 +30,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "Routine work handled for you", text: "Your team spends its time on customers.", ours: true }
 rows:
   id: "agents"
-  eyebrow: "The agents"
   heading: "Each agent does one job, well."
-  accent: "well."
   items:
     - { title: "Enquiry agent", text: "Replies to WhatsApp, Instagram, email and website enquiries at any hour and logs each one.", approves: "Prices, discounts, anything unusual" }
     - { title: "Follow-up agent", text: "Reminds interested customers at the right time, so nobody goes quiet.", approves: "The message templates" }
@@ -44,13 +38,14 @@ rows:
     - { title: "Daily report agent", text: "Sends the owner a short summary of sales, payments and what's owed.", approves: "What goes in the report" }
     - { title: "Custom agent", text: "Any repeated job with clear rules, built around your process.", approves: "Agreed with you" }
 steps:
-  eyebrow: "How it works"
   heading: "From one job to a working team of agents."
   items:
-    - { label: "01 · Workflow check", text: "We find the work that eats your team's time.", gets: "You get: the jobs worth automating" }
-    - { label: "02 · Pilot", text: "We start with one job, alongside your team.", gets: "You get: one agent live" }
-    - { label: "03 · Measure", text: "We compare before and after.", gets: "You get: the numbers, plainly" }
-    - { label: "04 · Roll out", text: "More agents, with a support plan.", gets: "You get: agents kept working" }
+    - { text: "We learn how your team spends its day.", gets: "You get: a list of the routine jobs" }
+    - { text: "We find the work that eats your team's time.", gets: "You get: the jobs worth automating" }
+    - { text: "One job first: what the agent does and what a person approves.", gets: "You get: the rules, agreed in writing" }
+    - { text: "We build one agent and run it alongside your team.", gets: "You get: one agent live" }
+    - { text: "Your team learns to check its work, and we compare before and after.", gets: "You get: the numbers, plainly" }
+    - { text: "More agents, with a support plan.", gets: "You get: agents kept working" }
 shortAnswer:
   heading: "What is an AI agent, for a business like yours?"
   text: "An AI agent takes one routine job off your team, like answering a common question or checking that a payment arrived. It works in the channels you already use, and hands anything unusual to a person. Start with the job that's frequent, rule-based and costly when it's missed."
@@ -77,7 +72,6 @@ pricing:
 faqs: ["agent-alone", "existing-tools", "agent-ownership", "time-zones"]
 cta:
   heading: "Find the first job worth automating."
-  accent: "automating."
   text: "A free 20-minute workflow check. We'll tell you honestly if an agent is worth it."
   button: "Book a free workflow check"
 ---

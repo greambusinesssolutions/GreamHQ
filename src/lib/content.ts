@@ -17,14 +17,11 @@ const serviceSchema = z.object({
   order: z.number(),
   short: z.string(),
   title: z.string(),
-  titleAccent: z.string().optional(),
   summary: z.string(),
   seoTitle: z.string(),
   description: z.string(),
   hero: z.object({
-    eyebrow: z.string(),
     heading: z.string(),
-    accent: z.string().optional(),
     lede: z.string(),
     cta: z.string().default("Book a free business check"),
     secondary: z.object({ label: z.string(), href: z.string() }).optional(),
@@ -34,7 +31,6 @@ const serviceSchema = z.object({
   stats: z.array(stat).optional(),
   stages: z
     .object({
-      eyebrow: z.string(),
       heading: z.string(),
       items: z.array(z.object({ label: z.string(), title: z.string(), text: z.string(), ours: z.boolean().default(false) })),
     })
@@ -42,20 +38,18 @@ const serviceSchema = z.object({
   rows: z
     .object({
       id: z.string().default("detail"),
-      eyebrow: z.string(),
       heading: z.string(),
-      accent: z.string().optional(),
       items: z.array(z.object({ title: z.string(), text: z.string(), approves: z.string().optional() })),
     })
     .optional(),
-  steps: z.object({ eyebrow: z.string(), heading: z.string(), items: z.array(z.object({ label: z.string(), text: z.string(), gets: z.string() })) }).optional(),
+  steps: z.object({ heading: z.string(), items: z.array(z.object({ text: z.string(), gets: z.string() })).length(6) }).optional(), // one line per step of the six in data/steps.ts
   shortAnswer: z.object({ heading: z.string(), text: z.string(), checks: z.array(z.object({ label: z.string(), text: z.string() })).default([]) }).optional(),
   story: z.string().optional(), // slug of a case study in content/work
   storyCard: z.object({ title: z.string().optional(), text: z.string().optional() }).optional(),
   questions: z.object({ heading: z.string(), items: z.array(z.string()) }).optional(),
   pricing: z.object({ heading: z.string(), text: z.string() }).optional(),
   faqs: z.array(z.string()).default([]),
-  cta: z.object({ heading: z.string(), accent: z.string().optional(), text: z.string().optional(), button: z.string(), href: z.string().optional() }),
+  cta: z.object({ heading: z.string(), text: z.string().optional(), button: z.string(), href: z.string().optional() }),
 });
 
 const workSchema = z.object({

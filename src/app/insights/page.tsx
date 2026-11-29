@@ -1,6 +1,5 @@
 import Link from "next/link";
 import InsightsHero from "./InsightsHero";
-import Subscribe from "./Subscribe";
 import { getInsights } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import s from "./insights.module.css";
@@ -27,7 +26,7 @@ export default function Insights() {
               <span className={`t-label ${s.featureKind}`}>Featured {featured.data.type.toLowerCase()} · {featured.minutes} min read</span>
               <span className="t-section">{featured.data.title}</span>
               <span className="t-body muted">{featured.data.summary}</span>
-              <span className={s.featureGo}>Read the {featured.data.type.toLowerCase()} →</span>
+              <span className={s.featureGo}>Read the {featured.data.type.toLowerCase()}</span>
             </Link>
             <div className={s.list}>
               {side.map((x) => (
@@ -55,7 +54,6 @@ export default function Insights() {
           </div>
         </section>
       )}
-      <Subscribe />
     </>
   );
 }

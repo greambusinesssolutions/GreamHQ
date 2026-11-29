@@ -47,7 +47,7 @@ export default function Footer() {
           <div>
             <p className={`t-label ${s.h}`}>Newsletter</p>
             <p className={`t-small muted ${s.intro}`}>One useful idea, once a month.</p>
-            <NewsletterForm id="footer-nl" button="Subscribe →" />
+            <NewsletterForm id="footer-nl" button="Subscribe" />
           </div>
         </div>
         <div className={`t-caption ${s.base}`}>

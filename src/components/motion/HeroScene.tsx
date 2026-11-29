@@ -19,7 +19,8 @@ export default function HeroScene({ copy }: { copy: SceneCopy }) {
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { amount: 0.3 });
   const reduce = useReducedMotion();
-  const [step, setStep] = useState(reduce ? 5 : 0);
+  // Same first render on server and client; the effect below jumps to the last step under reduced motion.
+  const [step, setStep] = useState(1);
   const [loop, setLoop] = useState(0);
   const [visible, setVisible] = useState(true);
 
@@ -32,7 +33,7 @@ export default function HeroScene({ copy }: { copy: SceneCopy }) {
   useEffect(() => {
     if (reduce) return setStep(5);
     if (!inView || !visible) return;
-    setStep(0);
+    setStep(1);
     const timers = TIMES.map((t, i) => setTimeout(() => setStep(i + 1), t));
     timers.push(setTimeout(() => setLoop((n) => n + 1), LOOP));
     return () => timers.forEach(clearTimeout);
@@ -88,7 +89,7 @@ export default function HeroScene({ copy }: { copy: SceneCopy }) {
           </div>
           <div className={`t-small ${s.row} ${show(5) ? s.on : ""}`}>
             <span>Payment received</span>
-            <span ref={amountRef} className={s.amount}>{fmt(reduce ? copy.amount : 0)}</span>
+            <span ref={amountRef} className={s.amount}>{fmt(0)}</span>
             <span className={`${s.tagSwap} ${show(5) ? s.paid : ""}`}>
               <span className={s.waiting}><StatusTag status="Due" /></span>
               <span className={s.done}><StatusTag status="Paid" /></span>

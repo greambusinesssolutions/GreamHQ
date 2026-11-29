@@ -2,7 +2,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import JsonLd from "@/components/JsonLd";
-import Subscribe from "../Subscribe";
 import { bySlug, getInsights } from "@/lib/content";
 import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
@@ -30,7 +29,8 @@ export default async function Article({ params }: Params) {
       <article>
         <header className={`ledger-grid ${s.article}`}>
           <div className="wrap">
-            <SectionHeading eyebrow={`${d.type} · ${minutes} min read`} heading={d.title} level={1} size="display" id="art-h" />
+            <SectionHeading heading={d.title} level={1} size="display" id="art-h" />
+            <p className={`t-label ${s.meta}`}>{d.type}, {minutes} min read</p>
             <aside className={s.answer} aria-label="The short answer">
               <p className={`t-label ${s.answerLabel}`}>The short answer</p>
               <p className="t-lede">{d.shortAnswer}</p>
@@ -43,7 +43,7 @@ export default async function Article({ params }: Params) {
             <aside className={s.next} aria-label="Talk it through">
               <p className="t-title">Want a second pair of eyes on this?</p>
               <p className="t-body muted">That&rsquo;s what the free business check is for. We&rsquo;ll look at how this works in your business today, and if you don&rsquo;t need us, we&rsquo;ll say so.</p>
-              <Link className="arr-slide" href="/#contact">Book a free business check <span aria-hidden="true">→</span></Link>
+              <Link href="/#contact">Book a free business check</Link>
             </aside>
           </div>
         </div>
@@ -63,7 +63,6 @@ export default async function Article({ params }: Params) {
           </div>
         </section>
       )}
-      <Subscribe />
     </>
   );
 }

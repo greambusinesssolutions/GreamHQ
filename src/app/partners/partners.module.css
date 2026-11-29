@@ -4,7 +4,7 @@
 .strip { margin-top: 88px; }
 .models { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
 .model { background: var(--mist); padding: 28px; display: flex; flex-direction: column; gap: var(--space-3); border-top: 2px solid var(--line-strong); }
-.highlight { background: var(--green); color: var(--ink-on-dark); border-top-color: var(--action); }
+.highlight { background: var(--green); color: var(--ink-on-dark); border-top-color: var(--ink-on-dark); }
 .highlight .text { color: var(--text-on-dark); }
 .highlight .kind { color: var(--label-on-dark); }
 .earns { margin-top: auto; color: var(--accent-text); }
