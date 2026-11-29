@@ -2,7 +2,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import JsonLd from "@/components/JsonLd";
-import Subscribe from "../Subscribe";
 import { bySlug, getInsights } from "@/lib/content";
 import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
@@ -64,7 +63,6 @@ export default async function Article({ params }: Params) {
           </div>
         </section>
       )}
-      <Subscribe />
     </>
   );
 }

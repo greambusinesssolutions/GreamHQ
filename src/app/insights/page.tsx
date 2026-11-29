@@ -1,6 +1,5 @@
 import Link from "next/link";
 import InsightsHero from "./InsightsHero";
-import Subscribe from "./Subscribe";
 import { getInsights } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import s from "./insights.module.css";
@@ -55,7 +54,6 @@ export default function Insights() {
           </div>
         </section>
       )}
-      <Subscribe />
     </>
   );
 }

@@ -4,9 +4,10 @@ import SectionHeading from "@/components/SectionHeading";
 import NumberStrip from "@/components/NumberStrip";
 import IndexRows from "@/components/IndexRows";
 import Faq from "@/components/Faq";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import { bySlug, getFaqs, getServices, getWork } from "@/lib/content";
 import { bookHref } from "@/data/nav";
+import { steps } from "@/data/steps";
 import { pageMeta } from "@/lib/seo";
 import s from "./service.module.css";
 
@@ -90,9 +91,10 @@ export default async function ServicePage({ params }: Params) {
           <div className="wrap">
             <SectionHeading heading={d.steps.heading} id="steps-h" className="head-block" />
             <ol className={s.steps}>
-              {d.steps.items.map((x) => (
-                <li key={x.label} className={s.step}>
-                  <p className={`t-label ${s.stepLabel}`}>{x.label}</p>
+              {d.steps.items.map((x, i) => (
+                <li key={steps[i][0]} className={s.step}>
+                  <p className={`t-label ${s.stepLabel}`}>{String(i + 1).padStart(2, "0")}</p>
+                  <h3 className="t-title">{steps[i][0]}</h3>
                   <p className="t-small muted">{x.text}</p>
                   <p className={`t-label ${s.gets}`}>{x.gets}</p>
                 </li>
@@ -121,7 +123,7 @@ export default async function ServicePage({ params }: Params) {
       )}
 
       {(story || d.questions) && (
-        <section className="section tight-top" aria-label="Client story and questions to ask">
+        <section className="section ground-paper" aria-label="Client story and questions to ask">
           <div className={`wrap ${s.pair}`}>
             {story && (
               <article className={s.story}>
@@ -142,7 +144,7 @@ export default async function ServicePage({ params }: Params) {
       )}
 
       {(d.pricing || faqs.length > 0) && (
-        <section className="section tight-top" aria-labelledby="price-h">
+        <section className="section" aria-labelledby="price-h">
           <div className="wrap cols-2">
             <div>
               <SectionHeading heading={d.pricing?.heading ?? "Questions buyers ask us."} id="price-h" />
@@ -153,7 +155,7 @@ export default async function ServicePage({ params }: Params) {
         </section>
       )}
 
-      <DarkCta id="contact" heading={d.cta.heading} text={d.cta.text} button={d.cta.button} href={d.cta.href} />
+      <ClosingCta id="contact" heading={d.cta.heading} text={d.cta.text} button={d.cta.button} href={d.cta.href} />
     </>
   );
 }

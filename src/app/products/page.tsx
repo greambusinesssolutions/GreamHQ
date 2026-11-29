@@ -2,7 +2,7 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import ProductCard from "@/components/ProductCard";
 import IndexRows from "@/components/IndexRows";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import { getProducts, getSolutions } from "@/lib/content";
 import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
@@ -55,7 +55,7 @@ export default function Products() {
         </div>
       </section>
 
-      <DarkCta heading="Find the right fit for your business." />
+      <ClosingCta heading="Find the right fit for your business." />
     </>
   );
 }

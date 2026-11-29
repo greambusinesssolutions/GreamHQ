@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CaseCard from "@/components/CaseCard";
 import Quote from "@/components/Quote";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import { bySlug, getWork } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import s from "../work.module.css";
@@ -57,14 +57,14 @@ export default async function CasePage({ params }: Params) {
         </section>
       )}
 
-      <section className="section" aria-labelledby="rel-h">
+      <section className="section ground-paper" aria-labelledby="rel-h">
         <div className="wrap">
           <SectionHeading heading="More results like this." id="rel-h" className="head-block" />
           <div className={s.related}>{related.map((w) => <CaseCard key={w.slug} entry={w} variant="grid" />)}</div>
         </div>
       </section>
 
-      <DarkCta heading="Want results like these in your business?" />
+      <ClosingCta heading="Want results like these in your business?" />
     </>
   );
 }

@@ -34,10 +34,12 @@ rows:
 steps:
   heading: "From idea to a product people pay for."
   items:
-    - { label: "01 · Talk", text: "A short call about the idea and who it's for.", gets: "You get: an honest view of whether it's worth building" }
-    - { label: "02 · Agree in writing", text: "Who does what, who owns what and how we share the upside.", gets: "You get: clear terms from day one" }
-    - { label: "03 · Build and launch", text: "We build it and get it to its first customers.", gets: "You get: a product in people's hands" }
-    - { label: "04 · Grow", text: "We keep improving it as it grows.", gets: "You get: a partner that stays" }
+    - { text: "A short call about the idea and who it's for.", gets: "You get: an honest view of whether it's worth building" }
+    - { text: "What the market is missing, and what the first version must do.", gets: "You get: a first version worth building" }
+    - { text: "The product, and who does what, owns what and shares the upside, agreed in writing.", gets: "You get: clear terms from day one" }
+    - { text: "We build it and test it with real users before launch.", gets: "You get: a product ready to launch" }
+    - { text: "We launch it together and get it to its first customers.", gets: "You get: a product in people's hands" }
+    - { text: "We keep improving it as it grows.", gets: "You get: a partner that stays" }
 shortAnswer:
   heading: "What is a product partnership?"
   text: "It's a long-term partnership to build and grow a product together. You bring the idea, the market or the customers; we bring the team to design, build and run it. Instead of paying a one-off fee, we agree up front how we share the revenue or the ownership."

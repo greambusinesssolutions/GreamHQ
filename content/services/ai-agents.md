@@ -40,10 +40,12 @@ rows:
 steps:
   heading: "From one job to a working team of agents."
   items:
-    - { label: "01 · Workflow check", text: "We find the work that eats your team's time.", gets: "You get: the jobs worth automating" }
-    - { label: "02 · Pilot", text: "We start with one job, alongside your team.", gets: "You get: one agent live" }
-    - { label: "03 · Measure", text: "We compare before and after.", gets: "You get: the numbers, plainly" }
-    - { label: "04 · Roll out", text: "More agents, with a support plan.", gets: "You get: agents kept working" }
+    - { text: "We learn how your team spends its day.", gets: "You get: a list of the routine jobs" }
+    - { text: "We find the work that eats your team's time.", gets: "You get: the jobs worth automating" }
+    - { text: "One job first: what the agent does and what a person approves.", gets: "You get: the rules, agreed in writing" }
+    - { text: "We build one agent and run it alongside your team.", gets: "You get: one agent live" }
+    - { text: "Your team learns to check its work, and we compare before and after.", gets: "You get: the numbers, plainly" }
+    - { text: "More agents, with a support plan.", gets: "You get: agents kept working" }
 shortAnswer:
   heading: "What is an AI agent, for a business like yours?"
   text: "An AI agent takes one routine job off your team, like answering a common question or checking that a payment arrived. It works in the channels you already use, and hands anything unusual to a person. Start with the job that's frequent, rule-based and costly when it's missed."

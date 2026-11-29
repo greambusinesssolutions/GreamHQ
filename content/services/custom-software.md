@@ -34,10 +34,12 @@ rows:
 steps:
   heading: "Built around how you work, then kept working."
   items:
-    - { label: "01 · Business check", text: "We learn how the work really gets done today.", gets: "You get: what's worth building" }
-    - { label: "02 · Design", text: "We agree what it does and how your team uses it, in writing.", gets: "You get: a fixed price and timeline" }
-    - { label: "03 · Build and test", text: "We build it and test it before your team relies on it.", gets: "You get: a tool that works from day one" }
-    - { label: "04 · Keep it working", text: "Support and improvement after launch.", gets: "You get: changes as you grow" }
+    - { text: "We learn how the work really gets done today.", gets: "You get: a shared view of the work" }
+    - { text: "We find where tools and workarounds slow your team down.", gets: "You get: what's worth building" }
+    - { text: "We agree what it does and how your team uses it, in writing.", gets: "You get: a fixed price and timeline" }
+    - { text: "We build it and test it before your team relies on it.", gets: "You get: a tool that works from day one" }
+    - { text: "We train your team and fix what gets in their way.", gets: "You get: a tool your team wants to use" }
+    - { text: "Support and improvement after launch.", gets: "You get: changes as you grow" }
 shortAnswer:
   heading: "When is custom software worth it?"
   text: "When your team spends hours every week working around a ready-made app, or when the way you make money is different enough that nothing off the shelf fits. Start with the one job that costs the most time, and build only that."

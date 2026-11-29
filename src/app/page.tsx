@@ -65,7 +65,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section tight-top" aria-labelledby="risk-h">
+      <section className="section ground-deep" aria-labelledby="risk-h">
         <div className="wrap">
           <div className={s.riskHead}>
             <SectionHeading heading="What are unanswered enquiries costing you?" size="display" id="risk-h" />
@@ -75,7 +75,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section tight-top" aria-labelledby="work-h">
+      <section className="section" aria-labelledby="work-h">
         <div className="wrap">
           <div className="head-row">
             <SectionHeading heading="Results, already in production." id="work-h" />
@@ -103,7 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section dark" id="company" aria-labelledby="company-h">
+      <section className="section ground-paper" id="company" aria-labelledby="company-h">
         <div className={`wrap ${s.company}`}>
           <SectionHeading heading="You talk to the people who build it." size="display" id="company-h" />
           <div className={s.companyBody}>

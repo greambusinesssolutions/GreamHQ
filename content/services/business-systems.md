@@ -34,10 +34,12 @@ rows:
 steps:
   heading: "From scattered chats to one clear system."
   items:
-    - { label: "01 · Business check", text: "We look at how enquiries, orders and payments run today.", gets: "You get: where customers and money slip" }
-    - { label: "02 · Design", text: "We agree what will change, in writing, before anything is built.", gets: "You get: a fixed price and timeline" }
-    - { label: "03 · Build and train", text: "We set it up around how you work and train your team.", gets: "You get: a system your team uses" }
-    - { label: "04 · Keep it working", text: "Support and improvement after launch.", gets: "You get: a system that keeps up as you grow" }
+    - { text: "We look at how enquiries, orders and payments run today.", gets: "You get: one picture of how it all fits together" }
+    - { text: "We mark where enquiries go quiet and payments wait.", gets: "You get: where customers and money slip" }
+    - { text: "We agree what will change, in writing, before anything is built.", gets: "You get: a fixed price and timeline" }
+    - { text: "We set it up around how you work and test it with real orders.", gets: "You get: a system that works from day one" }
+    - { text: "We train your team until it's part of the everyday.", gets: "You get: a system your team uses" }
+    - { text: "Support and improvement after launch.", gets: "You get: a system that keeps up as you grow" }
 shortAnswer:
   heading: "What is a business system, for a business like yours?"
   text: "It's one place where every enquiry, follow-up, order and payment is recorded, so nothing depends on someone's memory or a pile of screenshots. It works with the channels you already use, and shows you at any time who asked, what happens next and who has paid."

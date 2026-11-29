@@ -12,7 +12,7 @@
 .company h2 { max-width: 14ch; }
 .companyBody { max-width: 620px; margin-left: auto; margin-right: 8%; }
 .compact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-6); }
-.companyText { color: var(--text-on-dark); }
+.companyText { color: var(--text); }
 .promises { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: 40px; padding-top: var(--space-6); border-top: 1px solid var(--line-on-dark); }
 .promise .pl { color: var(--accent-on-dark); margin-bottom: 6px; }
 .aboutLink { display: inline-flex; align-items: center; min-height: var(--touch-min); margin-top: var(--space-4); }

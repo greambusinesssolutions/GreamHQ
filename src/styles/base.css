@@ -197,6 +197,9 @@ textarea {
 .ground-deep {
   background: var(--mist-deep);
 }
+.ground-paper {
+  background: var(--paper);
+}
 .dark {
   background-color: var(--green);
   color: var(--ink-on-dark);

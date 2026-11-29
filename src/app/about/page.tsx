@@ -2,7 +2,7 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import NumberStrip from "@/components/NumberStrip";
 import IndexRows from "@/components/IndexRows";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import { getStats } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import s from "./about.module.css";
@@ -54,7 +54,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="why-h">
+      <section className="section ground-paper" aria-labelledby="why-h">
         <div className="wrap cols-2">
           <SectionHeading heading="Built from real business problems." id="why-h" />
           <div className={`t-lede ${s.story}`}>
@@ -133,7 +133,7 @@ export default function About() {
         </div>
       </section>
 
-      <DarkCta heading="Build what comes next with us." />
+      <ClosingCta heading="Build what comes next with us." />
     </>
   );
 }

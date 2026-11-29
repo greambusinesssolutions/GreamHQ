@@ -42,7 +42,7 @@ const serviceSchema = z.object({
       items: z.array(z.object({ title: z.string(), text: z.string(), approves: z.string().optional() })),
     })
     .optional(),
-  steps: z.object({ heading: z.string(), items: z.array(z.object({ label: z.string(), text: z.string(), gets: z.string() })) }).optional(),
+  steps: z.object({ heading: z.string(), items: z.array(z.object({ text: z.string(), gets: z.string() })).length(6) }).optional(), // one line per step of the six in data/steps.ts
   shortAnswer: z.object({ heading: z.string(), text: z.string(), checks: z.array(z.object({ label: z.string(), text: z.string() })).default([]) }).optional(),
   story: z.string().optional(), // slug of a case study in content/work
   storyCard: z.object({ title: z.string().optional(), text: z.string().optional() }).optional(),

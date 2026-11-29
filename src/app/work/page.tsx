@@ -2,7 +2,7 @@ import SectionHeading from "@/components/SectionHeading";
 import NumberStrip from "@/components/NumberStrip";
 import CaseCard from "@/components/CaseCard";
 import ShowMore from "@/components/ShowMore";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import { getStats, getWork } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 import s from "./work.module.css";
@@ -35,7 +35,7 @@ export default function Work() {
           </ShowMore>
         </div>
       </section>
-      <DarkCta heading="Want results like these in your business?" />
+      <ClosingCta heading="Want results like these in your business?" />
     </>
   );
 }

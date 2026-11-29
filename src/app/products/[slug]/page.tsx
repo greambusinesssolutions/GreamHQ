@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import StatusTag from "@/components/StatusTag";
-import DarkCta from "@/components/DarkCta";
+import ClosingCta from "@/components/ClosingCta";
 import JsonLd from "@/components/JsonLd";
 import { bySlug, getProducts } from "@/lib/content";
 import { site } from "@/data/site";
@@ -42,10 +42,10 @@ export default async function ProductPage({ params }: Params) {
           </div>
         </div>
       </section>
-      <section className="section" aria-label={`About ${p.name}`}>
+      <section className="section ground-paper" aria-label={`About ${p.name}`}>
         <div className="wrap"><div className={`t-lede ${s.prose}`} dangerouslySetInnerHTML={{ __html: html }} /></div>
       </section>
-      <DarkCta heading={`Not sure ${p.name} is the right fit?`} text="Book a free 20-minute business check. We'll tell you honestly what will make the biggest difference." />
+      <ClosingCta heading={`Not sure ${p.name} is the right fit?`} text="Book a free 20-minute business check. We'll tell you honestly what will make the biggest difference." />
     </>
   );
 }
