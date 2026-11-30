@@ -30,6 +30,9 @@ Set these in Vercel → Settings → Environment Variables (defaults in `src/dat
 | `FORM_ENDPOINT_PARTNER` | Partner application form |
 | `NEWSLETTER_ENDPOINT` | Newsletter sign-up |
 | `BOOKING_URL` | Booking page opened at step 4 of the business check |
+| `GA_MEASUREMENT_ID` | Google Analytics 4 measurement ID (`G-…`). Loads only after a visitor says yes in the cookie banner. Keep "Page changes based on browser history events" on in the property's enhanced measurement settings, so page changes are counted. |
+| `META_PIXEL_ID` | Meta Pixel ID (digits) for retargeting on Facebook and Instagram. Same consent rule. |
+| `LINKEDIN_PARTNER_ID` | LinkedIn Insight Tag partner ID (digits) for retargeting on LinkedIn. Same consent rule. The cookie banner and the footer's Cookie settings link appear only when at least one of these three is set; the banner names only the services that are set. |
 | `PREVIEW_MODE` | Off by default: the site is public. Set to `true` for a private preview: every page is `noindex, nofollow`, `robots.txt` blocks all crawlers and no sitemap is published. |
 
 A form with no endpoint opens the visitor's email app addressed to hello@greamhq.com.

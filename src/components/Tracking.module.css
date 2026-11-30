@@ -1,0 +1,26 @@
+/* The cookie choice: a quiet raised card, bottom left. No Vermilion: both answers weigh the same. */
+.banner {
+  position: fixed;
+  left: var(--space-6);
+  bottom: var(--space-6);
+  z-index: 50;
+  width: min(440px, calc(100vw - 2 * var(--space-6)));
+  padding: var(--space-6);
+  background: var(--paper);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
+}
+.q { color: var(--green); font-weight: 600; }
+.text { margin-top: var(--space-2); }
+.row { display: flex; gap: var(--space-3); margin-top: var(--space-4); }
+.row > * { flex: 1; }
+
+/* The banner sits outside the page container, so this is a media query, not a container query. */
+@media (max-width: 640px) {
+  .banner { left: 12px; right: 12px; bottom: 12px; width: auto; padding: var(--space-4); }
+}
+
+/* Looks like the footer links beside it (see Footer.module.css .legal). */
+.settings { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }

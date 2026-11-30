@@ -7,6 +7,7 @@ import { serif, sans, mono } from "./fonts";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileBar from "@/components/MobileBar";
+import Tracking from "@/components/Tracking";
 import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import { site, previewMode } from "@/data/site";
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Reveal />
         </div>
         <Analytics />
+        <Tracking gaId={site.tracking.gaId} metaPixelId={site.tracking.metaPixelId} linkedinPartnerId={site.tracking.linkedinPartnerId} />
       </body>
     </html>
   );

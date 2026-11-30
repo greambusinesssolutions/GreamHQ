@@ -6,3 +6,4 @@
   .bar { transition: opacity 0.3s, transform 0.3s; }
   .hidden { opacity: 0; transform: translateY(16px); pointer-events: none; }
 }
+:global(html[data-consent-open]) .bar { display: none; }

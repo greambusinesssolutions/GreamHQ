@@ -19,6 +19,13 @@ export const site = {
   // WhatsApp: digits with country code; the number is never shown on the page.
   whatsapp: "2349019291681",
   whatsappMessage: "Hi, I'd like to find out more about a free business check.",
+  // Tracking: Google Analytics, and advertising tags for retargeting. Each loads only when its ID
+  // is set and the visitor says yes to cookies.
+  tracking: {
+    gaId: /^G-[A-Z0-9]+$/.test(env.GA_MEASUREMENT_ID ?? "") ? env.GA_MEASUREMENT_ID! : "",
+    metaPixelId: (env.META_PIXEL_ID ?? "").replace(/\D/g, ""),
+    linkedinPartnerId: (env.LINKEDIN_PARTNER_ID ?? "").replace(/\D/g, ""),
+  },
 };
 
 /** Private preview: noindex on every page, robots.txt blocks everything, no sitemap.

@@ -8,8 +8,8 @@
 .intro { margin-bottom: var(--space-4); }
 .base { margin-top: var(--space-12); padding-top: var(--space-6); border-top: 1px solid var(--line-on-dark); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-4); color: var(--label-on-dark); }
 .legal { display: flex; gap: var(--space-6); flex-wrap: wrap; }
-.legal a { color: var(--text-on-dark); text-decoration: none; display: inline-flex; min-height: var(--touch-min); align-items: center; }
-.legal a:hover { color: var(--accent-on-dark); }
+.legal a, .legal button { color: var(--text-on-dark); text-decoration: none; display: inline-flex; min-height: var(--touch-min); align-items: center; }
+.legal a:hover, .legal button:hover { color: var(--accent-on-dark); }
 @container page (max-width: 1100px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @container page (max-width: 760px) {
   .grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }

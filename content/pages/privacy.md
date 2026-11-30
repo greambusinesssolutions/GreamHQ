@@ -11,7 +11,7 @@ GREAM Business Solutions is responsible for the personal information described i
 
 ## What we collect, and why
 
-We only collect what you choose to give us through the forms and links on this site.
+We only collect what you choose to give us through the forms and links on this site, and, if you agree, what the analytics and advertising cookies described under [Cookies](#cookies) record about your visit.
 
 | When you | We collect | So that we can |
 |---|---|---|
@@ -22,7 +22,7 @@ We only collect what you choose to give us through the forms and links on this s
 
 We use this information only for the purpose you gave it to us for. We don't sell it, and we don't add you to mailing lists you didn't ask for.
 
-Our lawful basis is your consent, which you give when you tick the box on a form, and our legitimate interest in replying to people who contact us. You can withdraw your consent at any time by emailing us.
+Our lawful basis is your consent, which you give when you tick the box on a form or say yes to cookies, and our legitimate interest in replying to people who contact us. You can withdraw your consent at any time by emailing us.
 
 ## Who we share it with
 
@@ -32,12 +32,23 @@ We use a small number of trusted services to run this site. They process informa
 - **Cal.com** handles booking when you choose a time for your call. It receives the name, email and booking details you give it.
 - **Vercel** hosts this website. Its privacy-friendly analytics count page visits without cookies and without identifying you.
 - **WhatsApp** (Meta) carries any message you choose to send us there.
+- **Google**, **Meta** and **LinkedIn** receive details of your visit through Google Analytics and their advertising tags, only if you say yes to cookies (see below).
 
 Some of these services may store information outside your country. Where they do, we rely on the safeguards they provide, such as standard contractual clauses. We may also share information if the law requires it.
 
-## Cookies
+<h2 id="cookies">Cookies</h2>
 
-This site does not use advertising or tracking cookies. Our analytics do not use cookies. Our fonts are hosted on our own site, so loading a page does not send your details to a font provider.
+Our analytics (Vercel) count page visits without cookies and without identifying you. Our fonts are hosted on our own site, so loading a page does not send your details to a font provider.
+
+If you say yes when we ask, we also use:
+
+- **Google Analytics** shows us how people find and use this site: which pages they visit, for how long, and roughly where they are and what device they use. It sets `_ga` cookies on this site.
+- **Meta Pixel** lets us show our ads on Facebook and Instagram to people who have visited this site, and count how many visits came from those ads. It sets a `_fbp` cookie on this site, and Meta may use its own cookies.
+- **LinkedIn Insight Tag** does the same on LinkedIn, and gives us reports on the kinds of companies and roles that visit, without naming anyone. LinkedIn uses its own cookies.
+
+Google, Meta and LinkedIn may link your visit to an account you have with them, under their own privacy policies. They don't tell us who you are.
+
+These tags load only after you say yes. If you say no, or don't answer, they never load. You can change your mind at any time with **Cookie settings** at the bottom of every page.
 
 ## How long we keep it
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import NewsletterForm from "./NewsletterForm";
+import { CookieSettingsButton } from "./Tracking";
 import { site } from "@/data/site";
 import s from "./Footer.module.css";
 
@@ -55,6 +56,7 @@ export default function Footer() {
           <span className={s.legal}>
             <Link href="/privacy">Privacy policy</Link>
             <Link href="/terms">Terms</Link>
+            {(site.tracking.gaId || site.tracking.metaPixelId || site.tracking.linkedinPartnerId) && <CookieSettingsButton />}
           </span>
         </div>
       </div>
