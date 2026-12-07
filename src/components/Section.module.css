@@ -1,5 +1,6 @@
 .section { color: var(--text); }
-.in { padding-top: var(--space-34); padding-bottom: var(--space-34); }
+/* Section spacing follows the preview (120px; 88px on phones), by decision over the 136px token. */
+.in { padding-top: 120px; padding-bottom: 120px; }
 .paper { background: var(--paper); }
 .mist { background: var(--mist); }
 .sage { background: var(--sage); }

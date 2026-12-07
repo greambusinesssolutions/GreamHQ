@@ -1,4 +1,4 @@
-.card { padding: var(--space-8); background: var(--paper); border: 1px solid var(--line); }
+.card { padding: var(--space-8) 36px; background: var(--paper); border: 1px solid var(--line); }
 .card > a { display: inline-block; margin-top: var(--space-6); font: 400 15px / 1.55 var(--font-sans); color: var(--green); }
 .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4); }
 .title { font: 500 13px / 1.35 var(--font-sans); color: var(--green); }

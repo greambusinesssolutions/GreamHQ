@@ -1,14 +1,14 @@
 /* Home (gream-site-handoff/preview/Home.html). Layout only; the parts are shared components. */
 
 /* Your whole business, in one view: words left, the dashboard right. */
-.viewSplit { display: flex; flex-wrap: wrap; gap: var(--space-18); align-items: center; }
+.viewSplit { display: flex; flex-wrap: wrap; gap: 64px; align-items: center; }
 .viewText { flex: 1 1 380px; }
 .viewPanel { flex: 1.15 1 560px; min-width: 0; }
 .titleGap { margin-bottom: var(--space-6); }
 .leadDark { font: 400 19px / 1.6 var(--font-sans); color: var(--text-on-dark); }
 .lead { font: 400 19px / 1.6 var(--font-sans); color: var(--text); }
 
-.flowTitle { max-width: 820px; margin-bottom: var(--space-12); }
+.flowTitle { max-width: 820px; margin-bottom: 56px; }
 
 .startTitle { margin-bottom: var(--space-4); }
 .startLead { max-width: 620px; margin-bottom: var(--space-12); font: 400 18px / 1.6 var(--font-sans); color: var(--text); }

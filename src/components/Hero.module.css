@@ -8,7 +8,7 @@
 .lede { margin-top: var(--space-8); max-width: 560px; font: 400 20px / 1.55 var(--font-sans); color: var(--text); }
 
 .side { flex: 1 1 320px; display: flex; flex-direction: column; justify-content: flex-end; gap: var(--space-6); padding-bottom: var(--space-3); }
-.note { border-top: 1px solid var(--line); padding-top: var(--space-4); }
+.note { border-top: 1px solid var(--line); padding-top: 14px; }
 .noteLabel { margin-bottom: var(--space-1); font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
 .noteText { font: 400 17px / 1.5 var(--font-sans); color: var(--green); }
 
@@ -22,5 +22,5 @@
 @media (prefers-reduced-motion: reduce) { .word { animation: none; } }
 
 @container page (max-width: 760px) {
-  .hero { padding-top: var(--space-12); padding-bottom: var(--space-18); }
+  .hero { padding-top: 40px; padding-bottom: 64px; }
 }
