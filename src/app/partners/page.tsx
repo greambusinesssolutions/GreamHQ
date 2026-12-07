@@ -1,6 +1,5 @@
 import SectionHeading from "@/components/SectionHeading";
 import NumberStrip from "@/components/NumberStrip";
-import IndexRows from "@/components/IndexRows";
 import Faq from "@/components/Faq";
 import PartnerForm from "@/components/PartnerForm";
 import { getFaqs, getList, getPartnerModels, getStats } from "@/lib/content";
@@ -12,14 +11,6 @@ export const metadata = pageMeta({
   description: "Referral, delivery, white-label, technology, product and growth partnerships, with clear terms in writing from the first deal.",
   path: "/partners",
 });
-
-const who = [
-  { title: "Consultants, accountants and advisers", text: "Your clients ask how to run better. We build the answer." },
-  { title: "Marketing, design and web agencies", text: "You bring in the enquiries. We make sure they turn into payments." },
-  { title: "Software companies", text: "Extra hands to deliver for your clients." },
-  { title: "Platforms and payment providers", text: "We put your product to work in real businesses." },
-  { title: "Founders and business owners", text: "You have the idea or the market. We build the product with you." },
-];
 
 const how = [
   ["01 · Apply", "Tell us who you are and who you serve."],
@@ -53,13 +44,6 @@ export default function Partners() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="section" aria-labelledby="who-h">
-        <div className="wrap">
-          <SectionHeading heading="People who already have the client's trust." id="who-h" className="head-block" />
-          <IndexRows rows={who} />
         </div>
       </section>
 

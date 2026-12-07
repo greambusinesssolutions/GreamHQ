@@ -1,7 +1,8 @@
 "use client";
 
 // Small product scenes for case cards. They play on hover (mouse) or while in view
-// (touch screens); under reduced motion each shows its finished state.
+// (touch screens); under reduced motion each shows its finished state. No amounts: the cards
+// sit on real case studies, so a made-up figure would read as the client's own.
 import { useEffect, useRef, useState } from "react";
 import StatusTag from "./StatusTag";
 import s from "./CaseVisual.module.css";
@@ -26,7 +27,6 @@ export default function CaseVisual({ kind, size = "small", chat = ["Is Friday st
           <i className={s.bar} /><i className={s.bar} /><i className={`${s.bar} ${s.owed}`} />
           <span className={s.balance}>
             <span className={s.balLabel}>Balance</span>
-            <span className={s.swap}><b className={s.from}>$1,240</b><b className={s.to}>$0</b></span>
             <span className={s.swap}><span className={s.from}><StatusTag status="Overdue" /></span><span className={s.to}><StatusTag status="Paid" /></span></span>
           </span>
         </>
