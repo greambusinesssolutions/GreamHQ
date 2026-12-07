@@ -9,6 +9,7 @@ import Tracking from "@/components/Tracking";
 import JsonLd from "@/components/JsonLd";
 import { site, previewMode } from "@/data/site";
 import { organizationLd } from "@/lib/seo";
+import tokens from "@/styles/tokens.json";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -19,7 +20,8 @@ export const metadata: Metadata = {
   robots: previewMode ? { index: false, follow: false } : undefined,
 };
 
-export const viewport: Viewport = { themeColor: "#0d2b23" };
+// The browser theme colour comes from the tokens, like every other colour (meta tags can't read CSS variables).
+export const viewport: Viewport = { themeColor: tokens.color.tokens.find((t) => t.name === "green")!.value };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
