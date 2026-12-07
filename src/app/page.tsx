@@ -6,7 +6,9 @@ import LedgerTable from "@/components/LedgerTable";
 import Steps from "@/components/Steps";
 import Card from "@/components/Card";
 import CTABand from "@/components/CTABand";
-import { getOfferCards } from "@/lib/content";
+import FactStrip from "@/components/FactStrip";
+import Faq from "@/components/Faq";
+import { getFaqs, getOfferCards } from "@/lib/content";
 import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
 import s from "./home.module.css";
@@ -20,6 +22,7 @@ export const metadata = pageMeta({
 // Home converts visitors into booked business checks. Copy as designed (gream-site-handoff/preview/Home.html).
 export default function Home() {
   const offers = getOfferCards();
+  const faqs = getFaqs();
 
   return (
     <>
@@ -34,6 +37,8 @@ export default function Home() {
         cta={{ label: "Book a free business check", href: bookHref }}
         ctaNote="Free · 20 minutes · No obligation"
       />
+
+      <FactStrip />
 
       <DarkGridSection labelledBy="view-h" className={s.viewSplit}>
         <div className={s.viewText}>
@@ -110,10 +115,26 @@ export default function Home() {
       <SplitSection
         labelledBy="proof-h"
         gap="48px"
-        left={{ basis: 380, children: <SectionTitle id="proof-h" max={60}>Already working for real businesses.</SectionTitle> }}
+        left={{ basis: 380, children: (
+          <>
+            <SectionTitle id="proof-h" max={60}>Already working for real businesses.</SectionTitle>
+            <p className={s.outcomesLabel}>What the hotel has now</p>
+            <ul className={s.outcomes}>
+              {["Rooms sold and paid for online, day and night", "No room sold twice", "Every restaurant and bar sale accounted for", "The owner sees the whole hotel at a glance"].map((o) => <li key={o}>{o}</li>)}
+            </ul>
+          </>
+        ) }}
         right={{ basis: 520, children: (
           <Card href="/work" rule tone="field" size="large" label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every booking, room charge and restaurant bill settled before the guest leaves." />
         ) }}
+      />
+
+      <SplitSection
+        ground="mist"
+        labelledBy="faq-h"
+        align="start"
+        left={{ basis: 380, children: <SectionTitle id="faq-h" max={60}>Questions buyers ask us</SectionTitle> }}
+        right={{ grow: 1.2, basis: 520, children: <Faq items={faqs} /> }}
       />
 
       <CTABand heading="What would you change about your business tomorrow morning?" />

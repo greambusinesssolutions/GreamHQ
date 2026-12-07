@@ -53,6 +53,9 @@ const offerSchema = z.object({
 // Home page "Where businesses start with us" cards. Each links to its offer page once one exists.
 const offerCardSchema = z.object({ title: z.string(), text: z.string(), href: z.string(), order: z.number().default(99) });
 
+// Questions buyers ask (content/faqs.json), shown on the home page.
+const faqSchema = z.object({ id: z.string(), question: z.string(), answer: z.string() });
+
 const pageSchema = z.object({ title: z.string(), description: z.string() });
 
 // ---------- Loaders ----------
@@ -89,6 +92,7 @@ export const getProducts = () => loadMarkdown("products", productSchema).sort(by
 export const getInsights = () => loadMarkdown("insights", insightSchema).sort(byOrder);
 export const getOfferCards = () => loadJson("offer-cards.json", offerCardSchema).sort(byOrder);
 export const getOffers = () => loadMarkdown("offers", offerSchema);
+export const getFaqs = () => loadJson("faqs.json", faqSchema);
 
 export function bySlug<T>(list: Entry<T>[], slug: string, dir: string): Entry<T> {
   const found = list.find((x) => x.slug === slug);

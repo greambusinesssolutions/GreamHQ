@@ -1,0 +1,6 @@
+.strip { background: var(--mist); }
+.list { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: var(--space-8); padding-top: var(--space-12); padding-bottom: var(--space-12); }
+.list li { border-top: 2px solid var(--green); padding-top: var(--space-4); display: flex; flex-direction: column; gap: var(--space-1); }
+.title { font: 600 17px / 1.5 var(--font-sans); color: var(--green); }
+.text { font: 400 15px / 1.55 var(--font-sans); color: var(--text); }
+.text a { color: var(--green); text-underline-offset: 3px; }

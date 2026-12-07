@@ -13,3 +13,8 @@
 .startTitle { margin-bottom: var(--space-4); }
 .startLead { max-width: 620px; margin-bottom: var(--space-12); font: 400 18px / 1.6 var(--font-sans); color: var(--text); }
 .offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--space-6); }
+
+/* What the hotel has now: real outcomes beside the case study. */
+.outcomesLabel { margin-top: var(--space-8); font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
+.outcomes { list-style: none; margin: var(--space-3) 0 0; padding: 0; border-top: 2px solid var(--green); }
+.outcomes li { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); font: 400 17px / 1.5 var(--font-sans); color: var(--green); }
