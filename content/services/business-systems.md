@@ -48,7 +48,7 @@ shortAnswer:
     - { label: "On time", text: "Follow-ups that don't rely on memory." }
     - { label: "Typed once", text: "Details move from quote to invoice." }
     - { label: "Clear numbers", text: "Sales and what's owed, any time." }
-story: "case-01"
+story: "victoria-luxury-hotel"
 questions:
   heading: "Six questions to ask before you choose a system"
   items:

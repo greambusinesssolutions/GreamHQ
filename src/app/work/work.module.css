@@ -10,6 +10,13 @@
 .blocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); }
 .block { border-top: 2px solid var(--line-strong); padding-top: 20px; display: flex; flex-direction: column; gap: var(--space-3); }
 .prose { max-width: 720px; margin-top: var(--space-18); }
+/* The case story, set like an article body (insights.module.css .body). */
+.prose > :global(* + *) { margin-top: var(--space-6); }
+.prose :global(h2) { font: 400 clamp(28px, 2.4cqi, 34px)/1.15 var(--font-display); color: var(--green); text-wrap: balance; }
+.prose :global(* + h2) { margin-top: var(--space-12); }
+.prose :global(h2 + *) { margin-top: var(--space-4); }
+.prose :global(strong) { font-weight: 600; color: var(--green); }
+.prose :global(ul) { padding-left: 1.25em; display: flex; flex-direction: column; gap: var(--space-3); }
 .related { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
 @container page (max-width: 1100px) { .grid, .related { grid-template-columns: repeat(2, minmax(0, 1fr)); } .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-6); } }
 @container page (max-width: 760px) {
