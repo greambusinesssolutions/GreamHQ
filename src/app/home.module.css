@@ -1,55 +1,65 @@
-/* Home: the company story. The sales page for ads lives at /free-business-check (offer.module.css). */
+/* Home: the company story in seven sections. The sales page for ads lives at /free-business-check. */
+
+/* Hero on Ledger Green: words left, the example panel right. */
 .hero { padding: var(--space-24) 0; }
-.heroTitle { max-width: 20ch; }
-.heroBody { max-width: 760px; margin-top: var(--space-12); display: flex; flex-direction: column; gap: var(--space-4); }
-.heroActions { margin-top: var(--space-6); }
+.heroGrid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-18); align-items: center; }
+.heroText { display: flex; flex-direction: column; gap: var(--space-8); }
+.heroText h1 { color: var(--ink-on-dark); font-size: clamp(44px, 5.2cqi, 76px); }
+.heroText :global(.t-lede) { max-width: 560px; color: var(--text-on-dark); }
 
-/* Stacked statement: display heading, then the text offset to a reading column. */
-.statement, .ai { display: flex; flex-direction: column; gap: var(--space-12); }
-.statement h2, .ai h2 { max-width: 16ch; }
-.statementBody, .aiBody { max-width: 660px; margin-left: auto; margin-right: 6%; display: flex; flex-direction: column; gap: var(--space-4); }
-.close { color: var(--green); margin-top: var(--space-4); }
+/* Three facts in a quiet strip, each under a hairline. */
+.facts { padding: var(--space-12) 0; }
+.factList { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-8); }
+.factList li { border-top: 1px solid var(--line-strong); padding-top: var(--space-4); display: flex; flex-direction: column; gap: var(--space-1); }
+.factTitle { font: 600 16px/1.35 var(--font-sans); color: var(--green); }
 
-.after { margin-top: var(--space-12); }
-.approachHead { margin-bottom: var(--space-18); }
+/* What we do: a grid of cards, the last one a dark invitation. */
+.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
+.cards > li { display: flex; }
+.card { flex: 1; display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-8); background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
+.card h3 { color: var(--green); }
+.more { margin-top: auto; padding-top: var(--space-4); font: 600 15px/1.3 var(--font-sans); color: var(--green); }
+.ctaCard { background: var(--green); border-color: var(--green); }
+.ctaCard h3 { color: var(--ink-on-dark); }
+.ctaBtn { margin-top: auto; align-self: flex-start; }
 
-/* The calculator: a display-size question, the lede under it, then the tool. */
-.riskHead { display: flex; flex-direction: column; gap: var(--space-6); max-width: 1000px; margin-bottom: var(--space-12); }
+/* Proof: the case card, and what it delivers beside it. */
+.proof { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-12); align-items: start; }
+.outcomes ul { list-style: none; margin: var(--space-4) 0 0; padding: 0; border-top: 1px solid var(--line-strong); }
+.outcomes li { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); color: var(--green); }
 
-/* Philosophy: four principles in a grid, each under a hairline. */
+/* Principles: four in a row under hairlines, then one closing line. */
 .principles { list-style: none; margin: var(--space-12) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-8); }
 .principles li { border-top: 1px solid var(--line-strong); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); }
-
-/* Where we work: a plain list of areas, each on its own hairline row. */
-.nextText { margin-top: var(--space-6); max-width: 480px; }
-.areas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.areas li { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); color: var(--green); }
-
-.lead { margin-top: var(--space-6); }
-
-/* The future: a statement on green, then four short lines. */
-.future { display: flex; flex-direction: column; gap: var(--space-8); }
-.future h2 { max-width: 14ch; }
-.future > p { max-width: 720px; }
-.where { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-12); }
-.where li { border-top: 1px solid var(--line-on-dark); padding-top: var(--space-4); color: var(--ink-on-dark); }
+.aiLine { margin-top: var(--space-18); max-width: 22ch; color: var(--green); }
 
 /* Closing call to action: the one Vermilion band. Text on Vermilion is always white. */
 .band { background: var(--action); color: var(--paper); }
 .band h2 { color: var(--paper); max-width: 16ch; }
-.bandText { margin-top: var(--space-6); max-width: 760px; color: var(--paper); }
+.bandText { margin-top: var(--space-6); max-width: 640px; color: var(--paper); }
 .contactRow { margin-top: var(--space-12); gap: var(--space-6); align-items: center; }
 .contactMail { font-weight: 600; display: inline-flex; min-height: var(--touch-min); align-items: center; color: var(--paper); }
 .contactMail:hover { color: var(--green); }
 
 @container page (max-width: 1100px) {
+  .heroGrid { grid-template-columns: minmax(0, 1fr); gap: var(--space-12); }
+  .heroGrid > figure { max-width: 600px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proof { grid-template-columns: minmax(0, 1fr); }
   .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @container page (max-width: 760px) {
   .hero { padding: var(--space-12) 0 var(--space-18); }
-  .heroActions > * { width: 100%; }
-  .statementBody, .aiBody { margin: 0; }
-  .principles, .where { grid-template-columns: minmax(0, 1fr); }
-  .riskHead { margin-bottom: var(--space-8); }
-  .approachHead { margin-bottom: var(--space-12); }
+  .heroText :global(.actions) > * { width: 100%; }
+  .factList, .cards, .principles { grid-template-columns: minmax(0, 1fr); }
+  .factList { gap: var(--space-6); }
+  .card { padding: var(--space-6); }
+  .aiLine { margin-top: var(--space-12); }
 }
+
+/* Who we help: heading and lede left, the areas right, each on a hairline row. */
+.who { padding: var(--space-24) 0; }
+.whoText { margin-top: var(--space-6); max-width: 460px; }
+.areas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); }
+.areas li { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); color: var(--green); }
+@container page (max-width: 760px) { .who { padding: var(--space-section-phone) 0; } }
