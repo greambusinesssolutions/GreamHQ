@@ -1,0 +1,19 @@
+.card { padding: var(--space-8); background: var(--paper); border: 1px solid var(--line); }
+.card > a { display: inline-block; margin-top: var(--space-6); font: 400 15px / 1.55 var(--font-sans); color: var(--green); }
+.head { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4); }
+.title { font: 500 13px / 1.35 var(--font-sans); color: var(--green); }
+
+.table { width: 100%; border-collapse: collapse; font: 400 15px / 1.55 var(--font-sans); color: var(--text); }
+.table th, .table td { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); text-align: right; font-weight: 400; }
+.table th[scope="row"] { text-align: left; width: 42%; }
+.table td { color: var(--green); }
+.table thead th, .table thead td { padding: var(--space-3) 0; font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
+
+.total th, .total td { border-bottom: 2px solid var(--green); color: var(--green); font-weight: 600; }
+/* Money at risk is the one red figure; the strike draws across it once, on load. */
+.table .owed { position: relative; color: var(--risk-text); }
+.struck { text-decoration: none; }
+/* As designed, the strike runs the full width of the cell. */
+.owed::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--risk-text); transform-origin: left; animation: strike 0.7s ease 1.4s both; }
+@keyframes strike { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .owed::after { animation: none; } }

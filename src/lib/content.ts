@@ -94,6 +94,9 @@ const insightSchema = z.object({
 
 const solutionSchema = z.object({ id: z.string(), order: z.number(), title: z.string(), audience: z.string(), outcome: z.string() });
 const faqSchema = z.object({ id: z.string(), question: z.string(), answer: z.string() });
+// Home page "Where businesses start with us" cards. Each links to its offer page once one exists.
+const offerCardSchema = z.object({ title: z.string(), text: z.string(), href: z.string(), order: z.number().default(99) });
+
 const partnerModelSchema = z.object({
   id: z.string(),
   order: z.number(),
@@ -158,6 +161,7 @@ export const getProducts = () => loadMarkdown("products", productSchema).sort(by
 export const getInsights = () => loadMarkdown("insights", insightSchema).sort(byOrder);
 export const getSolutions = () => loadJson("solutions.json", solutionSchema).sort(byOrder);
 export const getPartnerModels = () => loadJson("partner-models.json", partnerModelSchema).sort(byOrder);
+export const getOfferCards = () => loadJson("offer-cards.json", offerCardSchema).sort(byOrder);
 
 function one<T extends { id: string }>(list: T[], id: string, file: string): T {
   const found = list.find((x) => x.id === id);

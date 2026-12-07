@@ -18,7 +18,7 @@ html {
 }
 body {
   margin: 0;
-  background: var(--mist);
+  background: var(--paper);
   color: var(--green);
   font-family: var(--font-sans);
   font-size: 17px;
@@ -107,8 +107,9 @@ textarea {
 .page {
   container: page / inline-size;
 }
+/* The content column is content-max (1260px) wide, with the 48px gutters outside it. */
 .wrap {
-  max-width: 1320px;
+  max-width: calc(var(--content-max) + 2 * var(--space-12));
   margin: 0 auto;
   padding: 0 var(--space-12);
 }
@@ -355,8 +356,6 @@ textarea {
 /* The page's headline rises in on load; what follows it comes 0.18s later. */
 /* Movement only (no fade from invisible), so the page's largest text paints straight away. */
 @keyframes riseIn { from { transform: translateY(24px); } to { transform: none; } }
-main h1 { animation: riseIn 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-main h1 ~ *, main :has(> h1) ~ * { animation: riseIn 0.9s 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
 /* Sections after the hero render as they are: no scroll fade-ins. */
 

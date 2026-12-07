@@ -1,0 +1,27 @@
+.section { color: var(--text); }
+.in { padding-top: var(--space-34); padding-bottom: var(--space-34); }
+.paper { background: var(--paper); }
+.mist { background: var(--mist); }
+.sage { background: var(--sage); }
+.field { background: var(--field); }
+/* Ledger Green with a faint 48px grid in Mist. */
+.dark {
+  background-color: var(--green);
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--mist) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--mist) 5%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  color: var(--text-on-dark);
+}
+
+.split { display: flex; flex-wrap: wrap; gap: var(--split-gap); }
+
+/* Section headings: the design's clamp, in the section style's family. */
+.title { font: 400 clamp(44px, 5vw, 64px) / 1.02 var(--font-display); color: var(--green); }
+.title60 { font-size: clamp(44px, 5vw, 60px); line-height: 1.04; }
+.dark .title { color: var(--ink-on-dark); }
+
+@container page (max-width: 760px) {
+  .in { padding-top: var(--space-section-phone); padding-bottom: var(--space-section-phone); }
+}
+/* Paragraph sizes are points inside the nine styles' fluid ranges: lede 18–21px, body 16–17px. */

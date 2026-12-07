@@ -1,0 +1,14 @@
+.card { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-8); background: var(--paper); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.rule { border-top: 2px solid var(--green); }
+.field { background: var(--field); }
+.link { transition: border-color 0.2s; }
+.link:hover { border-color: var(--green); color: var(--text); }
+
+.label { font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
+.title { font: 400 34px / 1.1 var(--font-display); color: var(--green); }
+.text { font: 400 16px / 1.6 var(--font-sans); }
+.more { margin-top: var(--space-3); font: 400 15px / 1.55 var(--font-sans); color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.link:hover .more { text-decoration-thickness: 2px; }
+
+/* A larger card, such as the case study: body text and a little less gap. */
+.large .text { font: 400 17px / 1.6 var(--font-sans); }

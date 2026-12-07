@@ -1,0 +1,20 @@
+[
+ {
+  "title": "Get paid, every time",
+  "text": "Every sale tracked, every payment matched, nothing owed.",
+  "href": "/offers/get-paid",
+  "order": 1
+ },
+ {
+  "title": "Never miss a customer",
+  "text": "Every enquiry answered in seconds, day or night.",
+  "href": "/what-we-do",
+  "order": 2
+ },
+ {
+  "title": "Stop doing it twice",
+  "text": "Your tools working together. No more copying between them.",
+  "href": "/what-we-do",
+  "order": 3
+ }
+]

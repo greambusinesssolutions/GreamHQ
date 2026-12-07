@@ -1,12 +1,14 @@
-// Menu and booking link: shared by server and client components.
+// Menu and booking links: shared by server and client components.
+// Insights stays out of the menu until real articles exist.
 export const nav = [
-  { href: "/#what-we-do", label: "What we do", match: "/what-we-do" },
-  { href: "/products", label: "Products", match: "/products" },
-  { href: "/work", label: "Work", match: "/work" },
-  { href: "/about", label: "Company", match: "/about" },
-  { href: "/partners", label: "Partners", match: "/partners" },
-  { href: "/insights", label: "Insights", match: "/insights" },
+  { href: "/what-we-do", label: "What we do" },
+  { href: "/products", label: "Products" },
+  { href: "/work", label: "Work" },
+  { href: "/company", label: "Company" },
 ];
 
-// Every "Book" button goes straight to the booking page (BOOKING_URL, set in next.config.ts).
-export const bookHref = process.env.BOOKING_URL as string;
+// Every "Book a free business check" button opens the four-step business check.
+export const bookHref = "/business-check";
+
+// The booking page the business check embeds at step 4 (BOOKING_URL, set in next.config.ts).
+export const calHref = process.env.BOOKING_URL as string;

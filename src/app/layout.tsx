@@ -4,11 +4,8 @@ import "@/styles/tokens.css";
 import "@/styles/base.css";
 import "@/styles/forms.css";
 import { serif, sans, mono } from "./fonts";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import MobileBar from "@/components/MobileBar";
 import Tracking from "@/components/Tracking";
-import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import { site, previewMode } from "@/data/site";
 import { organizationLd } from "@/lib/seo";
@@ -31,11 +28,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={organizationLd} />
         <div className="page">
           <a className="skip" href="#main">Skip to content</a>
-          <Header />
           <main id="main">{children}</main>
           <Footer />
-          <MobileBar />
-          <Reveal />
         </div>
         <Analytics />
         <Tracking gaId={site.tracking.gaId} metaPixelId={site.tracking.metaPixelId} linkedinPartnerId={site.tracking.linkedinPartnerId} />

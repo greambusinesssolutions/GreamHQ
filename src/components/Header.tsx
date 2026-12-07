@@ -1,66 +1,34 @@
-"use client";
-
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
-import Logo from "./Logo";
-import { nav, bookHref } from "@/data/nav";
+import { nav } from "@/data/nav";
 import s from "./Header.module.css";
 
-// Phone menu: under 1000px a hamburger button (it turns into a cross when open) opens a full-width panel of large serif links.
-const mobileLinks = [{ href: "/", label: "Home", match: "" }, ...nav];
-
+// The site header. It sits inside each page's Hero, on the ruled ledger background.
+// Under 760px the links collapse into a "Menu" dropdown (a native <details>, so it works without JavaScript).
 export default function Header() {
-  const path = usePathname();
-  const [open, setOpen] = useState(false);
-  const btn = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => setOpen(false), [path]);
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setOpen(false);
-        btn.current?.focus();
-      }
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [open]);
-
-  const current = (match: string, href: string) => (match ? path.startsWith(match) : path === href) ? "page" : undefined;
-
   return (
-    <header className={s.nav}>
-      <div className={`wrap ${s.in}`}>
-        <Link className={s.brand} href="/" aria-label="GREAM Business Solutions, home">
-          <Logo className={s.logo} />
-        </Link>
-        <nav className={s.links} aria-label="Main">
-          {nav.map((l) => (
-            <Link key={l.href} href={l.href} aria-current={current(l.match, l.href)}>
-              {l.label}
-            </Link>
-          ))}
-        </nav>
-        <div className={s.actions}>
-          <button ref={btn} className={s.menuBtn} type="button" aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Menu"} onClick={() => setOpen((o) => !o)}>
-            <svg className={s.burger} width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false">
-              <path d="M3 6h16" /><path d="M3 11h16" /><path d="M3 16h16" />
-            </svg>
-          </button>
-          <Link className={`btn btn-ink btn-sm ${s.cta}`} href={bookHref}>
-            <span className={s.long}>Book a free business check</span>
-            <span className={s.short}>Book a check</span>
-          </Link>
-        </div>
-      </div>
-      <nav className={s.mnav} id="mobile-menu" aria-label="Mobile" hidden={!open}>
-        {mobileLinks.map((l) => (
-          <Link key={l.href} href={l.href} aria-current={current(l.match, l.href)} onClick={() => setOpen(false)}>
-            {l.label}
-          </Link>
+    <header className={`wrap ${s.header}`}>
+      {/* TODO(logo): replace this stand-in with the official GREAM logo SVG files (Primary and Reverse) from Tobi. */}
+      <Link className={s.brand} href="/" aria-label="GREAM, home">
+        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" focusable="false">
+          <rect x="2" y="4" width="10" height="4" fill="var(--green)" />
+          <rect x="2" y="11" width="16" height="4" fill="var(--green)" />
+          <rect x="2" y="18" width="22" height="4" fill="var(--action)" />
+        </svg>
+        <span className={s.word}>GREAM</span>
+      </Link>
+      <nav className={s.links} aria-label="Main">
+        {nav.map((l) => (
+          <Link key={l.href} className={s.link} href={l.href}>{l.label}</Link>
         ))}
+        <details className={s.menu}>
+          <summary className={s.menuButton}>Menu</summary>
+          <div className={s.menuPanel}>
+            {nav.map((l) => (
+              <Link key={l.href} href={l.href}>{l.label}</Link>
+            ))}
+          </div>
+        </details>
+        <Link className={s.cta} href="/business-check">Book a free business check</Link>
       </nav>
     </header>
   );

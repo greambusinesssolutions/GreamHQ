@@ -5,7 +5,7 @@
 const env = process.env;
 
 export const site = {
-  name: "GREAM Business Solutions",
+  name: "GREAM",
   url: "https://www.greamhq.com",
   email: "hello@greamhq.com",
   tagline: "Your Business. Greater Possibilities.",
