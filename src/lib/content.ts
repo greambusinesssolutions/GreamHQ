@@ -104,7 +104,6 @@ const partnerModelSchema = z.object({
   highlight: z.boolean().default(false),
 });
 const statsSchema = z.object({ id: z.string(), items: z.array(stat) });
-const clientSchema = z.object({ id: z.string(), name: z.string(), style: z.enum(["serif", "serif-italic", "sans", "sans-caps", "mono"]) });
 const exampleSchema = z.object({
   id: z.string(),
   label: z.string(),
@@ -159,7 +158,6 @@ export const getProducts = () => loadMarkdown("products", productSchema).sort(by
 export const getInsights = () => loadMarkdown("insights", insightSchema).sort(byOrder);
 export const getSolutions = () => loadJson("solutions.json", solutionSchema).sort(byOrder);
 export const getPartnerModels = () => loadJson("partner-models.json", partnerModelSchema).sort(byOrder);
-export const getClients = () => loadJson("clients.json", clientSchema);
 
 function one<T extends { id: string }>(list: T[], id: string, file: string): T {
   const found = list.find((x) => x.id === id);

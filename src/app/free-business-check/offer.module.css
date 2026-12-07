@@ -1,61 +1,28 @@
+/* The ad landing page (/free-business-check): one offer, the free business check. */
 .hero { padding: var(--space-24) 0; }
 .heroGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-18); align-items: start; margin-top: var(--space-12); }
 /* When the columns stack, keep the example scene at a readable width. */
 .heroGrid > figure { width: 100%; }
 .heroActions { margin-top: 36px; }
-.strip { margin-top: var(--space-24); }
-.featured { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-6); }
-/* The calculator is the page's bold moment: a display-size question, the lede under it, then the tool. */
+
+/* The calculator: a display-size question, the lede under it, then the tool. */
 .riskHead { display: flex; flex-direction: column; gap: var(--space-6); max-width: 1000px; margin-bottom: var(--space-12); }
-/* Company: one plain statement, then the detail beneath it, offset to the reading column. */
-.company { display: flex; flex-direction: column; gap: var(--space-12); }
-.company h2 { max-width: 14ch; }
-.companyBody { max-width: 620px; margin-left: auto; margin-right: 8%; }
-.compact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-6); }
-.companyText { color: var(--text); }
-.promises { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: 40px; padding-top: var(--space-6); border-top: 1px solid var(--line-on-dark); }
-.promise .pl { color: var(--accent-on-dark); margin-bottom: 6px; }
-.aboutLink { display: inline-flex; align-items: center; min-height: var(--touch-min); margin-top: var(--space-4); }
-/* Partner: its own sage band, heading left, offer and button right. */
-.partner { padding: var(--space-24) 0; }
-.partnerIn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-18); align-items: end; }
-.partnerBtn { margin-top: var(--space-8); }
-/* Insights: a white ground, each article a column with its summary, so it reads as reading, not questions. */
-.insightsBand { background: var(--paper); }
-.insights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-12); }
-.insight { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-6); border-top: 2px solid var(--line-strong); color: var(--green); text-decoration: none; }
-.insightSummary { margin-top: var(--space-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.insight { transition: border-color 0.2s; }
-.insight :global(.t-title) { text-decoration: underline transparent 1px; text-underline-offset: 6px; transition: text-decoration-color 0.2s; }
-.insight:hover, .insight:focus-visible { color: var(--green); }
-.insight:hover :global(.t-title), .insight:focus-visible :global(.t-title) { text-decoration-color: currentColor; }
-.fit { border-top: 1px solid var(--line-on-dark); padding-top: var(--space-6); }
-.fitList { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3); color: var(--text-on-dark); }
-.fitList li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; }
-.tick { width: 18px; height: 18px; margin-top: 3px; color: var(--accent-on-dark); }
+
+/* Closing call to action: the one Vermilion band. Text on Vermilion is always white. */
+.band { background: var(--action); color: var(--paper); }
+.band h2 { color: var(--paper); }
+.bandText { margin-top: var(--space-6); max-width: 640px; color: var(--paper); }
+.contactRow { margin-top: var(--space-12); gap: var(--space-6); align-items: center; }
+.contactMail { font-weight: 600; display: inline-flex; min-height: var(--touch-min); align-items: center; color: var(--paper); }
+.contactMail:hover { color: var(--green); }
+
 @container page (max-width: 1100px) {
   .heroGrid { grid-template-columns: minmax(0, 1fr); gap: var(--space-12); }
   .heroGrid > figure { max-width: 640px; }
-  .compact, .insights { grid-template-columns: minmax(0, 1fr); }
 }
 @container page (max-width: 760px) {
   .hero { padding: var(--space-12) 0 var(--space-18); }
-  .featured, .promises { grid-template-columns: minmax(0, 1fr); }
-  .companyBody { margin: 0; }
   .riskHead { margin-bottom: var(--space-8); }
   .heroActions > * { width: 100%; }
-  .strip { margin-top: var(--space-18); }
-  .partner { padding: var(--space-section-phone) 0; }
-  .partnerIn { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); align-items: start; }
 }
-.contactRow { margin-top: var(--space-12); gap: var(--space-6); align-items: center; }
-.contactMail { font-weight: 600; display: inline-flex; min-height: var(--touch-min); align-items: center; }
-
-@container page (max-width: 640px) { .strip { margin-top: 44px; } .hero { padding-bottom: 56px; } }
-
-/* Final call to action: one bold Vermilion band. Text on Vermilion is always white. */
-.band { background: var(--action); color: var(--paper); }
-.band h2 { color: var(--paper); }
-.band .contactMail { color: var(--paper); }
-.band .contactMail:hover { color: var(--green); }
-.bandText { margin-top: var(--space-6); max-width: 640px; color: var(--paper); }
+@container page (max-width: 640px) { .hero { padding-bottom: 56px; } }

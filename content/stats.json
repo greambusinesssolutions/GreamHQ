@@ -1,43 +1,5 @@
 [
  {
-  "id": "home",
-  "items": [
-   {
-    "value": "—",
-    "label": "Projects delivered"
-   },
-   {
-    "value": "—",
-    "label": "Countries served"
-   },
-   {
-    "value": "—",
-    "label": "Clients stay on support"
-   },
-   {
-    "value": "—",
-    "label": "Average client rating"
-   }
-  ]
- },
- {
-  "id": "about",
-  "items": [
-   {
-    "value": "—",
-    "label": "Projects delivered"
-   },
-   {
-    "value": "—",
-    "label": "Countries"
-   },
-   {
-    "value": "—",
-    "label": "Clients stay with us"
-   }
-  ]
- },
- {
   "id": "work",
   "items": [
    {
