@@ -15,9 +15,8 @@ We only collect what you choose to give us through the forms and links on this s
 
 | When you | We collect | So that we can |
 |---|---|---|
-| Book a free business check | Your name, business name, business email, phone number, industry, team size and your answers about your business | Arrange your call, prepare for it and follow up afterwards |
+| Book a free business check | Your name, email and anything you choose to add when you book (through Cal.com) | Arrange your call, prepare for it and follow up afterwards |
 | Apply to become a partner | Your name, role, email, company, website, country, the partnership you're interested in and who you serve | Review your application and reply |
-| Subscribe to the newsletter | Your email address | Send you one email a month, until you unsubscribe |
 | Message us on WhatsApp or by email | Whatever you choose to send | Reply to you |
 
 We use this information only for the purpose you gave it to us for. We don't sell it, and we don't add you to mailing lists you didn't ask for.
@@ -52,7 +51,7 @@ These tags load only after you say yes. If you say no, or don't answer, they nev
 
 ## How long we keep it
 
-We keep business check and partner application details for as long as we need them to work with you, and no longer than we need to. If you don't become a client, we delete your details when they're no longer needed to reply to you. Newsletter addresses are kept until you unsubscribe.
+We keep business check and partner application details for as long as we need them to work with you, and no longer than we need to. If you don't become a client, we delete your details when they're no longer needed to reply to you.
 
 ## Your rights
 

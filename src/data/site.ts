@@ -10,15 +10,14 @@ export const site = {
   email: "hello@greamhq.com",
   tagline: "Your Business. Greater Possibilities.",
   descriptor: "Products · Solutions · Services",
-  bookingUrl: env.BOOKING_URL ?? "https://cal.com/greamhq/business-check",
   endpoints: {
-    check: env.FORM_ENDPOINT_CHECK ?? "https://formspree.io/f/maeovrbp",
     partner: env.FORM_ENDPOINT_PARTNER ?? "",
-    newsletter: env.NEWSLETTER_ENDPOINT ?? "",
   },
   // WhatsApp: digits with country code; the number is never shown on the page.
   whatsapp: "2349019291681",
   whatsappMessage: "Hi, I'd like to find out more about a free business check.",
+  // Company LinkedIn page; the footer shows a LinkedIn link once this is set.
+  linkedin: "",
   // Tracking: Google Analytics, and advertising tags for retargeting. Each loads only when its ID
   // is set and the visitor says yes to cookies.
   tracking: {

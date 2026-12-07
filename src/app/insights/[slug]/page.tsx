@@ -4,6 +4,7 @@ import SectionHeading from "@/components/SectionHeading";
 import JsonLd from "@/components/JsonLd";
 import { bySlug, getInsights } from "@/lib/content";
 import { site } from "@/data/site";
+import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
 import s from "../insights.module.css";
 
@@ -43,7 +44,7 @@ export default async function Article({ params }: Params) {
             <aside className={s.next} aria-label="Talk it through">
               <p className="t-title">Want a second pair of eyes on this?</p>
               <p className="t-body muted">That&rsquo;s what the free business check is for. We&rsquo;ll look at how this works in your business today, and if you don&rsquo;t need us, we&rsquo;ll say so.</p>
-              <Link href="/#contact">Book a free business check</Link>
+              <Link href={bookHref}>Book a free business check</Link>
             </aside>
           </div>
         </div>

@@ -8,4 +8,5 @@ export const nav = [
   { href: "/insights", label: "Insights", match: "/insights" },
 ];
 
-export const bookHref = "/#contact";
+// Every "Book" button goes straight to the booking page (BOOKING_URL, set in next.config.ts).
+export const bookHref = process.env.BOOKING_URL as string;
