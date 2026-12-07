@@ -1,30 +1,52 @@
-.hero { padding: var(--space-24) 0 0; }
-.lede { margin-top: 36px; max-width: 660px; }
-.strip { margin-top: 88px; }
-.story { display: flex; flex-direction: column; gap: 20px; }
-.table { width: 100%; border-collapse: collapse; min-width: 640px; }
-.scroll { overflow-x: auto; border-top: 2px solid var(--line-strong); }
-.table th, .table td { text-align: left; padding: 20px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
-.table thead th { padding: 16px; }
-.us { color: var(--accent-text); }
-.them { color: var(--text-muted); }
-.ours { font-weight: 600; }
-.teamHead { margin-bottom: var(--space-12); }
-.linkCard { display: flex; flex-direction: column; gap: var(--space-3); padding: 40px; border: 1px solid var(--line); color: var(--green); text-decoration: none; transition: border-color 0.2s, background-color 0.2s; }
-.linkCard:hover { color: var(--green); border-color: var(--green); background: var(--mist-deep); }
-.linkGo { color: var(--accent-text); font-weight: 600; }
+/* The company page: GREAM's story, approach and beliefs. */
+.hero { padding: var(--space-24) 0 var(--space-18); }
+.heroBody { max-width: 760px; margin-top: var(--space-12); display: flex; flex-direction: column; gap: var(--space-4); }
+.heroBody :global(.actions) { margin-top: var(--space-4); }
+.now { align-self: flex-start; margin-top: var(--space-2); }
+
+/* Stacked statement: display heading, then the text offset to a reading column. */
+.statement { display: flex; flex-direction: column; gap: var(--space-12); }
+.statement h2 { max-width: 16ch; }
+.statementBody { max-width: 660px; margin-left: auto; margin-right: 6%; display: flex; flex-direction: column; gap: var(--space-4); }
+.close { color: var(--green); margin-top: var(--space-4); }
+
+/* Proof under the services: one real result. */
+.proof { margin-top: var(--space-12); padding: var(--space-8); background: var(--paper); border-left: 2px solid var(--green); display: flex; flex-direction: column; gap: var(--space-4); }
+.proof :global(.t-section) { color: var(--green); max-width: 32ch; }
+.proof :global(.text-link) { align-self: flex-start; }
+.after { margin-top: var(--space-12); }
+
+.approachHead { margin-bottom: var(--space-18); }
+
+/* How we think: four principles, then AI as a split block. */
+.principles { list-style: none; margin: var(--space-12) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-8); }
+.principles li { border-top: 1px solid var(--line-strong); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); }
+.ai { margin-top: var(--space-18); padding-top: var(--space-12); border-top: 1px solid var(--line-strong); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); }
+.ai h3 { color: var(--green); max-width: 14ch; }
+.aiBody { display: flex; flex-direction: column; gap: var(--space-4); }
+
+/* Who we help: the areas, each on a hairline row. */
+.whoText { margin-top: var(--space-6); max-width: 480px; }
+.areas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); }
+.areas li { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); color: var(--green); }
+
+/* A more intelligent way to do business: a statement on green, four short lines, then the close. */
+.way { display: flex; flex-direction: column; gap: var(--space-8); }
+.way h2 { max-width: 14ch; }
+.way > p:first-of-type { max-width: 720px; }
+.where { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-12); }
+.where li { border-top: 1px solid var(--line-on-dark); padding-top: var(--space-4); color: var(--ink-on-dark); }
+.wayClose { color: var(--ink-on-dark); }
+
 @container page (max-width: 1100px) {
+  .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @container page (max-width: 760px) {
-  .hero { padding-top: var(--space-12); }
-  .strip { margin-top: var(--space-18); }
-  .linkCard { padding: var(--space-6); }
+  .hero { padding: var(--space-12) 0; }
+  .heroBody :global(.actions) > * { width: 100%; }
+  .statementBody { margin: 0; }
+  .principles, .where, .ai { grid-template-columns: minmax(0, 1fr); }
+  .ai { gap: var(--space-6); margin-top: var(--space-12); }
+  .approachHead { margin-bottom: var(--space-12); }
+  .proof { padding: var(--space-6); }
 }
-
-.directions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-18); }
-.directions article { display: flex; flex-direction: column; gap: 10px; border-top: 2px solid rgba(241, 243, 239, 0.4); padding-top: var(--space-6); }
-.directions .first { border-top-color: var(--green); }
-.dirLabel { color: var(--label-on-dark); }
-.first .dirLabel { color: var(--accent-on-dark); }
-@container page (max-width: 1100px) { .directions { grid-template-columns: minmax(0, 1fr); } }
-@container page (max-width: 640px) { .strip { margin-top: 44px; } }
