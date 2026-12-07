@@ -33,7 +33,7 @@ export default async function ProductPage({ params }: Params) {
           <SectionHeading heading={p.name} level={1} size="display" id="p-h" />
           <p className={`t-lede ${s.lede}`}>{p.summary}</p>
           <div className={s.meta}>
-            <p className="t-body"><span className="t-label">Price</span><br />{p.price}</p>
+            {!p.price.includes("—") && <p className="t-body"><span className="t-label">Price</span><br />{p.price}</p>}
             <p className="t-body"><span className="t-label">Status</span><br />{p.status}</p>
           </div>
           <div className={`actions ${s.detailActions}`}>

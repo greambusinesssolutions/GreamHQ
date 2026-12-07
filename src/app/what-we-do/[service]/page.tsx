@@ -36,7 +36,7 @@ export default async function ServicePage({ params }: Params) {
         <div className="wrap">
           <div className={`${s.heroGrid} ${h.example ? "" : s.heroSolo}`}>
             <div>
-              <h1 className="t-display" id="svc-h">{h.heading}</h1>
+              <h1 className="t-display" id="svc-h">{h.heading.replace(/\.$/, "")}</h1>
               <p className={`t-lede ${s.lede}`}>{h.lede}</p>
               <div className={`actions ${s.actions}`}>
                 <Link className="btn btn-primary" href={bookHref}>{h.cta}</Link>
@@ -124,7 +124,7 @@ export default async function ServicePage({ params }: Params) {
 
       {(story || d.questions) && (
         <section className="section ground-paper" aria-label="Client story and questions to ask">
-          <div className={`wrap ${s.pair}`}>
+          <div className={`wrap ${s.pair} ${story ? "" : s.pairSolo}`}>
             {story && (
               <article className={s.story}>
                 <p className="t-label">Client story · {story.data.industry} · {story.data.region}</p>

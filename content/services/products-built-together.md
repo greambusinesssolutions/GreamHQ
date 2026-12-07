@@ -24,7 +24,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "A product that grows", text: "Improved every month, with a team that stays.", ours: true }
 rows:
   id: "how"
-  heading: "A partnership, not a project."
+  heading: "How a product partnership works"
   items:
     - { title: "You bring the idea", text: "The problem, the market and the people who have it.", approves: "What the product is for" }
     - { title: "We build it", text: "Design, build and testing, so it works from day one.", approves: "Each release" }
@@ -32,7 +32,7 @@ rows:
     - { title: "We keep growing it", text: "New features, support and improvement, month after month.", approves: "What comes next" }
     - { title: "We share the upside", text: "Revenue or equity, agreed per product before work begins.", approves: "The terms, in writing" }
 steps:
-  heading: "From idea to a product people pay for."
+  heading: "How we work: from idea to a product people pay for"
   items:
     - { text: "A short call about the idea and who it's for.", gets: "You get: an honest view of whether it's worth building" }
     - { text: "What the market is missing, and what the first version must do.", gets: "You get: a first version worth building" }
@@ -58,11 +58,11 @@ questions:
     - "How do we decide what to build next?"
     - "Who keeps it working after launch?"
 pricing:
-  heading: "Terms that fit the product."
+  heading: "What it costs"
   text: "Every product partnership is agreed per product: revenue share, equity or a mix, written down before any work begins."
 faqs: ["product-with-us", "ownership", "time-zones"]
 cta:
-  heading: "Build what comes next with us."
+  heading: "Tell us your idea"
   button: "Become a partner"
   href: "/partners#apply"
 ---

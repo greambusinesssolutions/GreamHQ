@@ -24,7 +24,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "Routine work handled for you", text: "Your team spends its time on customers.", ours: true }
 rows:
   id: "included"
-  heading: "Everything between the first message and the money in the bank."
+  heading: "What we set up"
   items:
     - { title: "Every enquiry in one place", text: "WhatsApp, Instagram, email, phone and website enquiries land in one list, with nothing to copy across.", approves: "Who handles each one" }
     - { title: "Follow-ups that happen on time", text: "The right person is reminded at the right time, so interested customers don't go quiet.", approves: "When and how often" }
@@ -32,7 +32,7 @@ rows:
     - { title: "Who has paid, at a glance", text: "Paid, part paid and overdue, for every customer, without scrolling through screenshots.", approves: "Anything that doesn't match" }
     - { title: "Your numbers, without asking anyone", text: "Sales, income and what you're owed, whenever you need them.", approves: "What goes in your reports" }
 steps:
-  heading: "From scattered chats to one clear system."
+  heading: "How we work: fixed price, results you can see in weeks"
   items:
     - { text: "We look at how enquiries, orders and payments run today.", gets: "You get: one picture of how it all fits together" }
     - { text: "We mark where enquiries go quiet and payments wait.", gets: "You get: where customers and money slip" }
@@ -59,10 +59,10 @@ questions:
     - "What happens when something breaks?"
     - "Who keeps it working after launch?"
 pricing:
-  heading: "Start where it matters most, with a fixed price."
+  heading: "What it costs"
   text: "Start with the part of your business that's losing the most. You get a fixed price and timeline in writing after the free check."
 faqs: ["existing-tools", "ownership", "cost", "time-zones"]
 cta:
-  heading: "Let's find what's costing you customers."
+  heading: "Find out what slow, manual work is costing you"
   button: "Book a free business check"
 ---

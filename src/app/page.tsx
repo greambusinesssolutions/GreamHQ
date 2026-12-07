@@ -4,6 +4,7 @@ import CaseCard from "@/components/CaseCard";
 import SixSteps from "@/components/SixSteps";
 import Faq from "@/components/Faq";
 import OpsPanel from "@/components/OpsPanel";
+import FactStrip from "@/components/FactStrip";
 import { getFaqs, getWork } from "@/lib/content";
 import { site } from "@/data/site";
 import { bookHref } from "@/data/nav";
@@ -23,12 +24,6 @@ const services = [
   { title: "Systems integration", text: "Connect the tools and information you already have, and get more from them instead of replacing them." },
   { title: "Digital platforms", text: "Platforms, web applications and digital experiences that serve customers and open new opportunities.", href: "/what-we-do/custom-software" },
   { title: "Technology strategy", text: "Find the opportunities, weigh up the technologies and decide your direction, from first idea to implementation." },
-];
-
-const facts = [
-  { title: "You talk to the people who build it", text: "No account managers in between." },
-  { title: "Fixed price and timeline, in writing", text: "Agreed before anything is built." },
-  { title: "Already running in production", text: "Victoria Luxury Hotel, since November 2026.", href: "/work/victoria-luxury-hotel" },
 ];
 
 const principles = [
@@ -64,7 +59,7 @@ export default function Home() {
       <section className={`dark ledger-grid ${s.hero}`} aria-labelledby="hero-title">
         <div className={`wrap ${s.heroGrid}`}>
           <div className={s.heroText}>
-            <h1 className="t-display" id="hero-title">The next generation of business operations.</h1>
+            <h1 className="t-display" id="hero-title">The next generation of business operations</h1>
             <p className="t-lede">We build technology that connects your systems, simplifies your operations and helps your business work smarter, operate better and achieve more.</p>
             <div className="actions">
               <Link className="btn btn-primary" href={bookHref}>Work with us</Link>
@@ -75,16 +70,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={`ground-deep ${s.facts}`} aria-label="Why work with us">
-        <ul className={`wrap ${s.factList}`}>
-          {facts.map((f) => (
-            <li key={f.title}>
-              <p className={s.factTitle}>{f.title}</p>
-              <p className="t-small muted">{f.href ? <Link href={f.href}>{f.text}</Link> : f.text}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <FactStrip />
 
       <section className="section" id="what-we-do" aria-labelledby="wwd-h">
         <div className="wrap">

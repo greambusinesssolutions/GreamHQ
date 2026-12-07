@@ -24,7 +24,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "It keeps improving", text: "Changes as your business grows.", ours: true }
 rows:
   id: "build"
-  heading: "Tools your team actually wants to use."
+  heading: "What we build"
   items:
     - { title: "Quoting and pricing tools", text: "Quotes in hours, not days, with your prices and rules built in.", approves: "Prices and discounts" }
     - { title: "Client onboarding", text: "New clients set up in a day, without chasing forms and documents.", approves: "What you ask for" }
@@ -32,7 +32,7 @@ rows:
     - { title: "Customer portals", text: "Ordering, booking and account pages that carry your brand.", approves: "What customers can see" }
     - { title: "Reports and dashboards", text: "One trusted view across sales, operations and finance.", approves: "What goes in them" }
 steps:
-  heading: "Built around how you work, then kept working."
+  heading: "How we work: fixed price, results you can see in weeks"
   items:
     - { text: "We learn how the work really gets done today.", gets: "You get: a shared view of the work" }
     - { text: "We find where tools and workarounds slow your team down.", gets: "You get: what's worth building" }
@@ -48,7 +48,7 @@ shortAnswer:
     - { label: "Costly", text: "It eats hours or loses customers." }
     - { label: "Specific", text: "No ready-made app does it well." }
     - { label: "Clear", text: "You can describe how it should work." }
-story: "case-04"
+story: "victoria-luxury-hotel"
 questions:
   heading: "Six questions to ask before you build"
   items:
@@ -59,7 +59,7 @@ questions:
     - "What happens when something breaks?"
     - "Who keeps it working after launch?"
 pricing:
-  heading: "Start small, with a fixed price."
+  heading: "What it costs"
   text: "We start with the one job that costs the most, so you see value early. You get a fixed price and timeline in writing after the free check."
 faqs: ["ownership", "existing-tools", "cost", "time-zones"]
 cta:

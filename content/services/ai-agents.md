@@ -30,7 +30,7 @@ stages:
     - { label: "Stage 4 · Where we build", title: "Routine work handled for you", text: "Your team spends its time on customers.", ours: true }
 rows:
   id: "agents"
-  heading: "Each agent does one job, well."
+  heading: "What your agents handle"
   items:
     - { title: "Enquiry agent", text: "Replies to WhatsApp, Instagram, email and website enquiries at any hour and logs each one.", approves: "Prices, discounts, anything unusual" }
     - { title: "Follow-up agent", text: "Reminds interested customers at the right time, so nobody goes quiet.", approves: "The message templates" }
@@ -38,7 +38,7 @@ rows:
     - { title: "Daily report agent", text: "Sends the owner a short summary of sales, payments and what's owed.", approves: "What goes in the report" }
     - { title: "Custom agent", text: "Any repeated job with clear rules, built around your process.", approves: "Agreed with you" }
 steps:
-  heading: "From one job to a working team of agents."
+  heading: "How we work: fixed price, results you can see in weeks"
   items:
     - { text: "We learn how your team spends its day.", gets: "You get: a list of the routine jobs" }
     - { text: "We find the work that eats your team's time.", gets: "You get: the jobs worth automating" }
@@ -54,9 +54,6 @@ shortAnswer:
     - { label: "Predictable", text: "The right answer is usually clear." }
     - { label: "Costly when missed", text: "A slip loses a customer or money." }
     - { label: "Easy to check", text: "A person can see if it's right." }
-story: "case-02"
-storyCard:
-  text: "Result to come."
 questions:
   heading: "Six questions to ask any AI provider"
   items:
@@ -67,8 +64,8 @@ questions:
     - "What happens when it gets something wrong?"
     - "Who keeps it working after launch?"
 pricing:
-  heading: "Start small, with a fixed price."
-  text: "Pilots start from $— and take about — weeks. You get a fixed price in writing after the free check."
+  heading: "What it costs"
+  text: "We start with one small pilot on one job. You get a fixed price and timeline in writing after the free check."
 faqs: ["agent-alone", "existing-tools", "agent-ownership", "time-zones"]
 cta:
   heading: "Find the first job worth automating."

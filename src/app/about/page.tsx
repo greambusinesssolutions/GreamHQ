@@ -56,7 +56,7 @@ export default function About() {
 
       <section className="section ground-paper" aria-labelledby="why-h">
         <div className="wrap cols-2">
-          <SectionHeading heading="Built from real business problems." id="why-h" />
+          <SectionHeading heading="Why GREAM exists" id="why-h" />
           <div className={`t-lede ${s.story}`}>
             <p>Across every market we work in, we saw the same thing. Customers lost between the first message and the payment. Teams chasing information instead of serving people. Owners unable to see how their business was really doing.</p>
             <p>So we focus on fixing exactly that, with products you can start using this week, solutions set up around how you work, and partners who stay for the long run.</p>
@@ -66,7 +66,7 @@ export default function About() {
 
       <section className="section dark ledger-grid" aria-labelledby="going-h">
         <div className="wrap">
-          <h2 className="t-display" id="going-h">Every ambitious business, in any market, running as well as the best in the world.</h2>
+          <h2 className="t-display" id="going-h">Every ambitious business, in any market, running as well as the best in the world</h2>
           <div className={s.directions}>
             {directions.map((d, i) => (
               <article key={d.label} className={i === 0 ? s.first : undefined}>
@@ -81,14 +81,14 @@ export default function About() {
 
       <section className="section" aria-labelledby="count-h">
         <div className="wrap">
-          <SectionHeading heading="Five promises, every time." id="count-h" className="head-block" />
+          <SectionHeading heading="What you can count on" id="count-h" className="head-block" />
           <IndexRows rows={promises} />
         </div>
       </section>
 
       <section className="section ground-sage" aria-labelledby="choose-h">
         <div className="wrap">
-          <SectionHeading heading="More than a supplier." id="choose-h" className="head-block" />
+          <SectionHeading heading="How we're different from a typical supplier" id="choose-h" className="head-block" />
           <div className={s.scroll}>
             <table className={`t-body ${s.table}`}>
               <caption className="sr-only">How GREAM Business Solutions differs from a typical supplier</caption>
@@ -116,7 +116,7 @@ export default function About() {
       <section className="section" aria-labelledby="team-h">
         <div className="wrap">
           <div className={`head-split ${s.teamHead}`}>
-            <SectionHeading heading="The people behind the work." id="team-h" />
+            <SectionHeading heading="Who you'll work with" id="team-h" />
             <p className="t-lede">A focused team that works across time zones and uses the best tools available, including AI, to move faster without cutting corners. You speak directly to the people doing the work.</p>
           </div>
           <IndexRows rows={team} />
@@ -133,7 +133,7 @@ export default function About() {
         </div>
       </section>
 
-      <ClosingCta heading="Build what comes next with us." />
+      <ClosingCta heading="Talk to the people who'll build it" />
     </>
   );
 }

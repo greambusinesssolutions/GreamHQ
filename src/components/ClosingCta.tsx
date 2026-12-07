@@ -10,7 +10,7 @@ export default function ClosingCta({ heading, text, button = "Book a free busine
   return (
     <section className="section ground-sage ledger-grid" id={id} aria-labelledby={`${id}-h`}>
       <div className="wrap">
-        <h2 className={`t-display ${s.h}`} id={`${id}-h`}>{heading}</h2>
+        <h2 className={`t-display ${s.h}`} id={`${id}-h`}>{heading.replace(/\.$/, "")}</h2>
         {text && <p className={`t-lede ${s.txt}`}>{text}</p>}
         <div className={`actions ${s.row}`}>
           <Link className="btn btn-primary" href={href}>

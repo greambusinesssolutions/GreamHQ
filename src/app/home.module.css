@@ -7,12 +7,6 @@
 .heroText h1 { color: var(--ink-on-dark); font-size: clamp(44px, 5.2cqi, 76px); }
 .heroText :global(.t-lede) { max-width: 560px; color: var(--text-on-dark); }
 
-/* Three facts in a quiet strip, each under a hairline. */
-.facts { padding: var(--space-12) 0; }
-.factList { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-8); }
-.factList li { border-top: 1px solid var(--line-strong); padding-top: var(--space-4); display: flex; flex-direction: column; gap: var(--space-1); }
-.factTitle { font: 600 16px/1.35 var(--font-sans); color: var(--green); }
-
 /* What we do: a grid of cards, the last one a dark invitation. */
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
 .cards > li { display: flex; }
@@ -51,8 +45,7 @@
 @container page (max-width: 760px) {
   .hero { padding: var(--space-12) 0 var(--space-18); }
   .heroText :global(.actions) > * { width: 100%; }
-  .factList, .cards, .principles { grid-template-columns: minmax(0, 1fr); }
-  .factList { gap: var(--space-6); }
+  .cards, .principles { grid-template-columns: minmax(0, 1fr); }
   .card { padding: var(--space-6); }
   .aiLine { margin-top: var(--space-12); }
 }

@@ -58,3 +58,4 @@
 .band h2 { color: var(--paper); }
 .band .contactMail { color: var(--paper); }
 .band .contactMail:hover { color: var(--green); }
+.bandText { margin-top: var(--space-6); max-width: 640px; color: var(--paper); }

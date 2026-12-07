@@ -49,3 +49,9 @@
 .heroSolo .lede { max-width: 660px; }
 @container page (max-width: 640px) { .strip { margin-top: 44px; } }
 @container page (max-width: 1100px) { .heroGrid > figure { margin-top: 0; max-width: 640px; } }
+/* No client story for this service: the questions take the full width, in two columns. */
+.pairSolo { grid-template-columns: minmax(0, 1fr); }
+.pairSolo .qList { columns: 2; column-gap: var(--space-12); }
+@container page (max-width: 760px) { .pairSolo .qList { columns: 1; } }
+/* Beside the example scene, the hero headline steps down a size so it doesn't wrap word by word. */
+.heroGrid:not(.heroSolo) h1 { font-size: clamp(44px, 4.4cqi, 68px); }

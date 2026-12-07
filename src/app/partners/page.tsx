@@ -65,7 +65,7 @@ export default function Partners() {
 
       <section className="section dark ledger-grid" aria-labelledby="ph-h">
         <div className="wrap">
-          <SectionHeading heading="Built for deals, not paperwork." id="ph-h" className="head-block" />
+          <SectionHeading heading="How partnering works" id="ph-h" className="head-block" />
           <ol className={s.steps}>
             {how.map(([k, v]) => (
               <li key={k} className={s.step}><p className={`t-label ${s.stepLabel}`}>{k}</p><p className="t-small muted">{v}</p></li>
@@ -84,7 +84,7 @@ export default function Partners() {
       <section className="section" id="apply" aria-labelledby="apply-h">
         <div className={`wrap ${s.apply}`}>
           <div>
-            <SectionHeading heading="Let's see what we can build together." id="apply-h" />
+            <SectionHeading heading="Apply to become a partner" id="apply-h" />
             <div className={s.faq}><Faq items={getFaqs(["referral-paid", "client-relationship", "partners-worldwide"])} /></div>
           </div>
           <PartnerForm />

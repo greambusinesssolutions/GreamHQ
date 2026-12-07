@@ -57,12 +57,14 @@ export default async function CasePage({ params }: Params) {
         </section>
       )}
 
+      {related.length > 0 && (
       <section className="section ground-paper" aria-labelledby="rel-h">
         <div className="wrap">
           <SectionHeading heading="More results like this." id="rel-h" className="head-block" />
           <div className={s.related}>{related.map((w) => <CaseCard key={w.slug} entry={w} variant="grid" />)}</div>
         </div>
       </section>
+      )}
 
       <ClosingCta heading="Want results like these in your business?" />
     </>

@@ -27,7 +27,7 @@ export default function Products() {
       <section className={`section ${s.listSection}`} aria-labelledby="list-h">
         <div className="wrap">
           <div className="head-row">
-            <SectionHeading heading="Subscribe and start this week." id="list-h" />
+            <SectionHeading heading="Products you can start using this week" id="list-h" />
             <p className={`t-body muted ${s.side}`}>Simple monthly plans. Cancel any time. Your data stays yours.</p>
           </div>
           <div className={s.grid}>{getProducts().map((p) => <ProductCard key={p.slug} entry={p} />)}</div>
@@ -37,7 +37,7 @@ export default function Products() {
       <section className="section ground-sage" aria-labelledby="sol-h">
         <div className="wrap">
           <div className="head-split">
-            <SectionHeading heading="Proven answers, set up for you." id="sol-h" />
+            <SectionHeading heading="Solutions we set up for you" id="sol-h" />
             <p className="t-lede">Each solution has worked for businesses like yours. We fit it to how you run, and you see results in weeks, not months.</p>
           </div>
           <IndexRows rows={getSolutions().map((x) => ({ title: x.title, meta: x.audience, text: x.outcome, href: bookHref }))} />
@@ -46,7 +46,7 @@ export default function Products() {
 
       <section className="section" aria-labelledby="which-h">
         <div className={`wrap cols-2 ${s.center}`}>
-          <SectionHeading heading="Product, solution or something new?" id="which-h" />
+          <SectionHeading heading="Which one is right for you?" id="which-h" />
           <div className={s.choices}>
             <div className={s.choice}><p className={s.choiceTitle}>Choose a product</p><p className={`t-small muted ${s.choiceText}`}>When it already does what you need. Start today.</p></div>
             <div className={s.choice}><p className={s.choiceTitle}>Choose a solution</p><p className={`t-small muted ${s.choiceText}`}>When you need it fitted to how your business runs.</p></div>
