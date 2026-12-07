@@ -76,7 +76,7 @@ export default function Home() {
         <div className="wrap">
           <div className="head-split">
             <SectionHeading heading="What we fix" id="wwd-h" />
-            <p className="t-lede">Systems are fragmented, information is disconnected and too much work is still manual. We connect it, simplify it and let intelligent systems take on more of it.</p>
+            <p className="t-lede">Lost enquiries, retyped orders, payments nobody chased and numbers you can&apos;t trust. We connect your tools, simplify the work and let intelligent systems take on more of it.</p>
           </div>
           <ul className={s.cards}>
             {services.map((x) => (
