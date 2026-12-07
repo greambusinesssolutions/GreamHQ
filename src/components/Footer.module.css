@@ -1,6 +1,7 @@
 .foot { background: var(--green); color: var(--text-on-dark); }
 .in { display: flex; flex-wrap: wrap; gap: var(--space-8); justify-content: space-between; padding-top: 56px; padding-bottom: 56px; font: 400 13.5px / 1.45 var(--font-sans); }
-.name { margin-bottom: 6px; color: var(--ink-on-dark); font-weight: 600; letter-spacing: 0.04em; }
+/* The official logo (Reverse, on Ledger Green). */
+.logo { display: block; height: 40px; width: auto; margin-bottom: var(--space-3); }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); }
 .links a, .links button { color: var(--ink-on-dark); text-underline-offset: 3px; }
 .links a:hover, .links button:hover { color: var(--ink-on-dark); }

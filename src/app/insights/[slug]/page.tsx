@@ -14,11 +14,10 @@ export const dynamicParams = false;
 export const generateStaticParams = () => getInsights().map((x) => ({ slug: x.slug }));
 type Params = { params: Promise<{ slug: string }> };
 
-// Hidden with the rest of Insights until it's approved.
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const d = bySlug(getInsights(), slug, "insights").data;
-  return { ...pageMeta({ title: `${d.title} · GREAM`, description: d.summary, path: `/insights/${slug}` }), robots: { index: false, follow: false } };
+  return pageMeta({ title: `${d.title} · GREAM`, description: d.summary, path: `/insights/${slug}` });
 }
 
 /** An article: the statement hero, the short answer, the body and a way to talk it through. */
@@ -29,7 +28,7 @@ export default async function Article({ params }: Params) {
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: d.title, description: d.summary, author: { "@type": "Organization", name: site.name }, publisher: { "@type": "Organization", name: site.name }, mainEntityOfPage: `${site.url}/insights/${slug}` }} />
       <Hero title={d.title} lede={d.summary} notes={[{ label: d.type, text: `${minutes} min read` }]} />
-      <Section labelledBy="hero-title">
+      <Section ground="mist" labelledBy="hero-title">
         <aside className={s.answer} aria-label="The short answer">
           <p className={s.label}>The short answer</p>
           <p className={s.answerText}>{d.shortAnswer}</p>

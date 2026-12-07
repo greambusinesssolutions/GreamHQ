@@ -8,8 +8,7 @@ import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 import s from "./insights.module.css";
 
-// Hidden until it's approved: out of the menu and the sitemap, and not indexed (gream-site-handoff/HANDOFF.md).
-export const metadata = { ...pageMeta({ title: "Insights · GREAM", description: "Plain guides on getting paid, winning customers and running a business with less manual work.", path: "/insights" }), robots: { index: false, follow: false } };
+export const metadata = pageMeta({ title: "Insights · GREAM", description: "Plain guides on getting paid, winning customers and running a business with less manual work.", path: "/insights" });
 
 /** Article grid and newsletter (gream-site-handoff/preview/Insights.html), filled with the real articles in content/insights. */
 export default function Insights() {

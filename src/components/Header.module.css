@@ -1,8 +1,8 @@
 .header { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; justify-content: space-between; padding-top: var(--space-6); padding-bottom: var(--space-6); }
 
-/* TODO(logo): the stand-in wordmark is live type until the official SVG arrives. */
-.brand { display: flex; align-items: center; gap: 10px; min-height: var(--touch-min); text-decoration: none; }
-.word { font: 600 18px / 1 var(--font-sans); letter-spacing: 0.04em; color: var(--green); }
+/* The official logo (Primary). 40px tall keeps the full lockup above its 120px minimum width. */
+.brand { display: flex; align-items: center; min-height: var(--touch-min); text-decoration: none; }
+.logo { display: block; height: 40px; width: auto; }
 
 .links { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font: 400 15px / 1.55 var(--font-sans); }
 .links a { color: var(--green); text-underline-offset: 3px; }

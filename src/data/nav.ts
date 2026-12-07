@@ -1,10 +1,10 @@
 // Menu and booking links: shared by server and client components.
-// Insights stays out of the menu until real articles exist.
 export const nav = [
   { href: "/what-we-do", label: "What we do" },
   { href: "/products", label: "Products" },
   { href: "/work", label: "Work" },
   { href: "/company", label: "Company" },
+  { href: "/insights", label: "Insights" },
 ];
 
 // Every "Book a free business check" button opens the four-step business check.

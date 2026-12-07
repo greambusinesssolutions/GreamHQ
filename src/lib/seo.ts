@@ -18,7 +18,7 @@ export const organizationLd = {
   name: site.name,
   url: site.url,
   email: site.email,
-  logo: `${site.url}/logo/gream-mark.svg`,
+  logo: `${site.url}/logo/GREAM_Mark_Green.svg`,
   slogan: site.tagline,
 };
 

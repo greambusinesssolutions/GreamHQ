@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CookieSettingsButton } from "./Tracking";
 import { site } from "@/data/site";
+import Logo from "./Logo";
 import s from "./Footer.module.css";
 
 export default function Footer() {
@@ -9,7 +10,7 @@ export default function Footer() {
     <footer className={s.foot}>
       <div className={`wrap ${s.in}`}>
         <div>
-          <p className={s.name}>GREAM</p>
+          <Logo variant="reverse" className={s.logo} />
           <p>Building the infrastructure for more intelligent businesses.</p>
         </div>
         <div className={s.links}>
