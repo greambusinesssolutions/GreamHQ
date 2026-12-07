@@ -1,0 +1,5 @@
+/* Offer landing pages (gream-site-handoff/preview/Offer.html). Layout only; the parts are shared components. */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--space-6); }
+.gap { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
+.gapText { flex: 1 1 380px; }
+.gapPanel { flex: 1.2 1 520px; min-width: 0; }

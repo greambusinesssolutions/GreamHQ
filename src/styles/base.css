@@ -28,8 +28,7 @@ body {
 :where(h1, h2, h3, h4, p, figure, blockquote, dl, dd, ol, ul) {
   margin: 0;
 }
-:where(ol, ul)[role="list"],
-:where(ol, ul).bare {
+:where(ol, ul)[role="list"] {
   list-style: none;
   padding: 0;
 }
@@ -120,59 +119,18 @@ textarea {
 }
 
 /* ---------- Type: the nine digital styles in tokens.json, and nothing else ---------- */
-.t-display {
-  font: 400 clamp(48px, 7.2cqi, 100px) / 0.96 var(--font-display);
-  letter-spacing: -0.018em;
-}
-.t-section {
-  font: 400 clamp(40px, 5.2cqi, 70px) / 1.02 var(--font-display);
-  letter-spacing: -0.012em;
-}
-.t-title {
-  font: 400 clamp(28px, 2.4cqi, 34px) / 1.15 var(--font-display);
-}
-.t-display, .t-section, .t-title { text-wrap: balance; }
-.t-card {
-  font: 600 21px / 1.3 var(--font-sans);
-}
-.t-lede {
-  font: 400 clamp(18px, 1.5cqi, 21px) / 1.6 var(--font-sans);
-  color: var(--text);
-  max-width: 620px;
-}
 .t-body {
   font: 400 17px / 1.6 var(--font-sans);
 }
 .t-small {
   font: 400 15px / 1.55 var(--font-sans);
 }
-.t-caption {
-  font: 400 13.5px / 1.45 var(--font-sans);
-}
 /* Small labels: sentence case in the sans, so they read as words, not chrome. */
-.t-label {
-  font: 500 13px / 1.35 var(--font-sans);
-  color: var(--text-muted);
-}
 @container page (max-width: 760px) {
   body,
   .t-body {
     font-size: 16px;
   }
-}
-:where(.t-display, .t-section, .t-title) em {
-  font-style: inherit;
-  color: inherit;
-}
-.muted {
-  color: var(--text);
-}
-.dark .muted,
-.dark .t-lede {
-  color: var(--text-on-dark);
-}
-.dark .t-label {
-  color: var(--label-on-dark);
 }
 
 
@@ -181,76 +139,18 @@ textarea {
   padding: var(--space-34) 0;
   scroll-margin-top: var(--nav-height);
 }
-.section.tight-top {
-  padding-top: 0;
-}
 @container page (max-width: 760px) {
   .section {
     padding: var(--space-section-phone) 0;
   }
-  .section.tight-top {
-    padding-top: 0;
-  }
-}
-.ground-sage {
-  background: var(--sage);
-}
-.ground-deep {
-  background: var(--mist-deep);
-}
-.ground-paper {
-  background: var(--paper);
 }
 .dark {
   background-color: var(--green);
   color: var(--ink-on-dark);
 }
 /* The faint vertical ledger grid behind heroes and dark call-to-action bands */
-.ledger-grid {
-  background-image: repeating-linear-gradient(90deg, rgba(13, 43, 35, 0.05) 0 1px, transparent 1px 110px);
-}
-.dark.ledger-grid {
-  background-image: repeating-linear-gradient(90deg, rgba(241, 243, 239, 0.05) 0 1px, transparent 1px 110px);
-}
-.rule-top {
-  border-top: 2px solid var(--line-strong);
-}
-.dark .rule-top {
-  border-top-color: var(--line-on-dark);
-}
 
 /* ---------- Section head: heading left, lede right ---------- */
-.head-split {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: var(--space-18);
-  align-items: end;
-  margin-bottom: var(--space-12);
-}
-.head-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: var(--space-6);
-  flex-wrap: wrap;
-  margin-bottom: var(--space-12);
-}
-.cols-2 {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: var(--space-24);
-  align-items: start;
-}
-@container page (max-width: 1100px) {
-  .head-split,
-  .cols-2 {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-6);
-  }
-  .cols-2 {
-    gap: var(--space-12);
-  }
-}
 
 /* ---------- Buttons: primary (Vermilion, one per screen), ink, line ---------- */
 .btn {
@@ -266,28 +166,6 @@ textarea {
   text-decoration: none;
   cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s, color 0.2s;
-}
-.btn .arr {
-  transition: transform 0.2s;
-}
-.btn:hover .arr {
-  transform: translateX(4px);
-}
-.btn-primary {
-  background: var(--action);
-  color: var(--paper);
-}
-.btn-primary:hover {
-  background: var(--action-hover);
-  color: var(--paper);
-}
-.btn-ink {
-  background: var(--green);
-  color: var(--ink-on-dark);
-}
-.btn-ink:hover {
-  background: var(--green-raised);
-  color: var(--ink-on-dark);
 }
 .btn-line {
   background: transparent;
@@ -306,11 +184,6 @@ textarea {
   border-color: var(--ink-on-dark);
   color: var(--ink-on-dark);
 }
-.btn-sm {
-  min-height: var(--touch-min);
-  padding: 0 20px;
-  font-size: 15px;
-}
 .btn[disabled] {
   opacity: 0.7;
   cursor: progress;
@@ -320,22 +193,8 @@ textarea {
     text-align: center;
   }
 }
-.text-link {
-  font-weight: 600;
-}
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.head-block { margin-bottom: var(--space-18); }
-@container page (max-width: 760px) { .head-block { margin-bottom: var(--space-12); } }
 
 /* Vertical rhythm for simple stacked content */
-.stack > * + * { margin-top: var(--space-8); }
-.show-more { display: flex; justify-content: center; margin-top: var(--space-12); }
 .text-page { max-width: 720px; }
 .text-page > * + * { margin-top: var(--space-4); }
 .text-page h2 { font: 400 clamp(28px, 2.4cqi, 34px) / 1.15 var(--font-display); margin-top: var(--space-8); }
@@ -365,11 +224,7 @@ a:active, button:active, summary:active { transform: scale(0.97); }
 
 /* ---------- Phone (under 640px), from the updated designs ---------- */
 @container page (max-width: 640px) {
-  .t-display { font-size: 46px; line-height: 1; }
-  .t-section { font-size: 38px; line-height: 1.04; }
   .section { padding: 64px 0; }
-  .section.tight-top { padding-top: 0; }
-  .head-block { margin-bottom: 44px; }
 }
 
 
@@ -377,19 +232,12 @@ a:active, button:active, summary:active { transform: scale(0.97); }
 
 /* A faint ledger grid drifts slowly behind each page's hero. */
 @keyframes drift { to { transform: translateX(110px); } }
-main > section:first-of-type.ledger-grid { position: relative; isolation: isolate; overflow: hidden; background-image: none; }
-main > section:first-of-type.ledger-grid::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: repeating-linear-gradient(90deg, rgba(13, 43, 35, 0.05) 0 1px, transparent 1px 110px); }
 
 /* Hover and touch: cards lift with a soft shadow; arrows slide 4px. */
 @media (hover: hover) {
   /* Clickable cards answer the pointer: the border darkens and the card's title underlines. */
-  .lift { transition: border-color 0.2s, background-color 0.2s; }
-  .lift:hover { border-color: var(--line-strong); }
-  .lift :is(h2, h3, h4) { text-decoration: underline transparent 1px; text-underline-offset: 6px; transition: text-decoration-color 0.2s; }
-  .lift:hover :is(h2, h3, h4) { text-decoration-color: currentColor; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .lift:hover { transform: none; }
 }

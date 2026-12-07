@@ -9,7 +9,8 @@ if (process.env.PREVIEW_MODE === "true") {
 }
 const out = new URL("../out", import.meta.url).pathname;
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
-const skip = /^(404|_not-found|.*__none)/;
+// Insights stays out of the sitemap until it is approved (see gream-site-handoff/HANDOFF.md).
+const skip = /^(404|_not-found|.*__none|insights)/;
 const urls = walk(out)
   .filter((f) => f.endsWith(".html"))
   .map((f) => relative(out, f).replace(/\.html$/, "").replace(/(^|\/)index$/, ""))

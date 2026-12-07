@@ -1,61 +1,83 @@
 import Link from "next/link";
-import SectionHeading from "@/components/SectionHeading";
-import ProductCard from "@/components/ProductCard";
-import IndexRows from "@/components/IndexRows";
-import ClosingCta from "@/components/ClosingCta";
-import { getProducts, getSolutions } from "@/lib/content";
+import Hero from "@/components/Hero";
+import Section, { DarkGridSection, SplitSection, SectionHead, SplitHead } from "@/components/Section";
+import Rows from "@/components/Rows";
+import ExampleTag from "@/components/ExampleTag";
+import CTABand from "@/components/CTABand";
+import { getProducts } from "@/lib/content";
 import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
 import s from "./products.module.css";
 
 export const metadata = pageMeta({
-  title: "Products and solutions · GREAM Business Solutions",
-  description: "Products you can subscribe to today, and proven solutions we set up around your business. Both get you results faster than starting from scratch.",
+  title: "Products · GREAM",
+  description: "Products you can start with this week, and proven solutions we set up around your business.",
   path: "/products",
 });
 
+/** Products (early access) and solutions (gream-site-handoff/preview/Products.html). Products come from content/products. */
 export default function Products() {
+  const products = getProducts();
   return (
     <>
-      <section className={`ledger-grid ${s.hero}`} aria-labelledby="prod-h">
-        <div className="wrap">
-          <SectionHeading heading="Ready to use. Ready to grow with." level={1} size="display" id="prod-h" />
-          <p className={`t-lede ${s.lede}`}>Products you can subscribe to today, and proven solutions we set up around your business. Both get you results faster than starting from scratch.</p>
-        </div>
-      </section>
+      <Hero
+        size="lg"
+        title="Ready to use. Ready to grow with."
+        lede="Products you can start with this week, and proven solutions we set up around your business."
+        notes={[
+          { label: "Products", text: "Simple apps that do one job well." },
+          { label: "Solutions", text: "Proven answers, fitted to how you work." },
+        ]}
+        cta={{ label: "Book a free business check", href: bookHref }}
+      />
 
-      <section className={`section ${s.listSection}`} aria-labelledby="list-h">
-        <div className="wrap">
-          <div className="head-row">
-            <SectionHeading heading="Products you can start using this week" id="list-h" />
-            <p className={`t-body muted ${s.side}`}>Simple monthly plans. Cancel any time. Your data stays yours.</p>
+      <Section ground="sage" labelledBy="products-h">
+        <SectionHead id="products-h" title="Products" lede="Early access is open now." />
+        <div className={s.grid}>
+          {products.map(({ slug, data: p }) => (
+            <article key={slug} className={s.product}>
+              <div className={s.top}>
+                <h3 className={s.name}>{p.name}</h3>
+                <ExampleTag className={s.status}>{p.status.toUpperCase()}</ExampleTag>
+              </div>
+              <p className={s.audience}>{p.audience}</p>
+              <p className={s.summary}>{p.summary}</p>
+              <Link className={s.request} href={bookHref}>Request early access</Link>
+            </article>
+          ))}
+        </div>
+      </Section>
+
+      <DarkGridSection labelledBy="solutions-h" className={s.solutions}>
+        <div className={s.solutionsText}>
+          <SplitHead id="solutions-h" title="Solutions, set up for you" lede="Proven answers to common problems, fitted to how your business works. Each starts with a free business check." />
+        </div>
+        <div className={s.solutionsRows}>
+          <Rows
+            dark
+            items={[
+              { title: "Enquiry to payment", text: "For businesses that sell through chats and calls. Every enquiry followed up until it is paid." },
+              { title: "Hospitality suite", text: "For hotels, guesthouses and restaurants. Bookings, bills and payments in one place." },
+              { title: "Clinic bookings", text: "Fewer missed appointments, deposits taken up front." },
+              { title: "Orders and credit", text: "For distributors and wholesalers. Know who owes what, and collect it." },
+              { title: "Memberships and renewals", text: "For gyms, studios and clubs. Renewals without chasing." },
+            ]}
+          />
+        </div>
+      </DarkGridSection>
+
+      <SplitSection
+        labelledBy="fit-h"
+        left={{ basis: 400, children: <SplitHead id="fit-h" title="Product, solution or something new?" lede="Tell us what you want to achieve and we will point you to the right one, or build something new with you." /> }}
+        right={{ grow: 1.1, basis: 480, children: (
+          <div className={s.actions}>
+            <Link className={s.button} href={bookHref}>Find the right fit</Link>
+            <Link className={s.link} href="/partners">Build a product with us</Link>
           </div>
-          <div className={s.grid}>{getProducts().map((p) => <ProductCard key={p.slug} entry={p} />)}</div>
-        </div>
-      </section>
+        ) }}
+      />
 
-      <section className="section ground-sage" aria-labelledby="sol-h">
-        <div className="wrap">
-          <div className="head-split">
-            <SectionHeading heading="Solutions we set up for you" id="sol-h" />
-            <p className="t-lede">Each solution has worked for businesses like yours. We fit it to how you run, and you see results in weeks, not months.</p>
-          </div>
-          <IndexRows rows={getSolutions().map((x) => ({ title: x.title, meta: x.audience, text: x.outcome, href: bookHref }))} />
-        </div>
-      </section>
-
-      <section className="section" aria-labelledby="which-h">
-        <div className={`wrap cols-2 ${s.center}`}>
-          <SectionHeading heading="Which one is right for you?" id="which-h" />
-          <div className={s.choices}>
-            <div className={s.choice}><p className={s.choiceTitle}>Choose a product</p><p className={`t-small muted ${s.choiceText}`}>When it already does what you need. Start today.</p></div>
-            <div className={s.choice}><p className={s.choiceTitle}>Choose a solution</p><p className={`t-small muted ${s.choiceText}`}>When you need it fitted to how your business runs.</p></div>
-            <div className={s.choice}><p className={s.choiceTitle}>Build something new</p><p className={`t-small muted ${s.choiceText}`}>When nothing fits yet. <Link href="/partners">Or build a product with us</Link></p></div>
-          </div>
-        </div>
-      </section>
-
-      <ClosingCta heading="Find the right fit for your business." />
+      <CTABand heading="Start this week. See results in weeks." />
     </>
   );
 }

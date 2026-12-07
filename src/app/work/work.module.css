@@ -1,28 +1,5 @@
-.hero { padding: var(--space-24) 0 var(--space-18); }
-.lede { margin-top: var(--space-8); max-width: 640px; }
-.strip { margin-top: 88px; }
-.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
-.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: var(--space-12); border-top: 2px solid var(--line-strong); }
-.fact { padding: 20px var(--space-6) 0 0; display: flex; flex-direction: column; gap: var(--space-2); }
-.result { display: flex; align-items: baseline; gap: var(--space-6); flex-wrap: wrap; margin-top: var(--space-12); padding: var(--space-8) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.resultValue { color: var(--accent-text); font-size: clamp(48px, 7.2cqi, 100px); line-height: 0.96; }
-.blocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); }
-.block { border-top: 2px solid var(--line-strong); padding-top: 20px; display: flex; flex-direction: column; gap: var(--space-3); }
-.prose { max-width: 720px; margin-top: var(--space-18); }
-/* The case story, set like an article body (insights.module.css .body). */
-.prose > :global(* + *) { margin-top: var(--space-6); }
-.prose :global(h2) { font: 400 clamp(28px, 2.4cqi, 34px)/1.15 var(--font-display); color: var(--green); text-wrap: balance; }
-.prose :global(* + h2) { margin-top: var(--space-12); }
-.prose :global(h2 + *) { margin-top: var(--space-4); }
-.prose :global(strong) { font-weight: 600; color: var(--green); }
-.prose :global(ul) { padding-left: 1.25em; display: flex; flex-direction: column; gap: var(--space-3); }
-.related { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
-@container page (max-width: 1100px) { .grid, .related { grid-template-columns: repeat(2, minmax(0, 1fr)); } .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-6); } }
-@container page (max-width: 760px) {
-  .hero { padding: var(--space-12) 0; }
-  .strip { margin-top: var(--space-18); }
-  .grid, .related, .blocks { grid-template-columns: minmax(0, 1fr); }
-}
-@container page (max-width: 640px) { .strip { margin-top: 44px; } }
-.grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-@container page (max-width: 760px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+/* Work (gream-site-handoff/preview/Work.html). Layout only; the parts are shared components. */
+.hotel { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
+.hotelText { flex: 1 1 380px; }
+.hotelPanel { flex: 1.2 1 520px; min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: var(--space-6); }

@@ -1,0 +1,10 @@
+.rows { border-top: 2px solid var(--green); }
+.row { display: flex; flex-wrap: wrap; gap: var(--space-6); padding: 22px 0; border-bottom: 1px solid var(--line); }
+.h { flex: 0 1 300px; font: 600 21px / 1.3 var(--font-sans); color: var(--green); }
+.p { flex: 1 1 460px; font: 400 17px / 1.6 var(--font-sans); color: var(--text); }
+
+/* On Ledger Green: Mist rules and text. */
+.dark { border-top-color: var(--mist); }
+.dark .row { border-bottom-color: var(--line-on-dark); }
+.dark .h { color: var(--ink-on-dark); }
+.dark .p { color: var(--text-on-dark); }

@@ -2,7 +2,7 @@
 name: "Front Desk"
 audience: "For any business"
 status: "Coming soon"
-summary: "An assistant that answers common questions on WhatsApp and the web, any time."
+summary: "Answers common questions on WhatsApp and your website, any time of day."
 price: "Join the waitlist"
 cta: "Notify me"
 order: 4

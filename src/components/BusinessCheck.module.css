@@ -1,0 +1,42 @@
+/* The page's one raised card. */
+/* 480px of content plus its padding and border, as the design sizes it. */
+.card { flex: 1 1 562px; padding: 40px; background: var(--paper); border: 1px solid var(--line); border-top: 2px solid var(--green); box-shadow: var(--shadow-card); }
+.step { display: flex; flex-direction: column; gap: 20px; }
+.step[hidden], .done[hidden] { display: none; }
+
+.count { font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
+.bars { display: flex; gap: 6px; }
+.bars span { flex: 1; height: 4px; background: var(--line); }
+.bars .on { background: var(--green); }
+.h { margin-top: var(--space-2); font: 400 40px / 1.1 var(--font-display); color: var(--green); }
+.h:focus, .doneH:focus { outline: none; }
+
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font: 500 13px / 1.35 var(--font-sans); color: var(--green); }
+.field input { min-height: var(--touch-min); padding: 14px 16px; font: 400 16px / 1.2 var(--font-sans); color: var(--green); background: var(--field); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.field input[aria-invalid="true"] { border-color: var(--error); background: var(--error-ground); }
+
+.choices { margin: 0; padding: 0; border: 0; display: grid; gap: 10px; }
+.choice { display: flex; gap: var(--space-3); align-items: center; min-height: var(--touch-min); padding: 14px 16px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); font: 400 16px / 1.2 var(--font-sans); color: var(--green); cursor: pointer; }
+.choice input { width: 18px; height: 18px; accent-color: var(--green); }
+
+.text { font: 400 16px / 1.6 var(--font-sans); color: var(--text); }
+.calendar { display: block; padding: var(--space-12) var(--space-6); text-align: center; background: var(--field); border: 1px dashed color-mix(in srgb, var(--green) 40%, transparent); font: 400 16px / 1.6 var(--font-sans); color: var(--green); text-underline-offset: 3px; }
+
+.nav { display: flex; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-2); }
+.back, .next { min-height: var(--touch-min); border-radius: var(--radius-sm); font: 400 16px / 1.2 var(--font-sans); cursor: pointer; }
+.back { padding: 0 20px; background: transparent; color: var(--green); border: 1px solid var(--green); }
+.next { padding: 0 var(--space-6); background: var(--action); color: var(--paper); border: 0; font-weight: 500; }
+.next:hover { background: var(--action-hover); }
+.next[disabled] { opacity: 0.7; cursor: progress; }
+
+.done { display: flex; flex-direction: column; gap: var(--space-4); }
+.doneH { font: 400 44px / 1.1 var(--font-display); color: var(--green); }
+.doneText { font: 400 18px / 1.6 var(--font-sans); color: var(--text); }
+
+.error { margin-top: var(--space-4); font: 500 13.5px / 1.45 var(--font-sans); color: var(--error); }
+.error:empty { display: none; }
+
+@container page (max-width: 760px) {
+  .card { padding: var(--space-6); }
+}

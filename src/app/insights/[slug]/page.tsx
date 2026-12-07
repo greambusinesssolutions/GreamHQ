@@ -1,7 +1,9 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import SectionHeading from "@/components/SectionHeading";
+import Hero from "@/components/Hero";
+import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
+import CTABand from "@/components/CTABand";
 import { bySlug, getInsights } from "@/lib/content";
 import { site } from "@/data/site";
 import { bookHref } from "@/data/nav";
@@ -12,58 +14,34 @@ export const dynamicParams = false;
 export const generateStaticParams = () => getInsights().map((x) => ({ slug: x.slug }));
 type Params = { params: Promise<{ slug: string }> };
 
+// Hidden with the rest of Insights until it's approved.
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const d = bySlug(getInsights(), slug, "insights").data;
-  return pageMeta({ title: `${d.title} · GREAM Business Solutions`, description: d.summary, path: `/insights/${slug}` });
+  return { ...pageMeta({ title: `${d.title} · GREAM`, description: d.summary, path: `/insights/${slug}` }), robots: { index: false, follow: false } };
 }
 
-/** Article template: label, title, short answer box, body, related articles, newsletter. */
+/** An article: the statement hero, the short answer, the body and a way to talk it through. */
 export default async function Article({ params }: Params) {
   const { slug } = await params;
-  const all = getInsights();
-  const { data: d, html, minutes } = bySlug(all, slug, "insights");
-  const related = d.related.map((r) => all.find((x) => x.slug === r)).filter((x): x is (typeof all)[number] => !!x).slice(0, 3);
+  const { data: d, html, minutes } = bySlug(getInsights(), slug, "insights");
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: d.title, description: d.summary, author: { "@type": "Organization", name: site.name }, publisher: { "@type": "Organization", name: site.name }, mainEntityOfPage: `${site.url}/insights/${slug}` }} />
-      <article>
-        <header className={`ledger-grid ${s.article}`}>
-          <div className="wrap">
-            <SectionHeading heading={d.title} level={1} size="display" id="art-h" />
-            <p className={`t-label ${s.meta}`}>{d.type}, {minutes} min read</p>
-            <aside className={s.answer} aria-label="The short answer">
-              <p className={`t-label ${s.answerLabel}`}>The short answer</p>
-              <p className="t-lede">{d.shortAnswer}</p>
-            </aside>
-          </div>
-        </header>
-        <div className="section tight-top">
-          <div className="wrap">
-            <div className={`t-body ${s.body}`} dangerouslySetInnerHTML={{ __html: html }} />
-            <aside className={s.next} aria-label="Talk it through">
-              <p className="t-title">Want a second pair of eyes on this?</p>
-              <p className="t-body muted">That&rsquo;s what the free business check is for. We&rsquo;ll look at how this works in your business today, and if you don&rsquo;t need us, we&rsquo;ll say so.</p>
-              <Link href={bookHref}>Book a free business check</Link>
-            </aside>
-          </div>
-        </div>
-      </article>
-      {related.length > 0 && (
-        <section className="section ground-sage" aria-labelledby="rel-h">
-          <div className="wrap">
-            <h2 className={`t-label ${s.latestLabel}`} id="rel-h">Related</h2>
-            <div className={s.latest}>
-              {related.map((x) => (
-                <Link key={x.slug} className={`lift ${s.card}`} href={`/insights/${x.slug}`}>
-                  <span className="t-label">{x.data.type} · {x.minutes} min read</span>
-                  <span className="t-title">{x.data.title}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      <Hero title={d.title} lede={d.summary} notes={[{ label: d.type, text: `${minutes} min read` }]} />
+      <Section labelledBy="hero-title">
+        <aside className={s.answer} aria-label="The short answer">
+          <p className={s.label}>The short answer</p>
+          <p className={s.answerText}>{d.shortAnswer}</p>
+        </aside>
+        <div className={s.body} dangerouslySetInnerHTML={{ __html: html }} />
+        <aside className={s.next} aria-label="Talk it through">
+          <p className={s.nextTitle}>Want a second pair of eyes on this?</p>
+          <p className={s.summary}>That&rsquo;s what the free business check is for. We&rsquo;ll look at how this works in your business today, and if you don&rsquo;t need us, we&rsquo;ll say so.</p>
+          <Link href={bookHref}>Book a free business check</Link>
+        </aside>
+      </Section>
+      <CTABand heading="Rather talk it through? Book a free business check." />
     </>
   );
 }

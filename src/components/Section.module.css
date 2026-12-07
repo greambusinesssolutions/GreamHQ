@@ -26,3 +26,13 @@
   .in { padding-top: var(--space-section-phone); padding-bottom: var(--space-section-phone); }
 }
 /* Paragraph sizes are points inside the nine styles' fluid ranges: lede 18–21px, body 16–17px. */
+
+.head { margin-bottom: var(--space-12); }
+.headTitle { max-width: 880px; margin-bottom: var(--space-4); }
+.headLede { max-width: 640px; font: 400 18px / 1.6 var(--font-sans); color: var(--text); }
+.dark .headLede { color: var(--text-on-dark); }
+.splitTitle { margin-bottom: var(--space-6); }
+.splitLede { font: 400 19px / 1.6 var(--font-sans); color: var(--text); }
+.dark .splitLede { color: var(--text-on-dark); }
+/* A heading with no intro line: 56px to what follows, as designed. */
+.headBare { margin-bottom: 40px; }

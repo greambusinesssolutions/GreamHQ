@@ -89,6 +89,7 @@ export default function Home() {
       <Section labelledBy="flow-h">
         <SectionTitle id="flow-h" max={60} className={s.flowTitle}>From first message to money in the bank, in one flow.</SectionTitle>
         <Steps
+          bars={[40, 60, 80, 100]}
           items={[
             { title: "A customer asks", text: "Answered at once, on the channel they used." },
             { title: "They order or book", text: "Recorded the moment it happens." },

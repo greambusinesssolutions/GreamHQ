@@ -1,15 +1,16 @@
-import SectionHeading from "./SectionHeading";
+import Hero from "./Hero";
+import Section from "./Section";
 import { getTextPage } from "@/lib/content";
 
 /** A plain text page (privacy, terms) rendered from content/pages/<slug>.md. */
 export default function TextPage({ slug }: { slug: string }) {
   const { data, html } = getTextPage(slug);
   return (
-    <section className="section ledger-grid" aria-labelledby="tp-h">
-      <div className="wrap stack">
-        <SectionHeading heading={data.title} level={1} size="display" id="tp-h" />
+    <>
+      <Hero title={data.title} />
+      <Section ground="mist" labelledBy="hero-title">
         <div className="t-body text-page" dangerouslySetInnerHTML={{ __html: html }} />
-      </div>
-    </section>
+      </Section>
+    </>
   );
 }

@@ -1,6 +1,6 @@
 ---
 name: "PaidUp"
-audience: "For small shops"
+audience: "For shops and supermarkets"
 status: "Early access"
 summary: "Know what you sold, what is left on the shelf and who still owes you, from your phone."
 price: "From $— a month"

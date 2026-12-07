@@ -11,6 +11,9 @@ export const site = {
   tagline: "Your Business. Greater Possibilities.",
   descriptor: "Products · Solutions · Services",
   endpoints: {
+    // The free business check (Formspree): the answers reach hello@greamhq.com before the call.
+    check: env.FORM_ENDPOINT_CHECK ?? "https://formspree.io/f/maeovrbp",
+    newsletter: env.NEWSLETTER_ENDPOINT ?? "",
     partner: env.FORM_ENDPOINT_PARTNER ?? "",
   },
   // WhatsApp: digits with country code; the number is never shown on the page.

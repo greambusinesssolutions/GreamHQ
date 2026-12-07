@@ -1,79 +1,70 @@
-import SectionHeading from "@/components/SectionHeading";
-import NumberStrip from "@/components/NumberStrip";
-import Faq from "@/components/Faq";
-import PartnerForm from "@/components/PartnerForm";
-import { getFaqs, getList, getPartnerModels, getStats } from "@/lib/content";
+import Hero from "@/components/Hero";
+import Section, { DarkGridSection, SplitSection, SectionHead, SplitHead } from "@/components/Section";
+import Rows from "@/components/Rows";
+import Card from "@/components/Card";
+import CTABand from "@/components/CTABand";
+import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 import s from "./partners.module.css";
 
 export const metadata = pageMeta({
-  title: "Partner programme · GREAM Business Solutions",
-  description: "Referral, delivery, white-label, technology, product and growth partnerships, with clear terms in writing from the first deal.",
+  title: "Partners · GREAM",
+  description: "We work with partners who serve the same businesses we do. You keep your clients and your name. We bring the systems that make the work faster and better.",
   path: "/partners",
 });
 
-const how = [
-  ["01 · Apply", "Tell us who you are and who you serve."],
-  ["02 · Talk", "A short call to find the right model."],
-  ["03 · Agree in writing", "Simple terms, clear attribution, how you're paid."],
-  ["04 · First deal", "We work it together and you see every step."],
+const ways = [
+  { label: "Service partners", title: "Accounting and bookkeeping firms", text: "Faster, cleaner books and money collected on time for your clients, with GREAM behind your service." },
+  { label: "Delivery partners", title: "Agencies and consultancies", text: "Offer systems and AI work under your own brand. We deliver, you keep the relationship." },
+  { label: "Build with us", title: "Product partners", text: "Have an idea or an audience? Build a product with us and share in what it earns." },
+  { label: "Referrals", title: "Referral partners", text: "Introduce businesses that need us. Earn a share of every project that comes from it." },
 ];
 
+/** Partner types and benefits (gream-site-handoff/preview/Partners.html). */
 export default function Partners() {
   return (
     <>
-      <section className={`ledger-grid ${s.hero}`} aria-labelledby="pt-h">
-        <div className="wrap">
-          <SectionHeading heading="More for your clients. More for both of us." level={1} size="display" id="pt-h" />
-          <p className={`t-lede ${s.lede}`}>Whether you advise businesses, run an agency, build software or offer a platform, we can deliver more value together than apart. Clear terms, in writing, from the first deal.</p>
-          <a className={`btn btn-primary ${s.cta}`} href="#apply">Become a partner</a>
-          <NumberStrip items={getStats("partners")} className={s.strip} />
-        </div>
-      </section>
+      <Hero
+        size="lg"
+        title="Grow together."
+        lede="We work with partners who serve the same businesses we do. You keep your clients and your name. We bring the systems that make the work faster and better."
+        notes={[
+          { label: "You keep", text: "Your clients, your brand, your relationships." },
+          { label: "We bring", text: "The systems, the build and the upkeep." },
+        ]}
+      />
 
-      <section className="section ground-sage" id="ways" aria-labelledby="ways-h">
-        <div className="wrap">
-          <SectionHeading heading="Six ways to work together, for the long term." id="ways-h" className="head-block" />
-          <div className={s.models}>
-            {getPartnerModels().map((m) => (
-              <article key={m.id} className={`lift ${s.model} ${m.highlight ? s.highlight : ""}`}>
-                <p className={`t-label ${s.kind}`}>{`0${m.order} · ${m.kind}`}</p>
-                <h3 className="t-title">{m.title}</h3>
-                <p className={`t-small ${s.text}`}>{m.text}</p>
-                <p className={`t-label ${s.earns}`}>{m.earns}</p>
-              </article>
-            ))}
-          </div>
+      <Section ground="sage" labelledBy="ways-h">
+        <SectionHead id="ways-h" title="Ways to partner" />
+        <div className={s.grid}>
+          {ways.map((w) => <Card key={w.title} rule compact label={w.label} title={w.title} text={w.text} />)}
         </div>
-      </section>
+      </Section>
 
-      <section className="section dark ledger-grid" aria-labelledby="ph-h">
-        <div className="wrap">
-          <SectionHeading heading="How partnering works" id="ph-h" className="head-block" />
-          <ol className={s.steps}>
-            {how.map(([k, v]) => (
-              <li key={k} className={s.step}><p className={`t-label ${s.stepLabel}`}>{k}</p><p className="t-small muted">{v}</p></li>
-            ))}
-          </ol>
+      <DarkGridSection labelledBy="get-h" className={s.get}>
+        <div className={s.getText}>
+          <SplitHead id="get-h" title="What partners get" lede="Clear terms, a team that answers quickly, and work you are proud to put your name to." />
         </div>
-      </section>
+        <div className={s.getRows}>
+          <Rows
+            dark
+            items={[
+              { title: "Your clients stay yours", text: "We never go around you." },
+              { title: "More to offer", text: "New services without hiring or building them yourself." },
+              { title: "A shared upside", text: "Clear terms on revenue for every client or product." },
+              { title: "A team behind you", text: "Builders who keep things working." },
+            ]}
+          />
+        </div>
+      </DarkGridSection>
 
-      <section className={`ground-deep ${s.platforms}`} aria-labelledby="pl-h">
-        <div className={`wrap ${s.platformsIn}`}>
-          <h2 className="t-label" id="pl-h">Platforms and tools we build with</h2>
-          <ul className={s.names}>{getList("platforms").map((n) => <li key={n} className="t-card">{n}</li>)}</ul>
-        </div>
-      </section>
+      <SplitSection
+        labelledBy="talk-h"
+        left={{ basis: 400, children: <SplitHead id="talk-h" title="Let's talk" lede="Tell us about your business and who you serve." /> }}
+        right={{ grow: 1.1, basis: 480, children: <a className={s.mail} href={`mailto:${site.email}`}>{site.email}</a> }}
+      />
 
-      <section className="section" id="apply" aria-labelledby="apply-h">
-        <div className={`wrap ${s.apply}`}>
-          <div>
-            <SectionHeading heading="Apply to become a partner" id="apply-h" />
-            <div className={s.faq}><Faq items={getFaqs(["referral-paid", "client-relationship", "partners-worldwide"])} /></div>
-          </div>
-          <PartnerForm />
-        </div>
-      </section>
+      <CTABand heading="Build what comes next with us." />
     </>
   );
 }

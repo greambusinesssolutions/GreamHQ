@@ -26,7 +26,9 @@ Set these in Vercel → Settings → Environment Variables (defaults in `src/dat
 
 | Variable | What it does |
 |---|---|
+| `FORM_ENDPOINT_CHECK` | Where the free business check sends its answers (Formspree) |
 | `FORM_ENDPOINT_PARTNER` | Partner application form |
+| `NEWSLETTER_ENDPOINT` | Newsletter sign-up on Insights (Formspree or similar). Empty: the form opens the visitor's email app |
 | `BOOKING_URL` | The booking page (Cal.com) every "Book" button opens |
 | `GA_MEASUREMENT_ID` | Google Analytics 4 measurement ID (`G-…`). Loads only after a visitor says yes in the cookie banner. Keep "Page changes based on browser history events" on in the property's enhanced measurement settings, so page changes are counted. |
 | `META_PIXEL_ID` | Meta Pixel ID (digits) for retargeting on Facebook and Instagram. Same consent rule. |

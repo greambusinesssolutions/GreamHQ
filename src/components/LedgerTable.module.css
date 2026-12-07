@@ -17,3 +17,8 @@
 .owed::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--risk-text); transform-origin: left; animation: strike 0.7s ease 1.4s both; }
 @keyframes strike { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { .owed::after { animation: none; } }
+
+/* Panel: on Ledger Green, raised, no border; the figure itself is struck through. */
+.panel { background: var(--field); border: 0; box-shadow: var(--shadow-card); }
+.panel .owed::after { content: none; }
+.panel .struck { text-decoration: line-through; }

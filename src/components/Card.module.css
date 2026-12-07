@@ -12,3 +12,5 @@
 
 /* A larger card, such as the case study: body text and a little less gap. */
 .large .text { font: 400 17px / 1.6 var(--font-sans); }
+.compact { gap: 10px; }
+.compact .title { font-size: 32px; }

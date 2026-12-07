@@ -4,10 +4,11 @@ import s from "./LedgerTable.module.css";
 
 type Row = { label: string; before: string; after: string };
 
-/** Before and after, as a ledger. The last row is the money at risk: its "before" amount is struck through on load. */
-export default function LedgerTable({ title, columns, rows, total, children }: { title: string; columns: [string, string]; rows: Row[]; total: Row; children?: ReactNode }) {
+/** Before and after, as a ledger. The last row is the money at risk: its "before" amount is struck through on load.
+    `panel`: on Ledger Green, a raised panel with no border, and the strike through the figure only (as on offer pages). */
+export default function LedgerTable({ title, columns, rows, total, panel = false, children }: { title: string; columns: [string, string]; rows: Row[]; total: Row; panel?: boolean; children?: ReactNode }) {
   return (
-    <div className={s.card}>
+    <div className={`${s.card} ${panel ? s.panel : ""}`}>
       <div className={s.head}>
         <span className={s.title}>{title}</span>
         <ExampleTag />
