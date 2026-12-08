@@ -18,6 +18,10 @@
 @container page (max-width: 1100px) {
   .links { gap: 18px; }
 }
+/* Narrow tablets: a little less space between links, so the six links and the button share one row. */
+@container page (max-width: 900px) {
+  .links { gap: var(--space-3); }
+}
 @container page (max-width: 760px) {
   .links { gap: var(--space-3); font-size: 13.5px; line-height: 1.45; }
   .link { display: none; }
