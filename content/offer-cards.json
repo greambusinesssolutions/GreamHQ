@@ -1,6 +1,6 @@
 [
- { "title": "Enquiry management", "text": "Missed enquiries and lost customers: every enquiry answered and followed up.", "href": "/what-we-do", "order": 1 },
- { "title": "Payment and sales tracking", "text": "Unmatched payments and outstanding balances, tracked and followed up.", "href": "/offers/get-paid", "order": 2 },
- { "title": "Business automation", "text": "The repetitive admin that eats your team's day, handled for you.", "href": "/what-we-do", "order": 3 },
- { "title": "Hospitality operations", "text": "Bookings, payments, the restaurant and the bar, in one system.", "href": "/work", "order": 4 }
+ { "title": "More revenue, collected", "text": "Every lead followed up and every invoice paid, so money stops slipping.", "href": "/offers/get-paid", "order": 1 },
+ { "title": "Hours back every week", "text": "Reports, data entry, chasing and admin done for your team.", "href": "/offers/hours-back", "order": 2 },
+ { "title": "Every customer answered", "text": "Fast replies on every channel, any time, handed to a person when it matters.", "href": "/offers/customers-answered", "order": 3 },
+ { "title": "Your numbers, clearly", "text": "One view of what came in, what is working and what is slipping.", "href": "/offers/your-numbers", "order": 4 }
 ]

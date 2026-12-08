@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GREAM · The real cost of a slow reply</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0d2b23;text-decoration:underline;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.mono{font-family:'IBM Plex Mono',monospace}
+.card:hover{border-color:#0d2b23 !important}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.w{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.bar{transform-origin:bottom;animation:grow 1s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){.rise,.w,.bar{animation:none}}
+@media (max-width: 1100px){.navlinks{gap:18px !important}}
+@media (max-width: 760px){.wrap{padding-left:22px !important;padding-right:22px !important}.sec{padding-top:88px !important;padding-bottom:88px !important}.navlinks a.nl{display:none}.mnav{display:block !important}.mcta{display:flex !important}footer{padding-bottom:72px}.hero{padding-top:40px !important;padding-bottom:64px !important}.navlinks{gap:12px !important}.navlinks a{font-size:14px}}
+</style>
+</helmet>
+<div style="font-family: 'Instrument Sans', Arial, sans-serif; color: #3b4843; background: #ffffff; width: 100%">
+<section style="background: #ffffff; background-image: repeating-linear-gradient(#ffffff 0 39px, rgba(13,43,35,0.08) 39px 40px)">
+<header class="wrap" style="max-width: 1260px; margin: 0 auto; padding: 24px 48px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="Home.dc.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="4" width="10" height="4" fill="#0d2b23"></rect><rect x="2" y="11" width="16" height="4" fill="#0d2b23"></rect><rect x="2" y="18" width="22" height="4" fill="#c9431f"></rect></svg><span style="font-weight: 600; font-size: 18px; letter-spacing: 0.04em; color: #0d2b23">GREAM</span></a>
+<nav class="navlinks" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; font-size: 15px"><a class="nl" href="WhatWeDo.dc.html">What we do</a><a class="nl" href="Products.dc.html">Products</a><a class="nl" href="Work.dc.html">Work</a><a class="nl" href="Main.dc.html">Company</a><a class="nl" href="Insights.dc.html">Insights</a><details class="mnav" style="display: none; position: relative"><summary style="list-style: none; cursor: pointer; border: 1px solid #0d2b23; padding: 12px 16px; border-radius: 2px; font-size: 14px; color: #0d2b23">Menu</summary><div style="position: absolute; right: 0; top: 52px; z-index: 10; background: #ffffff; border: 1px solid rgba(13,43,35,0.16); border-top: 2px solid #0d2b23; padding: 8px 24px; display: flex; flex-direction: column; min-width: 220px"><a href="WhatWeDo.dc.html" style="padding: 12px 0">What we do</a><a href="Products.dc.html" style="padding: 12px 0">Products</a><a href="Work.dc.html" style="padding: 12px 0">Work</a><a href="Main.dc.html" style="padding: 12px 0">Company</a><a href="Insights.dc.html" style="padding: 12px 0">Insights</a></div></details><a href="BusinessCheck.dc.html" style="text-decoration: none; border: 1px solid #0d2b23; padding: 12px 16px; border-radius: 2px">Book a free business check</a></nav>
+</header>
+<div class="wrap" style="max-width: 1260px; margin: 0 auto; padding: 0 48px">
+<div class="hero rise" style="padding: 72px 0 72px; border-top: 2px solid #0d2b23">
+<p style="margin: 0 0 24px; font-size: 14px; color: #4a5752"><a href="Insights.dc.html">Insights</a> · Customers · 2 min read</p>
+<h1 class="serif" style="margin: 0; font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.01em; color: #0d2b23; max-width: 1000px">The real cost of a slow reply</h1>
+<p style="margin: 32px 0 0; font-size: 22px; line-height: 1.55; max-width: 760px">A customer who waits for an answer is a customer comparing you with someone else.</p>
+</div>
+</div>
+</section>
+<section style="background: #f1f3ef"><div class="wrap sec" style="max-width: 1260px; margin: 0 auto; padding: 96px 48px 136px; display: flex; flex-wrap: wrap; gap: 72px; align-items: flex-start; justify-content: space-between">
+<article style="flex: 1 1 560px; min-width: 0; max-width: 760px"><p style="margin: 0 0 24px; font-size: 19px; line-height: 1.75">When someone asks about your product or service, they are rarely asking only you. While they wait for your answer, they are reading someone else's.</p><h2 id="s1" class="serif" style="margin: 48px 0 16px; font-size: 34px; line-height: 1.15; color: #0d2b23">Speed is part of the service</h2><p style="margin: 0 0 24px; font-size: 19px; line-height: 1.75">Buyers read a fast, clear reply as a sign of how they'll be treated later. A slow reply, or none at all, tells them the opposite, however good the product is.</p><h2 id="s2" class="serif" style="margin: 48px 0 16px; font-size: 34px; line-height: 1.15; color: #0d2b23">Why replies get slow</h2><p style="margin: 0 0 24px; font-size: 19px; line-height: 1.75">Enquiries arrive on email, chat, forms and phone, at all hours. Each one needs the same few answers: price, availability, next step. The people who could answer are busy serving existing customers, so new ones wait.</p><h2 id="s3" class="serif" style="margin: 48px 0 16px; font-size: 34px; line-height: 1.15; color: #0d2b23">What fast looks like</h2><p style="margin: 0 0 24px; font-size: 19px; line-height: 1.75">Every enquiry gets a useful reply within minutes, on the channel it came in on, day or night. Common questions are answered straight away. Anything that needs judgement goes to the right person, with the context already gathered. Then every interested customer is followed up until they decide.</p><p style="margin: 0 0 24px; font-size: 19px; line-height: 1.75">You don't need more staff for this. You need the routine part to run on its own, so your people spend their time on the conversations that close.</p></article>
+<aside style="flex: 0 1 320px; min-width: 0">
+<div style="position: sticky; top: 32px; display: flex; flex-direction: column; gap: 24px">
+<div style="border-top: 2px solid #0d2b23; padding-top: 16px"><p style="margin: 0 0 8px; font-size: 13px; color: #4a5752">In this article</p><a href="#s1" style="display: block; padding: 12px 0; border-bottom: 1px solid rgba(13,43,35,0.16); font-size: 15px; text-decoration: none">Speed is part of the service</a><a href="#s2" style="display: block; padding: 12px 0; border-bottom: 1px solid rgba(13,43,35,0.16); font-size: 15px; text-decoration: none">Why replies get slow</a><a href="#s3" style="display: block; padding: 12px 0; border-bottom: 1px solid rgba(13,43,35,0.16); font-size: 15px; text-decoration: none">What fast looks like</a></div>
+<div style="background: #0d2b23; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<p class="serif" style="margin: 0; font-size: 28px; line-height: 1.15; color: #f1f3ef">Where is your business losing time and money?</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #b5c4bc">Find out in a free 20-minute business check.</p>
+<a href="BusinessCheck.dc.html" style="background: #c9431f; color: #ffffff; text-decoration: none; padding: 16px 16px; border-radius: 2px; font-weight: 500; font-size: 15px; text-align: center">Book a free business check</a>
+</div>
+</div>
+</aside>
+</div></section>
+<section style="background: #dfe7e1">
+<div class="wrap sec" style="max-width: 1260px; margin: 0 auto; padding: 136px 48px">
+<h2 class="serif" style="margin: 0 0 16px; font-size: clamp(44px, 5vw, 60px); line-height: 1.04; color: #0d2b23; max-width: 880px">Read next</h2>
+<div style="height: 40px"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px"><a class="card" href="Article-money.dc.html" style="display: flex; flex-direction: column; gap: 12px; background: #ffffff; border: 1px solid rgba(13,43,35,0.16); border-top: 2px solid #0d2b23; padding: 32px; text-decoration: none; color: #3b4843"><p style="margin: 0; font-size: 13px; color: #4a5752">Getting paid</p><h3 style="margin: 0; font-size: 20px; color: #0d2b23">Why money slips through the cracks, and how to stop it</h3><p style="margin: 0; font-size: 16px; line-height: 1.6">Most businesses don't lose money on bad sales. They lose it on good sales nobody followed through.</p></a><a class="card" href="Article-hand.dc.html" style="display: flex; flex-direction: column; gap: 12px; background: #ffffff; border: 1px solid rgba(13,43,35,0.16); border-top: 2px solid #0d2b23; padding: 32px; text-decoration: none; color: #3b4843"><p style="margin: 0; font-size: 13px; color: #4a5752">Running smarter</p><h3 style="margin: 0; font-size: 20px; color: #0d2b23">Five jobs your team should stop doing by hand</h3><p style="margin: 0; font-size: 16px; line-height: 1.6">The work that eats your week is usually the work that repeats. Here is where to start.</p></a></div>
+</div>
+</section>
+<section style="background: #c9431f">
+<div class="wrap sec" style="max-width: 1260px; margin: 0 auto; padding: 96px 48px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<h2 class="serif" style="margin: 0; flex: 1 1 560px; font-size: clamp(44px, 5vw, 64px); line-height: 1.02; color: #ffffff">Want to know where your business is losing time and money?</h2>
+<a href="BusinessCheck.dc.html" style="background: #ffffff; color: #0d2b23; text-decoration: none; padding: 16px 24px; border-radius: 2px; font-weight: 600; font-size: 17px">Book a free business check</a>
+</div>
+</section>
+<div class="mcta" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px; background: #ffffff; border-top: 1px solid rgba(13,43,35,0.16); gap: 12px; align-items: center; justify-content: space-between"><span style="font-size: 14px; color: #0d2b23">Free · 20 minutes</span><a href="BusinessCheck.dc.html" style="background: #c9431f; color: #ffffff; text-decoration: none; padding: 12px 16px; border-radius: 2px; font-weight: 500; font-size: 15px">Book a free business check</a></div><footer style="background: #0d2b23; color: #b5c4bc">
+<div class="wrap" style="max-width: 1260px; margin: 0 auto; padding: 72px 48px 48px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; font-size: 15px">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #f1f3ef; font-weight: 600; letter-spacing: 0.04em">GREAM</p><p style="margin: 0; line-height: 1.6">Building the infrastructure for more intelligent businesses.</p><a href="BusinessCheck.dc.html" style="color: #f1f3ef">Book a free business check</a></div>
+<div style="flex: 0 1 200px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #93a69c; font-size: 13px">Results</p><a href="Offer.dc.html" style="color: #f1f3ef">More revenue, collected</a><a href="Offer-hours.dc.html" style="color: #f1f3ef">Hours back</a><a href="Offer-customers.dc.html" style="color: #f1f3ef">Every customer answered</a><a href="Offer-numbers.dc.html" style="color: #f1f3ef">Your numbers, clearly</a></div>
+<div style="flex: 0 1 160px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #93a69c; font-size: 13px">Company</p><a href="WhatWeDo.dc.html" style="color: #f1f3ef">What we do</a><a href="Products.dc.html" style="color: #f1f3ef">Products</a><a href="Work.dc.html" style="color: #f1f3ef">Work</a><a href="Main.dc.html" style="color: #f1f3ef">About</a><a href="Partners.dc.html" style="color: #f1f3ef">Partners</a><a href="Insights.dc.html" style="color: #f1f3ef">Insights</a></div>
+<div style="flex: 0 1 180px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #93a69c; font-size: 13px">Contact</p><a href="mailto:hello@greamhq.com" style="color: #f1f3ef">hello@greamhq.com</a><a href="https://www.greamhq.com/privacy" style="color: #f1f3ef">Privacy</a><a href="https://www.greamhq.com/terms" style="color: #f1f3ef">Terms</a></div>
+</div>
+<div class="wrap" style="max-width: 1260px; margin: 0 auto; padding: 24px 48px 48px; border-top: 1px solid rgba(241,243,239,0.18); font-size: 13px">© 2026 GREAM</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

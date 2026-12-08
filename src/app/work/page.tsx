@@ -1,69 +1,85 @@
 import Hero from "@/components/Hero";
-import Section, { DarkGridSection, SectionHead, SplitHead } from "@/components/Section";
+import Section, { SplitSection, SectionHead, SplitHead } from "@/components/Section";
 import FeedPanel from "@/components/FeedPanel";
 import Rows from "@/components/Rows";
 import Card from "@/components/Card";
 import CTABand from "@/components/CTABand";
+import { demo } from "@/content/demo";
 import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
 import s from "./work.module.css";
 
 export const metadata = pageMeta({
   title: "Work · GREAM",
-  description: "Every project starts with the problem and ends with something the business uses every day.",
+  description: "Every engagement is measured by what changed for the business, not by what we delivered.",
   path: "/work",
 });
 
-/** Work: the Victoria Luxury Hotel case study and Ply Oil Services (gream-site-handoff/preview/Work.html). */
+/** Work: the hospitality case study, its results and Ply Oil Services (gream-site-handoff/preview/Work.html). */
 export default function Work() {
   return (
     <>
       <Hero
         size="lg"
-        title="Work that runs real businesses."
-        lede="Every project starts with the problem and ends with something the business uses every day."
+        title="Results that run real businesses."
+        lede="Every engagement is measured by what changed for the business, not by what we delivered."
         notes={[
-          { label: "Hospitality", text: "Victoria Luxury Hotel" },
-          { label: "Website and care", text: "Ply Oil Services" },
+          { label: "Nobody owes money", text: "Every bill settled before checkout." },
+          { label: "A client for years", text: "They came back for more." },
         ]}
       />
 
-      <DarkGridSection labelledBy="hotel-h" className={s.hotel}>
-        <div className={s.hotelText}>
-          <SplitHead id="hotel-h" title="Victoria Luxury Hotel" lede="A full hotel system: rooms, restaurant, bar and payments, in one place, live since November 2026. One rule runs through it: money first." />
-        </div>
-        <div className={s.hotelPanel}>
+      <SplitSection
+        ground="dark"
+        labelledBy="owing-h"
+        left={{ basis: 380, children: <SplitHead id="owing-h" title="Nobody leaves owing money" lede="A hospitality business with rooms, a restaurant and a bar. One rule now runs through it: everything is paid in full before the customer leaves." /> }}
+        right={{ grow: 1.2, basis: 520, children: (
           <FeedPanel
-            title="Guest bill · Room 204"
+            title="A customer's bill"
             items={[
-              { time: "14:02", text: "Room booked online · paid in full" },
-              { time: "19:40", text: "Restaurant · dinner for two · paid at the till" },
+              { time: "14:02", text: "Booked online · paid in full" },
+              { time: "19:40", text: "Dinner · added to the bill" },
               { time: "22:15", text: "Bar · settled at the counter" },
-              { time: "11:00", text: "Check-out · balance ₦0" },
+              { time: "11:00", text: "Checkout · balance $0" },
             ]}
           />
-        </div>
-      </DarkGridSection>
+        ) }}
+      />
 
-      <Section labelledBy="project-h">
-        <SectionHead id="project-h" title="The project" />
-        <Rows
-          items={[
-            { title: "What the hotel needed", text: "Guests booking and paying online, a point of sale for the restaurant and bar, and one place where management sees rooms, sales and payments." },
-            { title: "What we built", text: "The hotel's website with online booking and card payment; a front desk for arrivals, walk-ins, check-in and check-out; tills for the restaurant and bar with a daily closing; stock and deliveries; hall bookings; and reports for management." },
-            { title: "How bookings and payments work", text: "A booking is confirmed only once its payment is verified. At the desk, transfers and card machine payments are recorded against the booking, and a payment link can be sent on WhatsApp or by email." },
-            { title: "The restaurant and bar", text: "Sales are paid at the till, not added to the room, and every sale is accounted for at the end of the day." },
-            { title: "What the system enforces", text: "Money first: nothing is handed over until it is paid in full. The system won't check a guest in or out with a balance, a room can't be sold twice, and every action is logged." },
-            { title: "What changed", text: "Rooms are sold and paid for online, day and night; every restaurant and bar sale is accounted for; and management sees rooms, sales and payments in one place." },
-          ]}
-        />
+      <Section labelledBy="results-h">
+        <SectionHead id="results-h" title="The results" lede="What changed in the first three months." />
+        <p className={s.label}>{demo.results.label}</p>
+        <ul className={s.results}>
+          {demo.results.items.map((r) => (
+            <li key={r.label}>
+              <p className={s.value}>{r.value}</p>
+              <p className={s.what}>{r.label}</p>
+            </li>
+          ))}
+        </ul>
       </Section>
+
+      <SplitSection
+        ground="mist"
+        labelledBy="story-h"
+        left={{ basis: 400, children: <SplitHead id="story-h" title="The story" lede="How one hotel stopped losing money between the room, the restaurant and the bar." /> }}
+        right={{ grow: 1.1, basis: 480, children: (
+          <Rows
+            items={[
+              { title: "The result", text: "Every booking, charge and bill is settled before the customer leaves, and management sees all of it in one place." },
+              { title: "The situation", text: "Bookings, room charges, restaurant and bar sales were tracked separately. Money could be owed without anyone noticing until checkout." },
+              { title: "What we put in place", text: "One way of booking, charging and paying across the whole business, with every bill visible in real time." },
+              { title: "Who", text: "Victoria Luxury Hotel" },
+            ]}
+          />
+        ) }}
+      />
 
       <Section ground="sage" labelledBy="more-h">
         <SectionHead id="more-h" title="More of our work" />
         <div className={s.grid}>
-          <Card rule compact label="Website and care" title="Ply Oil Services" text="A company website we built and have managed for two years. The same client came back to us for a full system." />
-          <Card rule compact href={bookHref} label="Free business check" title="Your business next" text="Tell us what is slowing you down. We will show you what is possible." />
+          <Card rule label="Ply Oil Services" title="A client for over two years" text="We have looked after this company's online presence for two years. When they needed more, they came back to us." className={s.card} />
+          <Card rule href={bookHref} label="Free business check" title="Your business next" text="Tell us what is slowing you down. We will show you what is possible." className={s.card} />
         </div>
       </Section>
 

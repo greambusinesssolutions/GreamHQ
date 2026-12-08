@@ -1,8 +1,14 @@
 .foot { background: var(--green); color: var(--text-on-dark); }
-.in { display: flex; flex-wrap: wrap; gap: var(--space-8); justify-content: space-between; padding-top: 56px; padding-bottom: 56px; font: 400 13.5px / 1.45 var(--font-sans); }
-/* The official logo (Reverse, on Ledger Green). */
-.logo { display: block; height: 40px; width: auto; margin-bottom: var(--space-3); }
-.links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); }
-.links a, .links button { color: var(--ink-on-dark); text-underline-offset: 3px; }
-.links a:hover, .links button:hover { color: var(--ink-on-dark); }
-.links button { text-decoration: underline; }
+.cols { display: flex; flex-wrap: wrap; gap: var(--space-12); justify-content: space-between; padding-top: var(--space-18); padding-bottom: var(--space-12); font: 400 15px / 1.55 var(--font-sans); }
+.brand { flex: 1 1 260px; display: flex; flex-direction: column; gap: var(--space-3); line-height: 1.6; }
+.logo { display: block; align-self: flex-start; height: 40px; width: auto; }
+.col { flex: 0 1 200px; display: flex; flex-direction: column; gap: var(--space-3); }
+.company { flex-basis: 160px; }
+.contact { flex-basis: 180px; }
+.h { font: 500 13px / 1.35 var(--font-sans); color: var(--label-on-dark); }
+.foot a, .foot button { align-self: flex-start; color: var(--ink-on-dark); text-underline-offset: 3px; }
+.foot a:hover, .foot button:hover { color: var(--ink-on-dark); }
+.foot button { text-decoration: underline; }
+.base { padding-top: var(--space-6); padding-bottom: var(--space-12); border-top: 1px solid var(--line-on-dark); font: 400 13.5px / 1.45 var(--font-sans); }
+/* Phones: room at the bottom so the fixed booking bar never covers the footer. */
+@container page (max-width: 760px) { .base { padding-bottom: calc(var(--space-12) + var(--space-18)); } }

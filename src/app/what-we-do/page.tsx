@@ -1,6 +1,5 @@
-import Link from "next/link";
 import Hero from "@/components/Hero";
-import Section, { DarkGridSection, SplitSection, SectionHead, SplitHead } from "@/components/Section";
+import Section, { SplitSection, SectionHead, SplitHead } from "@/components/Section";
 import FeedPanel from "@/components/FeedPanel";
 import Rows from "@/components/Rows";
 import Card from "@/components/Card";
@@ -11,72 +10,80 @@ import s from "./what-we-do.module.css";
 
 export const metadata = pageMeta({
   title: "What we do · GREAM",
-  description: "Tell us the result you want. We choose the right way to deliver it, from the tools you already use to something made just for you.",
+  description: "We fit around the tools you already use, take on the repetitive work and keep it running. A person approves anything that matters.",
   path: "/what-we-do",
 });
 
-/** Three services, outcome first (gream-site-handoff/preview/WhatWeDo.html). */
+/** The results we deliver, outcome first (gream-site-handoff/preview/WhatWeDo.html). */
 export default function WhatWeDo() {
   return (
     <>
       <Hero
         size="lg"
-        title="Results first. We build whatever gets you there."
-        lede="Tell us the result you want. We choose the right way to deliver it, from the tools you already use to something made just for you."
+        title="Pick the result. We make it happen."
+        lede="We fit around the tools you already use, take on the repetitive work and keep it running. A person approves anything that matters."
         notes={[
-          { label: "One system", text: "Sales, bookings, stock and payments in one place." },
-          { label: "Work handled", text: "Replies, reminders and checks done for you." },
-          { label: "Built for you", text: "When nothing off the shelf fits." },
+          { label: "More revenue", text: "Leads followed up, invoices paid." },
+          { label: "Hours back", text: "Admin and reporting done for you." },
+          { label: "Customers answered", text: "Fast replies, every channel." },
         ]}
         cta={{ label: "Book a free business check", href: bookHref }}
       />
 
-      <DarkGridSection labelledBy="system-h" className={s.system}>
-        <div className={s.systemText}>
-          <SplitHead id="system-h" title="Run your business on one system" lede="Sales, bookings, stock, payments and reports in one place, instead of spread across chats, notebooks and spreadsheets." />
-        </div>
-        <div className={s.systemPanel}>
-          <FeedPanel
-            title="Every sale, every payment"
-            items={[
-              { time: "10:02", text: "Order 1051 · paid by transfer · matched" },
-              { time: "10:15", text: "Room 108 · checked in · paid in full" },
-              { time: "10:31", text: "Bar tab · Table 4 · settled" },
-              { time: "10:44", text: "Stock low · bottled water · reorder sent" },
-            ]}
-          />
-        </div>
-      </DarkGridSection>
-
       <SplitSection
-        ground="mist"
-        labelledBy="work-h"
-        left={{ basis: 400, children: <SplitHead id="work-h" title="Take the repetitive work off your team" lede="Routine replies, follow-ups, payment checks and daily reports, handled for you. Your team approves anything that matters." /> }}
-        right={{ grow: 1.1, basis: 480, children: (
-          <Rows
+        ground="dark"
+        labelledBy="revenue-h"
+        left={{ basis: 380, children: <SplitHead id="revenue-h" title="More revenue, collected" lede="Every lead followed up while it is warm. Every invoice chased until it is paid. Nothing quietly slips." /> }}
+        right={{ grow: 1.2, basis: 520, children: (
+          <FeedPanel
+            title="Revenue, this week"
             items={[
-              { title: "Every enquiry answered", text: "On WhatsApp, Instagram, email and your website, day or night." },
-              { title: "Follow-ups on time", text: "So interested customers come back and pay." },
-              { title: "Payments matched", text: "Mismatches flagged before they become losses." },
-              { title: "A daily summary", text: "Sales, payments and what is owed, every evening." },
+              { time: "09:02", text: "Invoice 2041 paid after a reminder" },
+              { time: "09:14", text: "New lead answered, call booked" },
+              { time: "11:30", text: "Quote followed up, accepted" },
+              { time: "16:05", text: "Overdue balance flagged for your review" },
             ]}
           />
         ) }}
       />
 
-      <Section ground="sage" labelledBy="made-h">
-        <SectionHead id="made-h" title="Something made just for you" lede="When nothing off the shelf fits, we build it around how you actually work." />
+      <SplitSection
+        labelledBy="hours-h"
+        left={{ basis: 400, children: <SplitHead id="hours-h" title="Hours back every week" lede="The work your team repeats every week, done for them." /> }}
+        right={{ grow: 1.1, basis: 480, children: (
+          <Rows
+            items={[
+              { title: "Reports written for you", text: "Weekly numbers, ready before Monday." },
+              { title: "No more copying between tools", text: "Information entered once, everywhere it is needed." },
+              { title: "Chasing done on time", text: "Follow-ups and reminders that never get forgotten." },
+              { title: "Approvals in one place", text: "Your team decides. The rest runs." },
+            ]}
+          />
+        ) }}
+      />
+
+      <Section ground="sage" labelledBy="answered-h">
+        <SectionHead id="answered-h" title="Every customer answered" lede="Fast, consistent replies on every channel your customers use, any time of day." />
         <div className={s.grid}>
-          <Card rule compact title="Websites that sell" text="Pages customers can order, book and pay from." />
-          <Card rule compact title="Portals and apps" text="For your customers, your team or your partners." />
-          <Card rule compact title="Your tools connected" text="The systems you already pay for, finally working together." />
+          <Card rule title="Any channel" text="Email, chat, your website and messaging apps." className={s.card} />
+          <Card rule title="Any hour" text="Nights and weekends included." className={s.card} />
+          <Card rule title="Handed to a person" text="When it needs a human, it reaches the right one." className={s.card} />
         </div>
       </Section>
 
       <SplitSection
-        labelledBy="start-h"
-        left={{ basis: 400, children: <SplitHead id="start-h" title="Not sure where to start?" lede="Most businesses aren't. The free business check takes 20 minutes, and you leave knowing where time and money are being lost." /> }}
-        right={{ grow: 1.1, basis: 480, children: <Link className={s.buttonInk} href={bookHref}>Book a free business check</Link> }}
+        ground="mist"
+        labelledBy="numbers-h"
+        left={{ basis: 400, children: <SplitHead id="numbers-h" title="Your numbers, clearly" lede="One view of what came in, what is working and what is slipping, without asking anyone." /> }}
+        right={{ grow: 1.1, basis: 480, children: (
+          <Rows
+            items={[
+              { title: "Daily and weekly", text: "Delivered to you, not hunted for." },
+              { title: "Across your tools", text: "Sales, money, customers and team in one place." },
+              { title: "Early warnings", text: "Problems flagged before they become costly." },
+            ]}
+          />
+        ) }}
       />
 
       <CTABand heading="Tell us the result you want. We will show you how to get there." />

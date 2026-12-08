@@ -21,16 +21,12 @@ const productSchema = z.object({
   order: z.number().default(99),
 });
 
-export const insightTypes = ["Guide", "AI agents", "Report", "Case notes", "Talks"] as const;
+// Articles (content/insights/*.md): front matter title, category, summary and slug. Adding an article = adding a file.
 const insightSchema = z.object({
   title: z.string(),
-  type: z.enum(insightTypes),
+  category: z.string(),
   summary: z.string(),
-  shortAnswer: z.string(),
-  featured: z.boolean().default(false),
-  order: z.number().default(99),
-  related: z.array(z.string()).default([]),
-  homeTitle: z.string().optional(),
+  slug: z.string().optional(),
 });
 
 // Offer landing pages (content/offers/*.md, served at /offers/<slug>): one file per offer being tested.
@@ -43,18 +39,25 @@ const offerSchema = z.object({
   lede: z.string(),
   notes: z.array(z.object({ label: z.string(), text: z.string() })),
   problems: z.object({ heading: z.string(), items: z.array(item) }),
-  gap: z.object({ heading: z.string(), lede: z.string(), ledger: z.object({ title: z.string(), columns: z.tuple([z.string(), z.string()]), rows: z.array(ledgerRow), total: ledgerRow }) }),
-  rows: z.object({ heading: z.string(), items: z.array(item) }),
-  proof: z.object({ heading: z.string(), lede: z.string(), card: z.object({ label: z.string(), title: z.string(), text: z.string(), href: z.string() }) }),
-  steps: z.object({ heading: z.string(), items: z.array(item) }),
+  // The dark section shows either a before-and-after ledger or a feed of example lines.
+  gap: z.object({
+    heading: z.string(),
+    lede: z.string(),
+    ledger: z.object({ title: z.string(), columns: z.tuple([z.string(), z.string()]), rows: z.array(ledgerRow), total: ledgerRow }).optional(),
+    feed: z.object({ title: z.string(), items: z.array(z.object({ time: z.string(), text: z.string() })) }).optional(),
+  }),
+  changes: z.object({ heading: z.string(), lede: z.string().optional(), items: z.array(item) }),
+  // Proof: an example quote (a key in src/content/demo.ts) or, on its own, the case card with a heading and lede.
+  proof: z.union([
+    z.object({ quote: z.enum(["hospitality", "hours", "customers", "numbers"]) }),
+    z.object({ heading: z.string(), lede: z.string() }),
+  ]),
+  steps: z.object({ heading: z.string(), items: z.array(item), cta: z.boolean().default(false) }),
   cta: z.string(),
 });
 
 // Home page "Where businesses start with us" cards. Each links to its offer page once one exists.
 const offerCardSchema = z.object({ title: z.string(), text: z.string(), href: z.string(), order: z.number().default(99) });
-
-// Questions buyers ask (content/faqs.json), shown on the home page.
-const faqSchema = z.object({ id: z.string(), question: z.string(), answer: z.string() });
 
 const pageSchema = z.object({ title: z.string(), description: z.string() });
 
@@ -89,12 +92,24 @@ export type Product = Entry<z.infer<typeof productSchema>>;
 export type Insight = Entry<z.infer<typeof insightSchema>>;
 
 export const getProducts = () => loadMarkdown("products", productSchema).sort(byOrder);
-export const getInsights = () => loadMarkdown("insights", insightSchema).sort(byOrder);
+// Newest design order is alphabetical by slug; the slug in the front matter wins over the file name.
+// Each h2 gets an id (s1, s2, ...) so the article's "In this article" links can reach it.
+export const getInsights = () =>
+  loadMarkdown("insights", insightSchema)
+    .map((a) => {
+      const sections: { id: string; title: string }[] = [];
+      const html = a.html.replace(/<h2>(.*?)<\/h2>/g, (_, inner: string) => {
+        const id = `s${sections.length + 1}`;
+        sections.push({ id, title: inner.replace(/<[^>]+>/g, "") });
+        return `<h2 id="${id}">${inner}</h2>`;
+      });
+      return { ...a, slug: a.data.slug ?? a.slug, html, sections };
+    })
+    .sort((a, b) => a.slug.localeCompare(b.slug));
 export const getOfferCards = () => loadJson("offer-cards.json", offerCardSchema).sort(byOrder);
 export const getOffers = () => loadMarkdown("offers", offerSchema);
-export const getFaqs = () => loadJson("faqs.json", faqSchema);
 
-export function bySlug<T>(list: Entry<T>[], slug: string, dir: string): Entry<T> {
+export function bySlug<E extends { slug: string }>(list: E[], slug: string, dir: string): E {
   const found = list.find((x) => x.slug === slug);
   if (!found) throw new Error(`content/${dir}: no file named ${slug}.md`);
   return found;

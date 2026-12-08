@@ -10,7 +10,7 @@ import s from "./insights.module.css";
 
 export const metadata = pageMeta({ title: "Insights · GREAM", description: "Plain guides on getting paid, winning customers and running a business with less manual work.", path: "/insights" });
 
-/** Article grid and newsletter (gream-site-handoff/preview/Insights.html), filled with the real articles in content/insights. */
+/** Article grid and newsletter (gream-site-handoff/preview/Insights.html), filled with the articles in content/insights. */
 export default function Insights() {
   const articles = getInsights();
   return (
@@ -22,7 +22,7 @@ export default function Insights() {
         notes={[
           { label: "Getting paid", text: "Collect what you are owed." },
           { label: "Customers", text: "Win more, keep more." },
-          { label: "AI, plainly", text: "What it can do for your business." },
+          { label: "Running smarter", text: "Less manual work, better decisions." },
         ]}
       />
 
@@ -31,9 +31,10 @@ export default function Insights() {
         <div className={s.grid}>
           {articles.map((a) => (
             <Link key={a.slug} className={s.card} href={`/insights/${a.slug}`}>
-              <p className={s.label}>{a.data.type}</p>
+              <p className={s.label}>{a.data.category}</p>
               <h3 className={s.title}>{a.data.title}</h3>
               <p className={s.summary}>{a.data.summary}</p>
+              <span className={s.read}>Read</span>
             </Link>
           ))}
         </div>

@@ -3,6 +3,7 @@ import BusinessCheck from "@/components/BusinessCheck";
 import { site } from "@/data/site";
 import { calHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
+import { demo } from "@/content/demo";
 import s from "./business-check.module.css";
 
 export const metadata = pageMeta({
@@ -11,9 +12,15 @@ export const metadata = pageMeta({
   path: "/business-check",
 });
 
-const promises = ["Free, with no obligation", "A clear picture of what it is costing you", "A fixed price if you want our help", "We tell you honestly if you don't need us"];
+const promises = [
+  `“We stopped chasing payments.” ${demo.quotes.hospitality.attribution} (example)`,
+  "Free, with no obligation",
+  "A clear picture of what it is costing you",
+  "Clear pricing if you want our help: a setup fee, then monthly",
+  "We tell you honestly if you don't need us",
+];
 
-/** The four-step free business check (gream-site-handoff/preview/BusinessCheck.html). */
+/** The two-step free business check (gream-site-handoff/preview/BusinessCheck.html). */
 export default function BusinessCheckPage() {
   return (
     <HeroFrame labelledBy="bc-title">

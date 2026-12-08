@@ -1,8 +1,3 @@
 /* What we do (gream-site-handoff/preview/WhatWeDo.html). Layout only; the parts are shared components. */
-.system { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
-.systemText { flex: 1 1 380px; }
-.systemPanel { flex: 1.2 1 520px; min-width: 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--space-6); }
-/* Mid-page action in Ledger Green: Vermilion stays for the closing band in this view. */
-.buttonInk { display: inline-flex; align-items: center; min-height: var(--button-height); padding: 0 26px; background: var(--green); color: var(--ink-on-dark); border-radius: var(--radius-sm); font: 500 17px / 1.2 var(--font-sans); text-decoration: none; }
-.buttonInk:hover { background: var(--green-raised); color: var(--ink-on-dark); }
+.card h3 { font-size: 32px; }

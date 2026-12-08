@@ -1,6 +1,6 @@
 .section { color: var(--text); }
-/* Section spacing follows the preview (120px; 88px on phones), by decision over the 136px token. */
-.in { padding-top: 120px; padding-bottom: 120px; }
+/* Sections breathe at 136px on desktop and 88px on phones (space-34, space-section-phone). */
+.in { padding-top: var(--space-34); padding-bottom: var(--space-34); }
 .paper { background: var(--paper); }
 .mist { background: var(--mist); }
 .sage { background: var(--sage); }
@@ -15,7 +15,9 @@
   color: var(--text-on-dark);
 }
 
-.split { display: flex; flex-wrap: wrap; gap: var(--split-gap); }
+.split { display: flex; flex-wrap: wrap; gap: var(--split-gap); align-items: flex-start; }
+/* Desktop: the heading column stays in view while the content scrolls. */
+@container page (min-width: 761px) { .stick { position: sticky; top: var(--space-12); } }
 
 /* Section headings: the design's clamp, in the section style's family. */
 .title { font: 400 clamp(44px, 5vw, 64px) / 1.02 var(--font-display); color: var(--green); }

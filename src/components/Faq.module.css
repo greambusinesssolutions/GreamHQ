@@ -1,8 +1,0 @@
-.faq { border-top: 2px solid var(--green); }
-.item { border-bottom: 1px solid var(--line); }
-.q { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); min-height: var(--touch-min); padding: 22px 0; cursor: pointer; font: 600 21px / 1.3 var(--font-sans); color: var(--green); }
-.q::-webkit-details-marker { display: none; }
-/* A plus that turns into a minus when open. */
-.q::after { content: ""; flex: 0 0 14px; height: 14px; background: linear-gradient(var(--green), var(--green)) center / 14px 2px no-repeat, linear-gradient(var(--green), var(--green)) center / 2px 14px no-repeat; }
-.item[open] .q::after { background: linear-gradient(var(--green), var(--green)) center / 14px 2px no-repeat; }
-.a { max-width: 640px; padding-bottom: 22px; font: 400 17px / 1.6 var(--font-sans); color: var(--text); }

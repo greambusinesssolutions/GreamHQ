@@ -7,12 +7,12 @@ export default function FeedPanel({ title, items }: { title: string; items: { ti
     <figure className={s.panel} aria-label={`${title}, example`}>
       <div className={s.head}>
         <span className={s.title}>{title}</span>
-        <ExampleTag />
+        <ExampleTag className={s.tag} />
       </div>
       <ul className={s.list}>
         {items.map((x) => (
           <li key={x.time + x.text}>
-            <time className={s.time}>{x.time}</time>
+            <span className={s.time}>{x.time}</span>
             <span className={s.text}>{x.text}</span>
           </li>
         ))}

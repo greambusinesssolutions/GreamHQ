@@ -1,19 +1,9 @@
 /* Products (gream-site-handoff/preview/Products.html). */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: var(--space-6); }
-.product { display: flex; flex-direction: column; gap: 14px; padding: 36px; background: var(--paper); border: 1px solid var(--line); border-top: 2px solid var(--green); }
+.product { display: flex; flex-direction: column; gap: var(--space-4); padding: var(--space-8); background: var(--paper); border: 1px solid var(--line); border-top: 2px solid var(--green); }
 .top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
 .name { font: 400 44px / 1 var(--font-display); color: var(--green); }
 .status { padding: var(--space-1) var(--space-2); }
 .audience { font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
 .summary { font: 400 19px / 1.5 var(--font-sans); color: var(--green); }
-.request { margin-top: 10px; align-self: flex-start; font: 400 15px / 1.55 var(--font-sans); color: var(--green); text-underline-offset: 3px; }
-
-.solutions { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
-.solutionsText { flex: 1 1 380px; }
-.solutionsRows { flex: 1.2 1 520px; min-width: 0; }
-
-.actions { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; }
-.link { font: 400 17px / 1.6 var(--font-sans); color: var(--green); text-underline-offset: 3px; }
-/* Mid-page action in Ledger Green: Vermilion stays for the closing band in this view. */
-.buttonInk { display: inline-flex; align-items: center; min-height: var(--button-height); padding: 0 26px; background: var(--green); color: var(--ink-on-dark); border-radius: var(--radius-sm); font: 500 17px / 1.2 var(--font-sans); text-decoration: none; }
-.buttonInk:hover { background: var(--green-raised); color: var(--ink-on-dark); }
+.request { margin-top: var(--space-3); align-self: flex-start; font: 400 15px / 1.55 var(--font-sans); color: var(--green); text-underline-offset: 3px; }

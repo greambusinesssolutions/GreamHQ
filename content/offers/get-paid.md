@@ -1,12 +1,13 @@
 ---
-# An offer landing page (/offers/<file name>). To test a new offer, copy this file and change the words.
+# An offer page (/offers/<file name>), from gream-site-handoff/preview/Offer.html.
+# {setup} and {monthly} are filled in from src/content/demo.ts.
 title: "Get paid in full, every time · GREAM"
 description: "Know what you sold, what was paid and who still owes you, and collect it without chasing."
 headline: "Get paid in full, every time."
 lede: "Know what you sold, what was paid and who still owes you, and collect it without chasing."
 notes:
   - { label: "Free", text: "20-minute business check" }
-  - { label: "Fixed price", text: "One clear first step" }
+  - { label: "Clear pricing", text: "Setup from {setup}, then monthly" }
   - { label: "Weeks, not months", text: "Live and working fast" }
 problems:
   heading: "Sound familiar?"
@@ -24,7 +25,7 @@ gap:
       - { label: "Sold", before: "$48,000", after: "$48,000" }
       - { label: "Paid", before: "$44,200", after: "$48,000" }
     total: { label: "Owed and slipping", before: "$3,800", after: "$0" }
-rows:
+changes:
   heading: "What changes"
   items:
     - { title: "Every sale recorded", text: "In one place, the moment it happens." }
@@ -33,13 +34,12 @@ rows:
     - { title: "Your numbers, daily", text: "What came in today, on your phone." }
 proof:
   heading: "Already working for real businesses"
-  lede: "A full hotel system where every room is paid for before it's handed over."
-  card: { label: "Hospitality · Case study", title: "Victoria Luxury Hotel", text: "Every room paid for before it's handed over, and every restaurant and bar sale paid at the till.", href: "/work" }
+  lede: "Measured by what changed: money owed, down to zero."
 steps:
   heading: "Simple from the first conversation"
   items:
     - { title: "Free business check", text: "We find where money is slipping and what it costs you." }
-    - { title: "Fixed price", text: "One clear first step, priced up front." }
-    - { title: "Live in weeks", text: "You own everything, and we keep it working." }
+    - { title: "Clear pricing", text: "Setup from {setup}, then from {monthly} a month while we run and improve it." }
+    - { title: "Running in weeks", text: "Your data stays yours, and we keep it working." }
 cta: "How much is going unpaid in your business?"
 ---

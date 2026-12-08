@@ -1,5 +1,5 @@
 .rows { border-top: 2px solid var(--green); }
-.row { display: flex; flex-wrap: wrap; gap: var(--space-6); padding: 22px 0; border-bottom: 1px solid var(--line); }
+.row { display: flex; flex-wrap: wrap; gap: var(--space-6); padding: var(--space-6) 0; border-bottom: 1px solid var(--line); }
 .h { flex: 0 1 300px; font: 600 21px / 1.3 var(--font-sans); color: var(--green); }
 .p { flex: 1 1 460px; font: 400 17px / 1.6 var(--font-sans); color: var(--text); }
 

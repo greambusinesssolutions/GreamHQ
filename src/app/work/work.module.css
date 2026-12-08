@@ -1,5 +1,8 @@
 /* Work (gream-site-handoff/preview/Work.html). Layout only; the parts are shared components. */
-.hotel { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
-.hotelText { flex: 1 1 380px; }
-.hotelPanel { flex: 1.2 1 520px; min-width: 0; }
+.label { margin-bottom: var(--space-6); font: 500 12px / 1.35 var(--font-mono); color: var(--text-muted); }
+.results { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: var(--space-8); }
+.results li { border-top: 2px solid var(--green); padding-top: var(--space-6); }
+.value { font: 400 clamp(48px, 5vw, 72px) / 1 var(--font-display); color: var(--green); }
+.what { margin-top: var(--space-3); font: 400 16px / 1.6 var(--font-sans); color: var(--text); }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: var(--space-6); }
+.card h3 { font-size: 32px; }

@@ -1,6 +1,6 @@
 /* Partners (gream-site-handoff/preview/Partners.html). Layout only; the parts are shared components. */
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--space-6); }
-.get { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
-.getText { flex: 1 1 380px; }
-.getRows { flex: 1.2 1 520px; min-width: 0; }
-.mailLink { display: inline-block; margin-top: var(--space-6); font: 400 17px / 1.6 var(--font-sans); color: var(--green); text-underline-offset: 3px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: var(--space-6); }
+.card h3 { font-size: 32px; }
+.after { margin-top: var(--space-12); }
+.talk { display: inline-flex; align-items: center; min-height: var(--button-height); padding: 0 var(--space-6); background: var(--green); color: var(--ink-on-dark); border-radius: var(--radius-sm); font: 500 17px / 1.2 var(--font-sans); text-decoration: none; }
+.talk:hover { background: var(--green-raised); color: var(--ink-on-dark); }

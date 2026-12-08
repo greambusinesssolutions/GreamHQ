@@ -1,98 +1,115 @@
 import Link from "next/link";
 import Hero from "@/components/Hero";
-import Section, { DarkGridSection, SplitSection, SectionHead, SplitHead } from "@/components/Section";
+import Section, { SplitSection, SectionHead, SplitHead } from "@/components/Section";
 import Rows from "@/components/Rows";
 import Card from "@/components/Card";
 import Steps from "@/components/Steps";
+import Proof from "@/components/Proof";
 import CTABand from "@/components/CTABand";
-import { steps } from "@/data/steps";
 import { pageMeta } from "@/lib/seo";
 import s from "./company.module.css";
 
 export const metadata = pageMeta({
   title: "Company · GREAM",
-  description: "GREAM builds intelligent technology that connects systems, simplifies operations and helps businesses work smarter, operate better and achieve more.",
+  description: "We help businesses run better: more revenue, less manual work and a clear view of everything. Today, for businesses around the world.",
   path: "/company",
 });
 
-const services = [
-  { title: "Business systems and software", text: "Software that runs operations, from custom applications to complete business systems." },
-  { title: "AI and intelligent automation", text: "AI that removes repetitive work and improves decisions, applied where it creates measurable value." },
-  { title: "Systems integration", text: "Your existing tools connected, instead of replaced." },
-  { title: "Digital platforms", text: "Platforms and web applications that serve customers and open new revenue." },
-  { title: "Technology strategy", text: "Clear advice on where technology will pay off, from idea to working system." },
+const outcomes = [
+  { title: "More revenue, collected", text: "Every lead followed up, every invoice and sale paid.", href: "/offers/get-paid" },
+  { title: "Hours back every week", text: "The repetitive work taken off your team, with people in control.", href: "/offers/hours-back" },
+  { title: "Every customer answered", text: "Fast replies on every channel, any time.", href: "/offers/customers-answered" },
+  { title: "Your numbers, clearly", text: "One view of what came in, what works and what slips.", href: "/offers/your-numbers" },
 ];
 
-// The six delivery steps as this page words them (gream-site-handoff/preview/Company.html).
-const stepLines = ["How the business runs today.", "Where opportunities are lost and work is manual.", "The system, workflows and connections.", "Proven before everyday use.", "Training until it is part of the day.", "Measured and improved after launch."];
+const steps = [
+  { title: "Understand", text: "How the business runs today." },
+  { title: "Find the gaps", text: "Where opportunities are lost and work is manual." },
+  { title: "Design", text: "How the work will flow." },
+  { title: "Build and test", text: "Proven before everyday use." },
+  { title: "Get your team using it", text: "Training until it is part of the day." },
+  { title: "Keep it working", text: "Measured and improved every month." },
+];
 
-/** The vision page, for partners, investors and serious buyers. */
+const people = [
+  ["Builders", "Senior engineers who design and run the work, and stay accountable for how it performs."],
+  ["Operators", "People who keep everything running every day and catch issues before they cost you."],
+  ["Advisers", "Commercial thinkers who start with your numbers and tell you what is worth doing."],
+];
+
+/** The vision page, for partners, investors and serious buyers (gream-site-handoff/preview/Company.html). */
 export default function Company() {
   return (
     <>
       <Hero
         title="Building the infrastructure for more intelligent businesses."
-        lede="GREAM is a technology company building solutions, products and intelligent systems for modern businesses. We identify business opportunities, solve operational problems and develop technology that makes organisations work better."
+        lede="We help businesses run better: more revenue, less manual work and a clear view of everything. Today, for businesses around the world."
         notes={[
           { label: "Who we are", text: "The next generation of business operations." },
-          { label: "Right now", text: <Link href="/">See what we are helping businesses with</Link> },
+          { label: "Right now", text: <Link href="/">See where businesses start with us</Link> },
         ]}
       />
 
-      <DarkGridSection labelledBy="changed-h" className={s.changed}>
-        <div className={s.changedText}>
-          <SplitHead id="changed-h" title="Who we are" lede="Systems are fragmented, information is disconnected and too much work stays manual. We fix that for clients, build products that fix it for many businesses at once, and develop new technology along the way. All of it happens at the same time." />
-        </div>
-        <div className={s.changedRows}>
+      <SplitSection
+        ground="dark"
+        labelledBy="changed-h"
+        left={{ basis: 380, children: <SplitHead id="changed-h" title="The way businesses run has changed." lede="Tools don't talk to each other, information is scattered and work stays manual. Teams spend their best hours on work that should run by itself. We make businesses work the other way." /> }}
+        right={{ grow: 1.2, basis: 520, children: (
           <Rows
             dark
             items={[
-              { title: "Solutions for clients", text: "Systems, integrations and automation built around how a business runs." },
-              { title: "Our own products", text: "Software we build, own and offer to many businesses, starting in early access." },
-              { title: "Partnerships", text: "Work delivered with agencies, advisers and product partners." },
-              { title: "Insights", text: "What we learn, shared plainly." },
+              { title: "Everything works together", text: "Your tools connected into one way of working." },
+              { title: "Information becomes insight", text: "The numbers you need, when you need them." },
+              { title: "Repetitive work is handled", text: "Replies, checks and reminders done for you." },
+              { title: "People focus on what matters", text: "Customers, decisions and growth." },
             ]}
           />
-        </div>
-      </DarkGridSection>
+        ) }}
+      />
 
       <Section ground="sage" labelledBy="do-h">
-        <SectionHead id="do-h" title="What we build" lede="From custom business systems and integrations to automation and our own products, we bring business understanding and engineering together." />
-        <div className={s.grid}>
-          {services.map((x) => <Card key={x.title} rule compact title={x.title} text={x.text} />)}
+        <SectionHead id="do-h" title="What we do" lede="We start with the result a business needs, then make it happen." />
+        <div className={s.outcomes}>
+          {outcomes.map((o) => <Card key={o.title} href={o.href} rule title={o.title} text={o.text} className={s.outcome} />)}
         </div>
       </Section>
 
       <Section labelledBy="steps-h">
-        <SectionHead id="steps-h" title="How we work" lede="Every engagement follows the same six steps." />
-        <Steps items={steps.map(([title], i) => ({ title, text: stepLines[i] }))} />
+        <SectionHead id="steps-h" title="Understand the problem. Find the right solution. Create lasting value." lede="Every engagement follows the same six steps." />
+        <Steps wide items={steps} />
       </Section>
 
       <SplitSection
         ground="mist"
         labelledBy="around-h"
-        left={{ basis: 400, children: <SplitHead id="around-h" title="What guides our technology" lede="We make technology work together to produce real business outcomes. AI, integrations, software engineering and automation are the means, with people in control of what matters. Not AI for the sake of AI." /> }}
+        left={{ basis: 400, children: <SplitHead id="around-h" title="Technology should work around businesses, not the other way around." lede="AI is central to how we work. It is always combined with careful engineering, your existing tools and people in control of what matters. Never AI for its own sake." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[
-              { title: "Integration over replacement", text: "We connect what you already use." },
-              { title: "Simplicity over complexity", text: "Solutions people adopt on day one." },
-              { title: "Intelligence over repetition", text: "Less manual work, better decisions." },
+              { title: "Work around what you have", text: "We connect what you already use." },
+              { title: "Simple to adopt", text: "Your team uses it from day one." },
+              { title: "Less repetition", text: "Less manual work, better decisions." },
               { title: "Outcomes over features", text: "Success is the value created." },
             ]}
           />
         ) }}
       />
 
-      <SplitSection
-        labelledBy="work-h"
-        left={{ basis: 400, children: <SplitHead id="work-h" title="Our work" lede="Every engagement starts with the problem, then delivers the right solution and measurable value." /> }}
-        right={{ grow: 1.1, basis: 480, children: (
-          <Card href="/work" rule compact label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every room paid for before it's handed over, and every restaurant and bar sale paid at the till." more="Read the case study" />
-        ) }}
-      />
+      <Section ground="sage" labelledBy="people-h">
+        <SectionHead id="people-h" title="The people behind GREAM" lede="A small senior team, working with businesses around the world." />
+        <ul className={s.people}>
+          {people.map(([title, text]) => (
+            <li key={title}>
+              <h3 className={s.personTitle}>{title}</h3>
+              <p className={s.personText}>{text}</p>
+            </li>
+          ))}
+        </ul>
+      </Section>
 
-      <CTABand heading="Tell us what's slowing your business down. We'll show you what's possible." />
+      <Proof ground="paper" heading="Turning challenges into results." />
+
+      <CTABand heading="Tell us what is slowing your business down. We will show you what is possible." />
     </>
   );
 }

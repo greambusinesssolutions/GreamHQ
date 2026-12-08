@@ -11,6 +11,8 @@ type Props = {
   /** Statement headline: one sentence that rises in as a block with its notes (inside pages). */
   title?: string;
   lede?: ReactNode;
+  /** A second, smaller line under the lede (Home). */
+  sub?: ReactNode;
   notes?: Note[];
   cta?: { label: string; href: string };
   ctaNote?: string;
@@ -21,7 +23,7 @@ type Props = {
 
 /** The editorial hero every page opens with: ruled ledger lines, a 2px top rule, a huge serif headline,
     margin notes and, where the page has one, its primary button. The site header sits on the same ruled ground. */
-export default function Hero({ lines, title, lede, notes = [], cta, ctaNote, size = "md", id = "hero-title" }: Props) {
+export default function Hero({ lines, title, lede, sub, notes = [], cta, ctaNote, size = "md", id = "hero-title" }: Props) {
   const statement = !lines;
   return (
     <section className={s.ruled} aria-labelledby={id}>
@@ -41,9 +43,10 @@ export default function Hero({ lines, title, lede, notes = [], cta, ctaNote, siz
             {lede && (
               <p className={`${s.lede} ${statement ? s.ledeWide : s.word}`} style={statement ? undefined : { animationDelay: `${(lines?.length ?? 0) * 0.2}s` }}>{lede}</p>
             )}
+            {sub && <p className={`${s.sub} ${s.word}`} style={{ animationDelay: `${(lines?.length ?? 0) * 0.2 + 0.1}s` }}>{sub}</p>}
           </div>
           {(notes.length > 0 || cta) && (
-            <div className={`${s.side} ${statement ? `${s.sideStatement} ${s.rise}` : ""}`} style={statement ? { animationDelay: "0.2s" } : undefined}>
+            <div className={`${s.side} ${s.rise} ${statement ? s.sideStatement : ""}`} style={{ animationDelay: statement ? "0.2s" : "0.3s" }}>
               {notes.map((n) => (
                 <div key={n.label} className={s.note}>
                   <p className={s.noteLabel}>{n.label}</p>

@@ -6,6 +6,7 @@ import "@/styles/forms.css";
 import { serif, sans, mono } from "./fonts";
 import Footer from "@/components/Footer";
 import Tracking from "@/components/Tracking";
+import PhoneBar from "@/components/PhoneBar";
 import JsonLd from "@/components/JsonLd";
 import { site, previewMode } from "@/data/site";
 import { organizationLd } from "@/lib/seo";
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <a className="skip" href="#main">Skip to content</a>
           <main id="main">{children}</main>
           <Footer />
+          <PhoneBar />
         </div>
         <Analytics />
         <Tracking gaId={site.tracking.gaId} metaPixelId={site.tracking.metaPixelId} linkedinPartnerId={site.tracking.linkedinPartnerId} />

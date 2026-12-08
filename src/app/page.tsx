@@ -1,142 +1,139 @@
-import Link from "next/link";
 import Hero from "@/components/Hero";
-import Section, { DarkGridSection, SplitSection, SectionTitle } from "@/components/Section";
+import Section, { SplitSection, SectionHead, SplitHead } from "@/components/Section";
 import DashboardPanel from "@/components/DashboardPanel";
-import LedgerTable from "@/components/LedgerTable";
+import Rows from "@/components/Rows";
 import Steps from "@/components/Steps";
 import Card from "@/components/Card";
+import Proof from "@/components/Proof";
 import CTABand from "@/components/CTABand";
-import FactStrip from "@/components/FactStrip";
-import Faq from "@/components/Faq";
-import { getFaqs, getOfferCards } from "@/lib/content";
+import { getOfferCards } from "@/lib/content";
+import { demo } from "@/content/demo";
 import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
 import s from "./home.module.css";
 
 export const metadata = pageMeta({
   title: "GREAM · Answered. Paid. Done.",
-  description: "For businesses tired of missed enquiries, disconnected systems, unpaid balances and repetitive work, from hotels and restaurants to shops and service businesses.",
+  description: "We take the repetitive work off your team, from follow-ups and invoicing to reporting and replies, and run it for you every day.",
   path: "/",
 });
 
-// Home converts visitors into booked business checks. Copy as designed (gream-site-handoff/preview/Home.html).
+const promises = [
+  ["One person owns your results", "Not just your project. Someone accountable for the outcome, who knows your business."],
+  ["A report every week", "What ran, what changed and what it was worth, in plain numbers."],
+  ["You stay in control", "Nothing that touches money, customers or commitments happens without your approval."],
+  ["Your data stays yours", "It stays in your systems. No lock-in, and you can leave whenever you like."],
+  ["We stay after launch", "Measured and improved every month, not handed over and forgotten."],
+  ["Straight answers", "We tell you when something isn't worth doing, even if it means less work for us."],
+];
+
+// Home converts visitors into booked business checks (gream-site-handoff/preview/Home.html).
 export default function Home() {
   const offers = getOfferCards();
-  const faqs = getFaqs();
-
   return (
     <>
       <Hero
         lines={["Answered.", "Paid.", "Done."]}
-        lede="For businesses tired of missed enquiries, disconnected systems, unpaid balances and repetitive work, from hotels and restaurants to shops and service businesses."
+        lede="We take the repetitive work off your team, from follow-ups and invoicing to reporting and replies, and run it for you every day."
+        sub="For growing businesses whose teams are stretched, and whose leads, money and time keep slipping."
         notes={[
-          { label: "Answered", text: "Enquiries get a reply in seconds, day or night." },
-          { label: "Paid", text: "Sales matched to payments, and balances followed up before they slip." },
-          { label: "Done", text: "The checking, copying and chasing, handled for you." },
+          { label: "Answered", text: "Every lead and customer gets a reply, fast, day or night." },
+          { label: "Paid", text: "Every invoice and sale collected. Nothing quietly slips." },
+          { label: "Done", text: "The repetitive work handled, so your team focuses on clients." },
         ]}
         cta={{ label: "Book a free business check", href: bookHref }}
         ctaNote="Free · 20 minutes · No obligation"
       />
 
-      <FactStrip />
-
-      <DarkGridSection labelledBy="view-h" className={s.viewSplit}>
-        <div className={s.viewText}>
-          <SectionTitle id="view-h" className={s.titleGap}>Your essential business operations, in one view. Working while you work.</SectionTitle>
-          <p className={s.leadDark}>Every customer, sale and payment in one place. GREAM answers, matches and reminds for you, and shows you exactly where the money is.</p>
-        </div>
-        <div className={s.viewPanel}>
-          <DashboardPanel
-            title="Today at your business"
-            stats={[
-              { label: "Collected today", value: "$4,820" },
-              { label: "Still owed", value: "$310", risk: true },
-              { label: "Enquiries answered", value: "38 / 38" },
-            ]}
-            chart={{ label: "Paid this week", values: [48, 62, 55, 78, 70, 92, 84], days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Today"] }}
-            feed={{
-              label: "Just now",
-              items: [
-                { time: "09:14", text: "Booking paid in full · Room 204" },
-                { time: "09:12", text: "Enquiry answered on WhatsApp" },
-                { time: "08:57", text: "Transfer matched to order 1042" },
-                { time: "08:30", text: "Reminder sent · $310 balance" },
-              ],
-            }}
-          />
-        </div>
-      </DarkGridSection>
-
       <SplitSection
-        ground="mist"
-        labelledBy="lose-h"
-        left={{ basis: 420, children: (
-          <>
-            <SectionTitle id="lose-h" className={s.titleGap}>Most businesses lose money they already earned.</SectionTitle>
-            <p className={s.lead}>Not from bad sales. From sales nobody followed up, payments nobody matched and balances nobody chased. GREAM closes the gap between what you sold and what you were paid.</p>
-          </>
-        ) }}
-        right={{ basis: 480, children: (
-          <LedgerTable
-            title="One month, before and after"
-            columns={["Before", "With GREAM"]}
-            rows={[
-              { label: "Sold", before: "$48,000", after: "$48,000" },
-              { label: "Paid", before: "$44,200", after: "$48,000" },
+        ground="dark"
+        labelledBy="running-h"
+        left={{ basis: 380, children: <SplitHead id="running-h" title="Your business, running while you work." lede="Leads followed up, invoices chased, reports written and customers answered, every day. A person approves anything that matters, and you see it all in one place." /> }}
+        right={{ grow: 1.2, basis: 520, children: (
+          <DashboardPanel
+            title="What a week looks like with GREAM"
+            stats={[
+              { label: "Revenue collected", value: "$38,400" },
+              { label: "Hours given back", value: "26 hrs" },
+              { label: "Leads followed up", value: "142 / 142" },
             ]}
-            total={{ label: "Owed and slipping", before: "$3,800", after: "$0" }}
-          >
-            <p className={s.note}>An illustrative example, not a client result. What you recover depends on your business.</p>
-            <Link href={bookHref}>Find out your real number</Link>
-          </LedgerTable>
+            chart={{ label: "Revenue this week", values: [52, 60, 58, 74, 70, 88, 82], days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] }}
+            feed={[
+              { time: "09:14", text: "New lead answered and booked for a call" },
+              { time: "09:02", text: "Invoice 2041 paid after a reminder" },
+              { time: "08:45", text: "Weekly report sent to the leadership team" },
+              { time: "08:30", text: "Proposal drafted, waiting for your approval" },
+            ]}
+          />
         ) }}
       />
 
-      <Section labelledBy="flow-h">
-        <SectionTitle id="flow-h" max={60} className={s.flowTitle}>From first message to money in the bank, in one flow.</SectionTitle>
+      <Section ground="sage" labelledBy="more-h">
+        <SectionHead id="more-h" title="What would you like more of?" lede="Pick the result you want first. We take it from there." />
+        <div className={s.offers}>
+          {offers.map((o) => <Card key={o.title} href={o.href} rule title={o.title} text={o.text} className={s.offer} />)}
+        </div>
+      </Section>
+
+      <SplitSection
+        labelledBy="stretched-h"
+        left={{ basis: 400, children: <SplitHead id="stretched-h" title="Your team is stretched. Things slip." lede="It isn't a people problem. It's too much repetitive work for the hours in the day, and it costs more than most businesses realise." /> }}
+        right={{ grow: 1.1, basis: 480, children: (
+          <Rows
+            items={[
+              { title: "Leads go cold", text: "Nobody followed up in time." },
+              { title: "Invoices go unpaid", text: "Nobody chased them." },
+              { title: "Hours disappear", text: "Copying, checking and reporting by hand." },
+              { title: "Decisions are guesses", text: "The numbers are scattered across tools." },
+            ]}
+          />
+        ) }}
+      />
+
+      <Section ground="mist" labelledBy="how-h">
+        <SectionHead id="how-h" title="How it works" />
         <Steps
-          bars={[40, 60, 80, 100]}
           items={[
-            { title: "A customer asks", text: "Answered at once, on the channel they used." },
-            { title: "They order or book", text: "Recorded the moment it happens." },
-            { title: "They pay", text: "Matched to the order. Anything missing is chased." },
-            { title: "You see it all", text: "Today's numbers, on your phone." },
+            { title: "Free business check", text: "20 minutes. We find where time and money are being lost, and what it is worth." },
+            { title: "Set up in weeks", text: `Setup from ${demo.price.setup}. We fit it around the tools you already use.` },
+            { title: "Run and improved monthly", text: `From ${demo.price.monthly} a month while we run it, measure it and keep making it better.` },
           ]}
         />
       </Section>
 
-      <Section ground="sage" labelledBy="start-h">
-        <SectionTitle id="start-h" max={60} className={s.startTitle}>What we're helping businesses solve right now</SectionTitle>
-        <p className={s.startLead}>Each is a way in to the same team and technology. Start with the one that matters most to you.</p>
-        <div className={s.offers}>
-          {offers.map((o) => <Card key={o.title} href={o.href} title={o.title} text={o.text} more="See how" />)}
-        </div>
-      </Section>
-
       <SplitSection
-        labelledBy="proof-h"
-        gap="48px"
-        left={{ basis: 380, children: (
-          <>
-            <SectionTitle id="proof-h" max={60}>Already working for real businesses.</SectionTitle>
-            <p className={s.outcomesLabel}>What the hotel has now</p>
-            <ul className={s.outcomes}>
-              {["Rooms sold and paid for online, day and night", "No room sold twice", "Every restaurant and bar sale accounted for", "The owner sees the whole hotel at a glance"].map((o) => <li key={o}>{o}</li>)}
-            </ul>
-          </>
-        ) }}
-        right={{ basis: 520, children: (
-          <Card href="/work" rule tone="field" size="large" label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every room paid for before it's handed over, and every restaurant and bar sale paid at the till." more="Read the case study" />
-        ) }}
-      />
-
-      <SplitSection
-        ground="mist"
+        ground="dark"
         labelledBy="faq-h"
-        align="start"
-        left={{ basis: 380, children: <SectionTitle id="faq-h" max={60}>Questions buyers ask us</SectionTitle> }}
-        right={{ grow: 1.2, basis: 520, children: <Faq items={faqs} /> }}
+        left={{ basis: 380, children: <SplitHead id="faq-h" title="Questions businesses ask us" lede="Straight answers before you book." /> }}
+        right={{ grow: 1.2, basis: 520, children: (
+          <Rows
+            dark
+            items={[
+              { title: "Is our data safe?", text: "It stays in your own systems. We only access what the job needs, and every action is recorded." },
+              { title: "What if it gets something wrong?", text: "A person approves anything that matters: money, customers and commitments." },
+              { title: "Can't we do this ourselves?", text: "You can try. Most teams get a promising demo. We make it run every day, and we are responsible if it breaks." },
+              { title: "We tried this before.", text: "Tell us what broke. That is usually the first thing we fix." },
+              { title: "Do we have to change our tools?", text: "No. We work around the tools you already use." },
+              { title: "What if it doesn't work for us?", text: demo.guarantee },
+              { title: "How does pricing work?", text: `A setup fee to get it running, then a monthly fee while we run and improve it. Most clients start from ${demo.price.setup} to set up and ${demo.price.monthly} a month.` },
+            ]}
+          />
+        ) }}
       />
+
+      <Proof ground="mist" />
+
+      <Section labelledBy="like-h">
+        <SectionHead id="like-h" title="What working with GREAM is like" lede="Six promises we keep with every client." />
+        <ul className={s.promises}>
+          {promises.map(([title, text]) => (
+            <li key={title}>
+              <h3 className={s.promiseTitle}>{title}</h3>
+              <p className={s.promiseText}>{text}</p>
+            </li>
+          ))}
+        </ul>
+      </Section>
 
       <CTABand heading="What would you change about your business tomorrow morning?" />
     </>
