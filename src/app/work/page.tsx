@@ -30,16 +30,16 @@ export default function Work() {
 
       <DarkGridSection labelledBy="hotel-h" className={s.hotel}>
         <div className={s.hotelText}>
-          <SplitHead id="hotel-h" title="Victoria Luxury Hotel" lede="A full hotel system: rooms, restaurant, bar and payments, in one place. One rule runs through it: nobody owes money." />
+          <SplitHead id="hotel-h" title="Victoria Luxury Hotel" lede="A full hotel system: rooms, restaurant, bar and payments, in one place, live since November 2026. One rule runs through it: money first." />
         </div>
         <div className={s.hotelPanel}>
           <FeedPanel
             title="Guest bill · Room 204"
             items={[
               { time: "14:02", text: "Room booked online · paid in full" },
-              { time: "19:40", text: "Restaurant · dinner for two · added to bill" },
+              { time: "19:40", text: "Restaurant · dinner for two · paid at the till" },
               { time: "22:15", text: "Bar · settled at the counter" },
-              { time: "11:00", text: "Checkout · balance $0" },
+              { time: "11:00", text: "Check-out · balance ₦0" },
             ]}
           />
         </div>
@@ -49,10 +49,13 @@ export default function Work() {
         <SectionHead id="project-h" title="The project" />
         <Rows
           items={[
-            { title: "The situation", text: "Bookings, room charges, restaurant and bar sales were tracked separately. Money could be owed without anyone noticing until checkout." },
-            { title: "What we built", text: "Online room booking and payment, a point of sale for the restaurant and bar, and one view of every guest's bill and every payment." },
-            { title: "The rule it enforces", text: "Everything is paid in full before the guest gets a room or anything else." },
-            { title: "What changed", text: "Every booking, room charge and restaurant bill is settled before the guest leaves, and management sees it all in one place." },
+            { title: "What the hotel needed", text: "Guests booking and paying online, a point of sale for the restaurant and bar, and one place where management sees rooms, sales and payments." },
+            { title: "What we built", text: "The hotel's website with online booking and card payment; a front desk for arrivals, walk-ins, check-in and check-out; tills for the restaurant and bar with a daily closing; stock and deliveries; hall bookings; and reports for management." },
+            { title: "How bookings and payments work", text: "A booking is confirmed only once its payment is verified. At the desk, transfers and card machine payments are recorded against the booking, and a payment link can be sent on WhatsApp or by email." },
+            { title: "The restaurant and bar", text: "Sales are paid at the till, not added to the room. Voids need a manager's PIN, and each day closes with staff counting the takings before they see the expected total." },
+            { title: "What the system enforces", text: "Money first: nothing is handed over until it is paid in full. The system won't check a guest in or out with a balance, and a room can't be sold twice." },
+            { title: "What staff decide", text: "Managers approve refunds, no-shows and any guest allowed to leave with a balance, with a reason on record. Every action is logged." },
+            { title: "What changed", text: "Rooms are sold and paid for online, day and night; every restaurant and bar sale is accounted for; and management sees rooms, sales and payments in one place." },
           ]}
         />
       </Section>

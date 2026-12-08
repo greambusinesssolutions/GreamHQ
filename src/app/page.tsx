@@ -15,7 +15,7 @@ import s from "./home.module.css";
 
 export const metadata = pageMeta({
   title: "GREAM · Answered. Paid. Done.",
-  description: "For hotels, restaurants, shops and service businesses that run on WhatsApp, notebooks and spreadsheets, and are ready to stop losing customers and money.",
+  description: "For businesses tired of missed enquiries, disconnected systems, unpaid balances and repetitive work, from hotels and restaurants to shops and service businesses.",
   path: "/",
 });
 
@@ -28,10 +28,10 @@ export default function Home() {
     <>
       <Hero
         lines={["Answered.", "Paid.", "Done."]}
-        lede="For hotels, restaurants, shops and service businesses that run on WhatsApp, notebooks and spreadsheets, and are ready to stop losing customers and money."
+        lede="For businesses tired of missed enquiries, disconnected systems, unpaid balances and repetitive work, from hotels and restaurants to shops and service businesses."
         notes={[
-          { label: "Answered", text: "Every enquiry gets a reply in seconds, day or night." },
-          { label: "Paid", text: "Every sale matched to its payment. Nobody quietly owes you." },
+          { label: "Answered", text: "Enquiries get a reply in seconds, day or night." },
+          { label: "Paid", text: "Sales matched to payments, and balances followed up before they slip." },
           { label: "Done", text: "The checking, copying and chasing, handled for you." },
         ]}
         cta={{ label: "Book a free business check", href: bookHref }}
@@ -42,7 +42,7 @@ export default function Home() {
 
       <DarkGridSection labelledBy="view-h" className={s.viewSplit}>
         <div className={s.viewText}>
-          <SectionTitle id="view-h" className={s.titleGap}>Your whole business, in one view. Working while you work.</SectionTitle>
+          <SectionTitle id="view-h" className={s.titleGap}>Your essential business operations, in one view. Working while you work.</SectionTitle>
           <p className={s.leadDark}>Every customer, sale and payment in one place. GREAM answers, matches and reminds for you, and shows you exactly where the money is.</p>
         </div>
         <div className={s.viewPanel}>
@@ -86,6 +86,7 @@ export default function Home() {
             ]}
             total={{ label: "Owed and slipping", before: "$3,800", after: "$0" }}
           >
+            <p className={s.note}>An illustrative example, not a client result. What you recover depends on your business.</p>
             <Link href={bookHref}>Find out your real number</Link>
           </LedgerTable>
         ) }}
@@ -105,8 +106,8 @@ export default function Home() {
       </Section>
 
       <Section ground="sage" labelledBy="start-h">
-        <SectionTitle id="start-h" max={60} className={s.startTitle}>Where businesses start with us</SectionTitle>
-        <p className={s.startLead}>Pick the result you want first. We take it from there.</p>
+        <SectionTitle id="start-h" max={60} className={s.startTitle}>What we're helping businesses solve right now</SectionTitle>
+        <p className={s.startLead}>Each is a way in to the same team and technology. Start with the one that matters most to you.</p>
         <div className={s.offers}>
           {offers.map((o) => <Card key={o.title} href={o.href} title={o.title} text={o.text} more="See how" />)}
         </div>
@@ -125,7 +126,7 @@ export default function Home() {
           </>
         ) }}
         right={{ basis: 520, children: (
-          <Card href="/work" rule tone="field" size="large" label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every booking, room charge and restaurant bill settled before the guest leaves." />
+          <Card href="/work" rule tone="field" size="large" label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every room paid for before it's handed over, and every restaurant and bar sale paid at the till." more="Read the case study" />
         ) }}
       />
 

@@ -3,6 +3,7 @@ import Section, { DarkGridSection, SplitSection, SectionHead, SplitHead } from "
 import Rows from "@/components/Rows";
 import Card from "@/components/Card";
 import CTABand from "@/components/CTABand";
+import PartnerForm from "@/components/PartnerForm";
 import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 import s from "./partners.module.css";
@@ -58,10 +59,27 @@ export default function Partners() {
         </div>
       </DarkGridSection>
 
+      <Section ground="mist" labelledBy="how-h">
+        <SectionHead id="how-h" title="How partnerships work" lede="You keep your clients and your name. We bring the systems, the build and the upkeep. Every partnership starts with written terms, agreed before any client work." />
+        <Rows
+          items={[
+            { title: "How partners earn", text: "Depending on the partnership: a referral commission, a share of implementation fees, or a share of recurring subscriptions. Set out in writing, up front." },
+            { title: "Who supports the client", text: "Agreed for each partnership. We can deliver and support the work under your name, or alongside you." },
+            { title: "Who owns the relationship", text: "You do. We never go around you to your clients." },
+          ]}
+        />
+      </Section>
+
       <SplitSection
-        labelledBy="talk-h"
-        left={{ basis: 400, children: <SplitHead id="talk-h" title="Let's talk" lede="Tell us about your business and who you serve." /> }}
-        right={{ grow: 1.1, basis: 480, children: <a className={s.mail} href={`mailto:${site.email}`}>{site.email}</a> }}
+        labelledBy="apply-h"
+        align="start"
+        left={{ basis: 400, children: (
+          <>
+            <SplitHead id="apply-h" title="Become a GREAM partner" lede="Tell us about your business and who you serve." />
+            <a className={s.mailLink} href={`mailto:${site.email}?subject=${encodeURIComponent("Partnerships")}`}>Email our partnerships team</a>
+          </>
+        ) }}
+        right={{ grow: 1.1, basis: 480, children: <PartnerForm endpoint={site.endpoints.partner} email={site.email} /> }}
       />
 
       <CTABand heading="Build what comes next with us." />

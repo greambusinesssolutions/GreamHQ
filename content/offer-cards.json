@@ -1,20 +1,6 @@
 [
- {
-  "title": "Get paid, every time",
-  "text": "Every sale tracked, every payment matched, nothing owed.",
-  "href": "/offers/get-paid",
-  "order": 1
- },
- {
-  "title": "Never miss a customer",
-  "text": "Every enquiry answered in seconds, day or night.",
-  "href": "/what-we-do",
-  "order": 2
- },
- {
-  "title": "Stop doing it twice",
-  "text": "Your tools working together. No more copying between them.",
-  "href": "/what-we-do",
-  "order": 3
- }
+ { "title": "Enquiry management", "text": "Missed enquiries and lost customers: every enquiry answered and followed up.", "href": "/what-we-do", "order": 1 },
+ { "title": "Payment and sales tracking", "text": "Unmatched payments and outstanding balances, tracked and followed up.", "href": "/offers/get-paid", "order": 2 },
+ { "title": "Business automation", "text": "The repetitive admin that eats your team's day, handled for you.", "href": "/what-we-do", "order": 3 },
+ { "title": "Hospitality operations", "text": "Bookings, payments, the restaurant and the bar, in one system.", "href": "/work", "order": 4 }
 ]

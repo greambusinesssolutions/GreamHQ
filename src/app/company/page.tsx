@@ -32,7 +32,7 @@ export default function Company() {
     <>
       <Hero
         title="Building the infrastructure for more intelligent businesses."
-        lede="We build intelligent technology that connects systems, simplifies operations and helps businesses work smarter, operate better and achieve more. Today, for businesses around the world."
+        lede="GREAM is a technology company building solutions, products and intelligent systems for modern businesses. We identify business opportunities, solve operational problems and develop technology that makes organisations work better."
         notes={[
           { label: "Who we are", text: "The next generation of business operations." },
           { label: "Right now", text: <Link href="/">See what we are helping businesses with</Link> },
@@ -41,37 +41,37 @@ export default function Company() {
 
       <DarkGridSection labelledBy="changed-h" className={s.changed}>
         <div className={s.changedText}>
-          <SplitHead id="changed-h" title="The way businesses run has changed." lede="Systems are fragmented, information is disconnected and processes stay manual. Teams spend their best hours coordinating work technology should handle. We build for the business that works the other way." />
+          <SplitHead id="changed-h" title="Who we are" lede="Systems are fragmented, information is disconnected and too much work stays manual. We fix that for clients, build products that fix it for many businesses at once, and develop new technology along the way. All of it happens at the same time." />
         </div>
         <div className={s.changedRows}>
           <Rows
             dark
             items={[
-              { title: "Technology works together", text: "Your tools connected into one working whole." },
-              { title: "Information becomes intelligence", text: "The numbers you need, when you need them." },
-              { title: "Repetitive work is handled", text: "Replies, checks and reminders done for you." },
-              { title: "People focus on what matters", text: "Customers, decisions and growth." },
+              { title: "Solutions for clients", text: "Systems, integrations and automation built around how a business runs." },
+              { title: "Our own products", text: "Software we build, own and offer to many businesses, starting in early access." },
+              { title: "Partnerships", text: "Work delivered with agencies, advisers and product partners." },
+              { title: "Insights", text: "What we learn, shared plainly." },
             ]}
           />
         </div>
       </DarkGridSection>
 
       <Section ground="sage" labelledBy="do-h">
-        <SectionHead id="do-h" title="What we do" lede="We work where business, technology and intelligent systems meet." />
+        <SectionHead id="do-h" title="What we build" lede="From custom business systems and integrations to automation and our own products, we bring business understanding and engineering together." />
         <div className={s.grid}>
           {services.map((x) => <Card key={x.title} rule compact title={x.title} text={x.text} />)}
         </div>
       </Section>
 
       <Section labelledBy="steps-h">
-        <SectionHead id="steps-h" title="Understand the problem. Build the right solution. Create lasting value." lede="Every engagement follows the same six steps." />
+        <SectionHead id="steps-h" title="How we work" lede="Every engagement follows the same six steps." />
         <Steps items={steps.map(([title], i) => ({ title, text: stepLines[i] }))} />
       </Section>
 
       <SplitSection
         ground="mist"
         labelledBy="around-h"
-        left={{ basis: 400, children: <SplitHead id="around-h" title="Technology should work around businesses, not the other way around." lede="AI is central to how we research, build and operate, combined with sound engineering, careful integration and people in control of what matters. Not AI for the sake of AI." /> }}
+        left={{ basis: 400, children: <SplitHead id="around-h" title="What guides our technology" lede="We make technology work together to produce real business outcomes. AI, integrations, software engineering and automation are the means, with people in control of what matters. Not AI for the sake of AI." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[
@@ -86,13 +86,13 @@ export default function Company() {
 
       <SplitSection
         labelledBy="work-h"
-        left={{ basis: 400, children: <SplitHead id="work-h" title="Turning challenges into working technology." lede="Every engagement starts with the problem, then delivers the right solution and measurable value." /> }}
+        left={{ basis: 400, children: <SplitHead id="work-h" title="Our work" lede="Every engagement starts with the problem, then delivers the right solution and measurable value." /> }}
         right={{ grow: 1.1, basis: 480, children: (
-          <Card href="/work" rule compact label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every booking, room charge and restaurant bill settled before the guest leaves." />
+          <Card href="/work" rule compact label="Hospitality · Case study" title="Victoria Luxury Hotel" text="Every room paid for before it's handed over, and every restaurant and bar sale paid at the till." more="Read the case study" />
         ) }}
       />
 
-      <CTABand heading="Tell us what is slowing your business down. We will show you what is possible." />
+      <CTABand heading="Tell us what's slowing your business down. We'll show you what's possible." />
     </>
   );
 }

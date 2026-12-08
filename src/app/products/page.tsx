@@ -6,6 +6,7 @@ import ExampleTag from "@/components/ExampleTag";
 import CTABand from "@/components/CTABand";
 import { getProducts } from "@/lib/content";
 import { bookHref } from "@/data/nav";
+import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 import s from "./products.module.css";
 
@@ -25,14 +26,14 @@ export default function Products() {
         title="Ready to use. Ready to grow with."
         lede="Products you can start with this week, and proven solutions we set up around your business."
         notes={[
-          { label: "Products", text: "Simple apps that do one job well." },
-          { label: "Solutions", text: "Proven answers, fitted to how you work." },
+          { label: "Products", text: "Software you can adopt and start using." },
+          { label: "Solutions", text: "Software, integrations and setup, configured around your business." },
         ]}
         cta={{ label: "Book a free business check", href: bookHref }}
       />
 
       <Section ground="sage" labelledBy="products-h">
-        <SectionHead id="products-h" title="Products" lede="Early access is open now." />
+        <SectionHead id="products-h" title="Products" lede="Early access is open now: we're working with selected businesses to configure, test and improve these products in real operating environments." />
         <div className={s.grid}>
           {products.map(({ slug, data: p }) => (
             <article key={slug} className={s.product}>
@@ -42,7 +43,7 @@ export default function Products() {
               </div>
               <p className={s.audience}>{p.audience}</p>
               <p className={s.summary}>{p.summary}</p>
-              <Link className={s.request} href={bookHref}>Request early access</Link>
+              <a className={s.request} href={`mailto:${site.email}?subject=${encodeURIComponent(`Early access: ${p.name}`)}`}>Request early access</a>
             </article>
           ))}
         </div>
@@ -50,7 +51,7 @@ export default function Products() {
 
       <DarkGridSection labelledBy="solutions-h" className={s.solutions}>
         <div className={s.solutionsText}>
-          <SplitHead id="solutions-h" title="Solutions, set up for you" lede="Proven answers to common problems, fitted to how your business works. Each starts with a free business check." />
+          <SplitHead id="solutions-h" title="Business solutions, built around how you work" lede="We configure and integrate proven technologies around your existing processes, tools and business requirements. Each starts with a free business check." />
         </div>
         <div className={s.solutionsRows}>
           <Rows
@@ -71,7 +72,7 @@ export default function Products() {
         left={{ basis: 400, children: <SplitHead id="fit-h" title="Product, solution or something new?" lede="Tell us what you want to achieve and we will point you to the right one, or build something new with you." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <div className={s.actions}>
-            <Link className={s.button} href={bookHref}>Find the right fit</Link>
+            <Link className={s.buttonInk} href={bookHref}>Find the right fit</Link>
             <Link className={s.link} href="/partners">Build a product with us</Link>
           </div>
         ) }}

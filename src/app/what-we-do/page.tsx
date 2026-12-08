@@ -76,7 +76,7 @@ export default function WhatWeDo() {
       <SplitSection
         labelledBy="start-h"
         left={{ basis: 400, children: <SplitHead id="start-h" title="Not sure where to start?" lede="Most businesses aren't. The free business check takes 20 minutes, and you leave knowing where time and money are being lost." /> }}
-        right={{ grow: 1.1, basis: 480, children: <Link className={s.button} href={bookHref}>Book a free business check</Link> }}
+        right={{ grow: 1.1, basis: 480, children: <Link className={s.buttonInk} href={bookHref}>Book a free business check</Link> }}
       />
 
       <CTABand heading="Tell us the result you want. We will show you how to get there." />

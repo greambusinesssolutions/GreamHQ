@@ -2,7 +2,7 @@
 name: "Stayline"
 audience: "For hotels and short-lets"
 status: "Early access"
-summary: "Every booking, room charge and restaurant bill settled before the guest leaves."
+summary: "Bookings, payments, the restaurant and the bar in one place, so every room is paid for before it's handed over. Informed by the system we built for Victoria Luxury Hotel."
 price: "From $— a month"
 cta: "Request access"
 order: 2

@@ -42,7 +42,9 @@ export default async function Offer({ params }: Params) {
           <SplitHead id="gap-h" title={o.gap.heading} lede={o.gap.lede} />
         </div>
         <div className={s.gapPanel}>
-          <LedgerTable panel title={o.gap.ledger.title} columns={o.gap.ledger.columns} rows={o.gap.ledger.rows} total={o.gap.ledger.total} />
+          <LedgerTable panel title={o.gap.ledger.title} columns={o.gap.ledger.columns} rows={o.gap.ledger.rows} total={o.gap.ledger.total}>
+            <p className={s.note}>An illustrative example, not a client result. What you recover depends on your business.</p>
+          </LedgerTable>
         </div>
       </DarkGridSection>
 
@@ -55,7 +57,7 @@ export default async function Offer({ params }: Params) {
         ground="sage"
         labelledBy="proof-h"
         left={{ basis: 400, children: <SplitHead id="proof-h" title={o.proof.heading} lede={o.proof.lede} /> }}
-        right={{ grow: 1.1, basis: 480, children: <Card href={o.proof.card.href} rule compact label={o.proof.card.label} title={o.proof.card.title} text={o.proof.card.text} /> }}
+        right={{ grow: 1.1, basis: 480, children: <Card href={o.proof.card.href} rule compact label={o.proof.card.label} title={o.proof.card.title} text={o.proof.card.text} more="Read the case study" /> }}
       />
 
       <Section labelledBy="steps-h">

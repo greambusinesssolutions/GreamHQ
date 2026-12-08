@@ -1,39 +1,36 @@
 ---
 title: "What we learned connecting a hotel from booking to payment"
 type: "Case notes"
-summary: "Connecting a hotel from booking to payment taught us to start at the end: the bill. If every room charge and restaurant bill follows the guest to one account, the front desk can see the balance before check-out."
-shortAnswer: "Start with the bill, not the booking: once every charge follows the guest to one account, the rest of the system falls into place."
+summary: "Connecting a hotel from booking to payment taught us to move the money to the front: take payment before anything is handed over, and there's nothing left to chase at check-out."
+shortAnswer: "Money first: when nothing is handed over until it's paid, there's no bill to chase at check-out."
 featured: false
 order: 7
-related: ["what-growing-businesses-run-on", "stop-losing-enquiries", "what-an-ai-agent-should-do"]
+related: ["know-who-has-paid", "what-growing-businesses-run-on", "stop-losing-enquiries"]
 ---
 
-Hotels look complicated from the outside: bookings from several sites, rooms, a restaurant, extras, deposits and payments in different forms. When connecting one from booking to payment, the most useful lesson was where to begin.
+Hotels look complicated from the outside: online bookings, walk-ins, rooms, a restaurant, a bar, extras and payments in different forms. When we connected one from booking to payment, the most useful lesson was where to put the money.
 
-## Start at the end: the bill
+## The usual way: settle up at the end
 
-The tempting starting point is bookings, because that’s where the guest journey starts. But the problem owners feel most is at the other end: a guest checks out and something is still unpaid, or a restaurant bill never reaches their account.
+Many hotels run a tab. Charges collect on the guest's account and everything is settled at check-out. That works until a guest leaves with something unpaid, or a bill never reaches their account, and the desk finds out too late.
 
-So the first question was simple: *can the front desk see everything a guest owes before they leave?* Building backwards from that answer shaped every other decision.
+## What we did instead: money first
 
-## Every charge follows the guest
+We turned it around. Nothing is handed over until it's paid in full: a room, an extra night, an upgrade, a hall booking. An online booking is confirmed only once its payment is verified. The restaurant and bar take payment at the till instead of adding it to the room.
 
-Room charges, restaurant bills, minibar, laundry and deposits all need to land on the same guest account, in the moment they happen, not at the end of the day. Once that’s true, the balance at check-out is simply correct.
-
-## One step at a time, with the team using each part
-
-Rather than switching everything on at once, each part was added only once the team was comfortable with the last: first the guest account and charges, then payments matched to it, then bookings from every channel flowing in.
+The system enforces it, too. It won't check a guest in or out with a balance. When a manager does let a guest leave owing, that needs a reason, and it stays on record.
 
 ## Small details matter
 
-- **Clear statuses** at the front desk: *Paid*, *Balance due*, *Deposit only*.
-- **One reference per stay** that every charge and payment uses.
-- **A morning list** of guests checking out with a balance, so nobody is surprised at the desk.
+- **One amount at the desk:** a desk payment is set to exactly what's owed.
+- **Payment links:** the desk can send a link on WhatsApp or by email for anything outstanding.
+- **A live list of anything wrong:** guests in house with a balance, payments still waiting, overdue check-outs.
+- **A blind daily closing:** bar and restaurant staff count the takings before they see the expected total.
 
-## What we’d tell another hotel
+## What we'd tell another hotel
 
-Begin with the question your team asks most often at the desk, and make the answer instant. For most hotels, that question is “what does this guest owe?”
+Ask where money can be owed in your hotel today, then move payment in front of it. The fewer tabs you run, the less there is to chase.
 
 > **Try this week**
 >
-> For every guest checking out, note whether their final bill was complete before they reached the desk. Any gaps show where to start.
+> Count how many things your team hands over before they're paid: rooms, extras, drinks. Each one is a balance you might have to chase.

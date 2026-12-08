@@ -2,7 +2,7 @@
 name: "Nudge"
 audience: "For service businesses"
 status: "Early access"
-summary: "Reminders and follow-ups that go out on time, so customers come back and pay."
+summary: "Payment reminders and follow-ups that go out on time, so customers come back and pay."
 price: "From $— a month"
 cta: "Request access"
 order: 3

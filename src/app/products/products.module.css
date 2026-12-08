@@ -13,6 +13,7 @@
 .solutionsRows { flex: 1.2 1 520px; min-width: 0; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; }
-.button { display: inline-flex; align-items: center; min-height: var(--button-height); padding: 0 26px; background: var(--action); color: var(--paper); border-radius: var(--radius-sm); font: 500 17px / 1.2 var(--font-sans); text-decoration: none; }
-.button:hover { background: var(--action-hover); color: var(--paper); }
 .link { font: 400 17px / 1.6 var(--font-sans); color: var(--green); text-underline-offset: 3px; }
+/* Mid-page action in Ledger Green: Vermilion stays for the closing band in this view. */
+.buttonInk { display: inline-flex; align-items: center; min-height: var(--button-height); padding: 0 26px; background: var(--green); color: var(--ink-on-dark); border-radius: var(--radius-sm); font: 500 17px / 1.2 var(--font-sans); text-decoration: none; }
+.buttonInk:hover { background: var(--green-raised); color: var(--ink-on-dark); }

@@ -33,8 +33,8 @@ rows:
     - { title: "Your numbers, daily", text: "What came in today, on your phone." }
 proof:
   heading: "Already working for real businesses"
-  lede: "A full hotel system where nobody leaves owing money."
-  card: { label: "Hospitality · Case study", title: "Victoria Luxury Hotel", text: "Every booking, room charge and restaurant bill settled before the guest leaves.", href: "/work" }
+  lede: "A full hotel system where every room is paid for before it's handed over."
+  card: { label: "Hospitality · Case study", title: "Victoria Luxury Hotel", text: "Every room paid for before it's handed over, and every restaurant and bar sale paid at the till.", href: "/work" }
 steps:
   heading: "Simple from the first conversation"
   items:
