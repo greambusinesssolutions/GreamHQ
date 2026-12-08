@@ -52,9 +52,8 @@ export default function Work() {
             { title: "What the hotel needed", text: "Guests booking and paying online, a point of sale for the restaurant and bar, and one place where management sees rooms, sales and payments." },
             { title: "What we built", text: "The hotel's website with online booking and card payment; a front desk for arrivals, walk-ins, check-in and check-out; tills for the restaurant and bar with a daily closing; stock and deliveries; hall bookings; and reports for management." },
             { title: "How bookings and payments work", text: "A booking is confirmed only once its payment is verified. At the desk, transfers and card machine payments are recorded against the booking, and a payment link can be sent on WhatsApp or by email." },
-            { title: "The restaurant and bar", text: "Sales are paid at the till, not added to the room. Voids need a manager's PIN, and each day closes with staff counting the takings before they see the expected total." },
-            { title: "What the system enforces", text: "Money first: nothing is handed over until it is paid in full. The system won't check a guest in or out with a balance, and a room can't be sold twice." },
-            { title: "What staff decide", text: "Managers approve refunds, no-shows and any guest allowed to leave with a balance, with a reason on record. Every action is logged." },
+            { title: "The restaurant and bar", text: "Sales are paid at the till, not added to the room, and every sale is accounted for at the end of the day." },
+            { title: "What the system enforces", text: "Money first: nothing is handed over until it is paid in full. The system won't check a guest in or out with a balance, a room can't be sold twice, and every action is logged." },
             { title: "What changed", text: "Rooms are sold and paid for online, day and night; every restaurant and bar sale is accounted for; and management sees rooms, sales and payments in one place." },
           ]}
         />

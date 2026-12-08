@@ -18,14 +18,13 @@ Many hotels run a tab. Charges collect on the guest's account and everything is 
 
 We turned it around. Nothing is handed over until it's paid in full: a room, an extra night, an upgrade, a hall booking. An online booking is confirmed only once its payment is verified. The restaurant and bar take payment at the till instead of adding it to the room.
 
-The system enforces it, too. It won't check a guest in or out with a balance. When a manager does let a guest leave owing, that needs a reason, and it stays on record.
+The system enforces it, too: it won't check a guest in or out with a balance.
 
 ## Small details matter
 
 - **One amount at the desk:** a desk payment is set to exactly what's owed.
 - **Payment links:** the desk can send a link on WhatsApp or by email for anything outstanding.
 - **A live list of anything wrong:** guests in house with a balance, payments still waiting, overdue check-outs.
-- **A blind daily closing:** bar and restaurant staff count the takings before they see the expected total.
 
 ## What we'd tell another hotel
 
