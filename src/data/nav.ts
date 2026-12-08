@@ -7,8 +7,8 @@ export const nav = [
   { href: "/insights", label: "Insights" },
 ];
 
-// Every "Book a free business check" button opens the four-step business check.
-export const bookHref = "/business-check";
-
-// The booking page the business check embeds at step 4 (BOOKING_URL, set in next.config.ts).
+// The GREAM booking page on cal.com (BOOKING_URL, set in next.config.ts).
 export const calHref = process.env.BOOKING_URL as string;
+
+// Every "Book a free business check" button goes straight to the booking page.
+export const bookHref = calHref;

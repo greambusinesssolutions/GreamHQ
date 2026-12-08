@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { nav } from "@/data/nav";
+import { nav, bookHref } from "@/data/nav";
 import Logo from "./Logo";
 import s from "./Header.module.css";
 
@@ -23,7 +23,7 @@ export default function Header() {
             ))}
           </div>
         </details>
-        <Link className={s.cta} href="/business-check">Book a free business check</Link>
+        <Link className={s.cta} href={bookHref}>Book a free business check</Link>
       </nav>
     </header>
   );

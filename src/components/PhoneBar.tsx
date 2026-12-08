@@ -1,13 +1,11 @@
 "use client";
 
-// Phones (under 760px): a fixed booking bar at the bottom of every page except the business check itself.
+// Phones (under 760px): a fixed booking bar at the bottom of every page, linking to the cal.com booking page.
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { bookHref } from "@/data/nav";
 import s from "./PhoneBar.module.css";
 
 export default function PhoneBar() {
-  if (usePathname() === bookHref) return null;
   return (
     <div className={s.bar}>
       <span className={s.note}>Free · 20 minutes</span>

@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/business-check",
+      "destination": "https://cal.com/greamhq/business-check",
+      "permanent": false
+    },
+    {
       "source": "/about",
       "destination": "/company",
       "permanent": true
