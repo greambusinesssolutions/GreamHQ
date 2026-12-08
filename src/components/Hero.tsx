@@ -34,19 +34,19 @@ export default function Hero({ lines, title, lede, sub, notes = [], cta, ctaNote
             {lines ? (
               <h1 className={s.h1} id={id}>
                 {lines.map((l, i) => (
-                  <span key={l} className={s.word} style={{ animationDelay: `${i * 0.2}s` }}>{l}</span>
+                  <span key={l} className={s.word} style={{ animationDelay: `${i * 0.12}s` }}>{l}</span>
                 ))}
               </h1>
             ) : (
               <h1 className={`${s.statement} ${size === "lg" ? s.statementLg : ""}`} id={id}>{title}</h1>
             )}
             {lede && (
-              <p className={`${s.lede} ${statement ? s.ledeWide : s.word}`} style={statement ? undefined : { animationDelay: `${(lines?.length ?? 0) * 0.2}s` }}>{lede}</p>
+              <p className={`${s.lede} ${statement ? s.ledeWide : s.word}`} style={statement ? undefined : { animationDelay: `${(lines?.length ?? 0) * 0.12}s` }}>{lede}</p>
             )}
-            {sub && <p className={`${s.sub} ${s.word}`} style={{ animationDelay: `${(lines?.length ?? 0) * 0.2 + 0.1}s` }}>{sub}</p>}
+            {sub && <p className={`${s.sub} ${s.word}`} style={{ animationDelay: `${(lines?.length ?? 0) * 0.12 + 0.06}s` }}>{sub}</p>}
           </div>
           {(notes.length > 0 || cta) && (
-            <div className={`${s.side} ${s.rise} ${statement ? s.sideStatement : ""}`} style={{ animationDelay: statement ? "0.2s" : "0.3s" }}>
+            <div className={`${s.side} ${s.rise} ${statement ? s.sideStatement : ""}`} style={{ animationDelay: statement ? "0.12s" : "0.18s" }}>
               {notes.map((n) => (
                 <div key={n.label} className={s.note}>
                   <p className={s.noteLabel}>{n.label}</p>

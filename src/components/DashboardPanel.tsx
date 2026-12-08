@@ -30,7 +30,7 @@ export default function DashboardPanel({ title, stats, chart, feed }: Props) {
           <p className={s.chartLabel}>{chart.label}</p>
           <div className={s.chart} aria-hidden="true">
             {chart.values.map((v, i) => (
-              <div key={i} className={s.bar} style={{ height: `${v}%`, animationDelay: `${0.5 + i * 0.08}s` }} />
+              <div key={i} className={s.bar} style={{ height: `${v}%`, animationDelay: `${0.25 + i * 0.05}s` }} />
             ))}
           </div>
           <div className={s.days} aria-hidden="true">{chart.days.map((d) => <span key={d}>{d}</span>)}</div>

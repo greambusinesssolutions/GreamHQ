@@ -25,9 +25,9 @@
 /* One moment on load: the headline words rise in. */
 /* Starts at 1% opacity, not 0: it looks the same, and lets the browser count the headline as painted (faster LCP). */
 @keyframes word { from { opacity: 0.01; transform: translateY(40px); } to { opacity: 1; transform: none; } }
-.word { display: block; animation: word 1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.word { display: block; animation: word 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
-.rise { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.rise { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 @media (prefers-reduced-motion: reduce) { .word, .rise { animation: none; } }
 
 @container page (max-width: 760px) {
