@@ -18,6 +18,7 @@
 .note { border-top: 1px solid var(--line); padding-top: var(--space-4); }
 .noteLabel { margin-bottom: var(--space-1); font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
 .noteText { font: 400 17px / 1.5 var(--font-sans); color: var(--green); }
+.noteSub { margin-top: var(--space-1); font: 400 14px / 1.45 var(--font-sans); color: var(--text-muted); }
 
 .cta { display: flex; align-items: center; justify-content: center; min-height: var(--button-height); padding: 0 var(--space-6); background: var(--action); color: var(--paper); border-radius: var(--radius-sm); font: 500 17px / 1.2 var(--font-sans); text-align: center; text-decoration: none; }
 .cta:hover { background: var(--action-hover); color: var(--paper); }

@@ -34,6 +34,10 @@
 .headLede { max-width: 640px; font: 400 18px / 1.6 var(--font-sans); color: var(--text); }
 .dark .headLede { color: var(--text-on-dark); }
 .splitTitle { margin-bottom: var(--space-6); }
+/* A smaller serif line under a heading (a second, supporting headline). */
+.title.withSub { margin-bottom: var(--space-3); }
+.sub { max-width: 880px; margin-bottom: var(--space-6); font: 400 clamp(22px, 2vw, 28px) / 1.2 var(--font-display); color: var(--text-muted); text-wrap: balance; }
+.dark .sub { color: var(--text-on-dark); }
 .splitLede { font: 400 19px / 1.6 var(--font-sans); color: var(--text); }
 .dark .splitLede { color: var(--text-on-dark); }
 /* A heading with no intro line: 56px to what follows, as designed. */

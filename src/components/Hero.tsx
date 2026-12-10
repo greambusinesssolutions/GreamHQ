@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Header from "./Header";
 import s from "./Hero.module.css";
 
-type Note = { label: string; text: ReactNode };
+type Note = { label: string; text: ReactNode; sub?: string };
 
 type Props = {
   /** Word-by-word headline: each line rises in on load, one after another (Home). */
@@ -51,6 +51,7 @@ export default function Hero({ lines, title, lede, sub, notes = [], cta, ctaNote
                 <div key={n.label} className={s.note}>
                   <p className={s.noteLabel}>{n.label}</p>
                   <p className={s.noteText}>{n.text}</p>
+                  {n.sub && <p className={s.noteSub}>{n.sub}</p>}
                 </div>
               ))}
               {cta && <Link className={s.cta} href={cta.href}>{cta.label}</Link>}

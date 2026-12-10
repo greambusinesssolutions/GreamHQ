@@ -77,7 +77,7 @@ export default function Home() {
 
       <SplitSection
         labelledBy="stretched-h"
-        left={{ basis: 400, children: <SplitHead id="stretched-h" title="Your team is stretched. Things slip." lede="Your team has more repetitive work than hours in the day, and it costs more than most businesses realise." /> }}
+        left={{ basis: 400, children: <SplitHead id="stretched-h" title="Your team is stretched. Things slip." lede="It isn't a people problem. It's too much repetitive work for the hours in the day, and it costs more than most businesses realise." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[

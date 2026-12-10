@@ -42,20 +42,22 @@ export function SectionTitle({ id, children, max = 64, className = "" }: { id?: 
 }
 
 /** A section's opening: heading (60px at most, 880px wide) and an intro line under it. */
-export function SectionHead({ id, title, lede }: { id?: string; title: string; lede?: string }) {
+export function SectionHead({ id, title, sub, lede }: { id?: string; title: string; sub?: string; lede?: string }) {
   return (
     <div className={`${s.head} ${lede ? "" : s.headBare}`}>
-      <SectionTitle id={id} max={60} className={s.headTitle}>{title}</SectionTitle>
+      <SectionTitle id={id} max={60} className={`${s.headTitle} ${sub ? s.withSub : ""}`}>{title}</SectionTitle>
+      {sub && <p className={s.sub}>{sub}</p>}
       {lede && <p className={s.headLede}>{lede}</p>}
     </div>
   );
 }
 
 /** A split column's opening: heading with 24px under it, then a 19px intro. */
-export function SplitHead({ id, title, lede, max = 60 }: { id?: string; title: string; lede?: string; max?: 60 | 64 }) {
+export function SplitHead({ id, title, sub, lede, max = 60 }: { id?: string; title: string; sub?: string; lede?: string; max?: 60 | 64 }) {
   return (
     <>
-      <SectionTitle id={id} max={max} className={s.splitTitle}>{title}</SectionTitle>
+      <SectionTitle id={id} max={max} className={`${s.splitTitle} ${sub ? s.withSub : ""}`}>{title}</SectionTitle>
+      {sub && <p className={s.sub}>{sub}</p>}
       {lede && <p className={s.splitLede}>{lede}</p>}
     </>
   );

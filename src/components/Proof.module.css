@@ -10,6 +10,7 @@
 .by { margin-top: var(--space-6); font: 400 16px / 1.6 var(--font-sans); color: var(--text); }
 .side { flex: 1 1 340px; display: flex; flex-direction: column; gap: var(--space-6); }
 .h { font: 400 36px / 1.1 var(--font-display); color: var(--green); }
+.sub { margin-top: var(--space-2); font: 400 22px / 1.25 var(--font-display); color: var(--text-muted); }
 .card h3 { font-size: 30px; }
 .where { font: 400 15px / 1.55 var(--font-sans); color: var(--text-muted); }
 @container page (max-width: 760px) {

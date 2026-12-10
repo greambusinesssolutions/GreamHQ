@@ -45,7 +45,7 @@ export default function Company() {
         title="Building the infrastructure for more intelligent businesses."
         lede="We help businesses bring in more revenue, cut manual work and see their numbers clearly. We work with clients around the world."
         notes={[
-          { label: "Who we are", text: "A small team that runs the repetitive work for growing businesses." },
+          { label: "Who we are", text: "A small team that runs the repetitive work for growing businesses.", sub: "The next generation of business operations." },
           { label: "Right now", text: <Link href="/">See where businesses start with us</Link> },
         ]}
       />
@@ -59,7 +59,7 @@ export default function Company() {
             dark
             items={[
               { title: "Your tools connected", text: "Information entered once and shared between them." },
-              { title: "Numbers you can use", text: "The figures you need, when you need them." },
+              { title: "Numbers you can use", sub: "Information becomes insight", text: "The figures you need, when you need them." },
               { title: "Repetitive work is handled", text: "Replies, checks and reminders done for you." },
               { title: "Your team gets time back", text: "For customers, decisions and growth." },
             ]}
@@ -75,21 +75,21 @@ export default function Company() {
       </Section>
 
       <Section labelledBy="steps-h">
-        <SectionHead id="steps-h" title="How we work" lede="Every project follows the same six steps." />
+        <SectionHead id="steps-h" title="How we work" sub="Understand the problem. Find the right solution. Create lasting value." lede="Every project follows the same six steps." />
         <Steps wide items={steps} />
       </Section>
 
       <SplitSection
         ground="mist"
         labelledBy="around-h"
-        left={{ basis: 400, children: <SplitHead id="around-h" title="We fit around your business." lede="We use AI where it saves time, built on the tools you already have, with a person approving anything that matters. Where something works better without AI, we leave it out." /> }}
+        left={{ basis: 400, children: <SplitHead id="around-h" title="We fit around your business." sub="Technology should work around businesses, not the other way around." lede="We use AI where it saves time, built on the tools you already have, with a person approving anything that matters. Where something works better without AI, we leave it out." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[
               { title: "Work around what you have", text: "We connect what you already use." },
               { title: "Simple to adopt", text: "Your team uses it from day one." },
               { title: "Less repetition", text: "Less manual work, better decisions." },
-              { title: "Judged by results", text: "We measure what changed for your business." },
+              { title: "Judged by results", sub: "Outcomes over features", text: "Success is the value created." },
             ]}
           />
         ) }}
@@ -107,7 +107,7 @@ export default function Company() {
         </ul>
       </Section>
 
-      <Proof ground="paper" heading="Our work so far." />
+      <Proof ground="paper" heading="Our work so far." sub="Turning challenges into results." />
 
       <CTABand heading="Tell us what is slowing your business down, and we will show you what we would change." />
     </>
