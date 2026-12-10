@@ -11,7 +11,7 @@ import s from "./company.module.css";
 
 export const metadata = pageMeta({
   title: "Company · GREAM",
-  description: "We help businesses run better: more revenue, less manual work and a clear view of everything. Today, for businesses around the world.",
+  description: "We help businesses bring in more revenue, cut manual work and see their numbers clearly. We work with clients around the world.",
   path: "/company",
 });
 
@@ -24,7 +24,7 @@ const outcomes = [
 
 const steps = [
   { title: "Understand", text: "How the business runs today." },
-  { title: "Find the gaps", text: "Where opportunities are lost and work is manual." },
+  { title: "Find the gaps", text: "Where money and time are lost to manual work." },
   { title: "Design", text: "How the work will flow." },
   { title: "Build and test", text: "Proven before everyday use." },
   { title: "Get your team using it", text: "Training until it is part of the day." },
@@ -43,9 +43,9 @@ export default function Company() {
     <>
       <Hero
         title="Building the infrastructure for more intelligent businesses."
-        lede="We help businesses run better: more revenue, less manual work and a clear view of everything. Today, for businesses around the world."
+        lede="We help businesses bring in more revenue, cut manual work and see their numbers clearly. We work with clients around the world."
         notes={[
-          { label: "Who we are", text: "The next generation of business operations." },
+          { label: "Who we are", text: "A small team that runs the repetitive work for growing businesses." },
           { label: "Right now", text: <Link href="/">See where businesses start with us</Link> },
         ]}
       />
@@ -53,15 +53,15 @@ export default function Company() {
       <SplitSection
         ground="dark"
         labelledBy="changed-h"
-        left={{ basis: 380, children: <SplitHead id="changed-h" title="The way businesses run has changed." lede="Tools don't talk to each other, information is scattered and work stays manual. Teams spend their best hours on work that should run by itself. We make businesses work the other way." /> }}
+        left={{ basis: 380, children: <SplitHead id="changed-h" title="The way businesses run has changed." lede="Tools don't talk to each other, information is scattered and work stays manual. Teams spend their best hours on work that should run by itself. We connect the tools and take that work off the team." /> }}
         right={{ grow: 1.2, basis: 520, children: (
           <Rows
             dark
             items={[
-              { title: "Everything works together", text: "Your tools connected into one way of working." },
-              { title: "Information becomes insight", text: "The numbers you need, when you need them." },
+              { title: "Your tools connected", text: "Information entered once and shared between them." },
+              { title: "Numbers you can use", text: "The figures you need, when you need them." },
               { title: "Repetitive work is handled", text: "Replies, checks and reminders done for you." },
-              { title: "People focus on what matters", text: "Customers, decisions and growth." },
+              { title: "Your team gets time back", text: "For customers, decisions and growth." },
             ]}
           />
         ) }}
@@ -75,21 +75,21 @@ export default function Company() {
       </Section>
 
       <Section labelledBy="steps-h">
-        <SectionHead id="steps-h" title="Understand the problem. Find the right solution. Create lasting value." lede="Every engagement follows the same six steps." />
+        <SectionHead id="steps-h" title="How we work" lede="Every project follows the same six steps." />
         <Steps wide items={steps} />
       </Section>
 
       <SplitSection
         ground="mist"
         labelledBy="around-h"
-        left={{ basis: 400, children: <SplitHead id="around-h" title="Technology should work around businesses, not the other way around." lede="AI is central to how we work. It is always combined with careful engineering, your existing tools and people in control of what matters. Never AI for its own sake." /> }}
+        left={{ basis: 400, children: <SplitHead id="around-h" title="We fit around your business." lede="We use AI where it saves time, built on the tools you already have, with a person approving anything that matters. Where something works better without AI, we leave it out." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[
               { title: "Work around what you have", text: "We connect what you already use." },
               { title: "Simple to adopt", text: "Your team uses it from day one." },
               { title: "Less repetition", text: "Less manual work, better decisions." },
-              { title: "Outcomes over features", text: "Success is the value created." },
+              { title: "Judged by results", text: "We measure what changed for your business." },
             ]}
           />
         ) }}
@@ -107,9 +107,9 @@ export default function Company() {
         </ul>
       </Section>
 
-      <Proof ground="paper" heading="Turning challenges into results." />
+      <Proof ground="paper" heading="Our work so far." />
 
-      <CTABand heading="Tell us what is slowing your business down. We will show you what is possible." />
+      <CTABand heading="Tell us what is slowing your business down, and we will show you what we would change." />
     </>
   );
 }

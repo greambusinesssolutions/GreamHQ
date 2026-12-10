@@ -5,7 +5,7 @@ description: "Fast, helpful replies on every channel your customers use, day or 
 headline: "Every customer answered."
 lede: "Fast, helpful replies on every channel your customers use, day or night, handed to the right person when it matters."
 notes:
-  - { label: "Seconds, not hours", text: "Every enquiry gets a reply." }
+  - { label: "Fast replies", text: "Every enquiry gets a reply." }
   - { label: "Any channel", text: "Email, chat, web and messaging." }
   - { label: "Handed over", text: "To a person when it counts." }
 problems:
@@ -31,10 +31,10 @@ changes:
     - { title: "More customers won", text: "Fast replies win the comparison." }
     - { title: "No lead forgotten", text: "Every one followed up until they decide." }
     - { title: "Happier customers", text: "Answers when they want them." }
-    - { title: "Your team on what matters", text: "The conversations that close." }
+    - { title: "Time for sales", text: "Your team handles the conversations that close." }
 proof: { quote: "customers" }
 steps:
-  heading: "Simple from the first conversation"
+  heading: "How it works"
   cta: true
   items:
     - { title: "Free business check", text: "20 minutes. We find what this is costing you." }

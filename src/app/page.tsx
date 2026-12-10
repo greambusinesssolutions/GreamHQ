@@ -19,11 +19,11 @@ export const metadata = pageMeta({
 });
 
 const promises = [
-  ["One person owns your results", "Not just your project. Someone accountable for the outcome, who knows your business."],
+  ["One person owns your results", "Someone who knows your business and answers for the outcome."],
   ["A report every week", "What ran, what changed and what it was worth, in plain numbers."],
   ["You stay in control", "Nothing that touches money, customers or commitments happens without your approval."],
   ["Your data stays yours", "It stays in your systems. No lock-in, and you can leave whenever you like."],
-  ["We stay after launch", "Measured and improved every month, not handed over and forgotten."],
+  ["We stay after launch", "We measure it and improve it every month after launch."],
   ["Straight answers", "We tell you when something isn't worth doing, even if it means less work for us."],
 ];
 
@@ -38,7 +38,7 @@ export default function Home() {
         sub="For growing businesses whose teams are stretched, and whose leads, money and time keep slipping."
         notes={[
           { label: "Answered", text: "Every lead and customer gets a reply, fast, day or night." },
-          { label: "Paid", text: "Every invoice and sale collected. Nothing quietly slips." },
+          { label: "Paid", text: "Every invoice and sale collected." },
           { label: "Done", text: "The repetitive work handled, so your team focuses on clients." },
         ]}
         cta={{ label: "Book a free business check", href: bookHref }}
@@ -77,7 +77,7 @@ export default function Home() {
 
       <SplitSection
         labelledBy="stretched-h"
-        left={{ basis: 400, children: <SplitHead id="stretched-h" title="Your team is stretched. Things slip." lede="It isn't a people problem. It's too much repetitive work for the hours in the day, and it costs more than most businesses realise." /> }}
+        left={{ basis: 400, children: <SplitHead id="stretched-h" title="Your team is stretched. Things slip." lede="Your team has more repetitive work than hours in the day, and it costs more than most businesses realise." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[

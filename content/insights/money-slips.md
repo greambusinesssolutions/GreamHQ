@@ -5,7 +5,7 @@ summary: "Most businesses don't lose money on bad sales. They lose it on good sa
 slug: "money-slips"
 ---
 
-Ask most owners where their business loses money and they'll point to pricing, competitors or a slow month. Look at the numbers and a quieter answer usually appears: money that was earned but never collected.
+Ask most owners where their business loses money and they'll point to pricing, competitors or a slow month. The numbers often show something else: money that was earned but never collected.
 
 ## Where it goes
 

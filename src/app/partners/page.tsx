@@ -10,13 +10,13 @@ import s from "./partners.module.css";
 
 export const metadata = pageMeta({
   title: "Partners · GREAM",
-  description: "We work with partners who serve the same businesses we do. You keep your clients and your name. We bring the delivery that makes the work faster and better.",
+  description: "We work with partners who serve the same businesses we do. You keep your clients and your name. We do the delivery.",
   path: "/partners",
 });
 
 const ways = [
-  { label: "Service partners", title: "Accounting and bookkeeping firms", text: "Faster, cleaner books and money collected on time for your clients, with GREAM behind your service." },
-  { label: "Delivery partners", title: "Agencies and consultancies", text: "Offer more results to your clients under your own brand. We deliver, you keep the relationship." },
+  { label: "Service partners", title: "Accounting and bookkeeping firms", text: "Cleaner books and money collected on time for your clients, with GREAM doing the work behind your service." },
+  { label: "Delivery partners", title: "Agencies and consultancies", text: "Offer more services to your clients under your own brand. We deliver, you keep the relationship." },
   { label: "Build with us", title: "Product partners", text: "Have an idea or an audience? Build a product with us and share in what it earns." },
   { label: "Referrals", title: "Referral partners", text: "Introduce businesses that need us. Earn a share of every project that comes from it." },
 ];
@@ -27,8 +27,8 @@ export default function Partners() {
     <>
       <Hero
         size="lg"
-        title="Grow together."
-        lede="We work with partners who serve the same businesses we do. You keep your clients and your name. We bring the delivery that makes the work faster and better."
+        title="Partner with GREAM."
+        lede="We work with partners who serve the same businesses we do. You keep your clients and your name. We do the delivery."
         notes={[
           { label: "You keep", text: "Your clients, your brand, your relationships." },
           { label: "We bring", text: "The delivery and the upkeep." },
@@ -45,7 +45,7 @@ export default function Partners() {
       <SplitSection
         ground="dark"
         labelledBy="get-h"
-        left={{ basis: 380, children: <SplitHead id="get-h" title="What partners get" lede="Clear terms, a team that answers quickly, and work you are proud to put your name to." /> }}
+        left={{ basis: 380, children: <SplitHead id="get-h" title="What partners get" lede="Clear terms, quick answers and work you can put your name to." /> }}
         right={{ grow: 1.2, basis: 520, children: (
           <Rows
             dark
@@ -53,7 +53,7 @@ export default function Partners() {
               { title: "Your clients stay yours", text: "We never go around you." },
               { title: "More to offer", text: "New services without hiring or building them yourself." },
               { title: "A shared upside", text: "Clear terms on revenue for every client or product." },
-              { title: "A team behind you", text: "Builders who keep things working." },
+              { title: "A team behind you", text: "Engineers who build the work and keep it running." },
             ]}
           />
         ) }}
@@ -73,7 +73,7 @@ export default function Partners() {
         </div>
       </Section>
 
-      <CTABand heading="Build what comes next with us." />
+      <CTABand heading="Want to work together?" />
     </>
   );
 }

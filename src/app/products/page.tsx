@@ -11,7 +11,7 @@ import s from "./products.module.css";
 
 export const metadata = pageMeta({
   title: "Products · GREAM",
-  description: "Ready-made apps for specific industries, and proven solutions set up around your business.",
+  description: "Ready-made apps for specific industries, and solutions we set up around your business.",
   path: "/products",
 });
 
@@ -22,11 +22,11 @@ export default function Products() {
     <>
       <Hero
         size="lg"
-        title="Ready to use. Ready to grow with."
-        lede="Ready-made apps for specific industries, and proven solutions set up around your business. Not sure which fits? Every engagement starts with a free business check."
+        title="Ready-made apps, and solutions set up for you."
+        lede="Ready-made apps for specific industries, and solutions we set up around your business. Not sure which fits? Every engagement starts with a free business check."
         notes={[
           { label: "Products", text: "Simple apps that do one job well." },
-          { label: "Solutions", text: "Proven answers, fitted to how you work." },
+          { label: "Solutions", text: "Set up around how you work." },
         ]}
         cta={{ label: "Book a free business check", href: bookHref }}
       />
@@ -51,7 +51,7 @@ export default function Products() {
       <SplitSection
         ground="dark"
         labelledBy="solutions-h"
-        left={{ basis: 380, children: <SplitHead id="solutions-h" title="Solutions, set up for you" lede="Proven answers to common problems, fitted to how your business works. Each starts with a free business check." /> }}
+        left={{ basis: 380, children: <SplitHead id="solutions-h" title="Solutions, set up for you" lede="Common problems we have already solved, set up around how your business works. Each starts with a free business check." /> }}
         right={{ grow: 1.2, basis: 520, children: (
           <Rows
             dark

@@ -8,7 +8,7 @@ lede: "Know what you sold, what was paid and who still owes you, and collect it 
 notes:
   - { label: "Free", text: "20-minute business check" }
   - { label: "Clear pricing", text: "Setup from {setup}, then monthly" }
-  - { label: "Weeks, not months", text: "Live and working fast" }
+  - { label: "Running in weeks", text: "Set up around your business" }
 problems:
   heading: "Sound familiar?"
   items:
@@ -33,10 +33,10 @@ changes:
     - { title: "Nothing left owed", text: "You see who owes what each day, and reminders go out for you." }
     - { title: "Your numbers, daily", text: "What came in today, on your phone." }
 proof:
-  heading: "Already working for real businesses"
+  heading: "Already working for businesses"
   lede: "Measured by what changed: money owed, down to zero."
 steps:
-  heading: "Simple from the first conversation"
+  heading: "How it works"
   items:
     - { title: "Free business check", text: "We find where money is slipping and what it costs you." }
     - { title: "Clear pricing", text: "Setup from {setup}, then from {monthly} a month while we run and improve it." }

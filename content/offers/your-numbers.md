@@ -29,12 +29,12 @@ changes:
   lede: "What your team notices in the first month."
   items:
     - { title: "One view of the business", text: "Every key number in one place." }
-    - { title: "Delivered, not hunted for", text: "Daily and weekly, on time." }
+    - { title: "Sent to you", text: "Daily and weekly, on time." }
     - { title: "Problems spotted early", text: "Before they cost you." }
-    - { title: "Better decisions", text: "Based on facts, not guesses." }
+    - { title: "Better decisions", text: "Based on facts." }
 proof: { quote: "numbers" }
 steps:
-  heading: "Simple from the first conversation"
+  heading: "How it works"
   cta: true
   items:
     - { title: "Free business check", text: "20 minutes. We find what this is costing you." }

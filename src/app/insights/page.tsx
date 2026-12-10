@@ -21,8 +21,8 @@ export default function Insights() {
         lede="Plain guides on getting paid, winning customers and running a business with less manual work."
         notes={[
           { label: "Getting paid", text: "Collect what you are owed." },
-          { label: "Customers", text: "Win more, keep more." },
-          { label: "Running smarter", text: "Less manual work, better decisions." },
+          { label: "Customers", text: "Win and keep more customers." },
+          { label: "Saving time", text: "Less manual work, better decisions." },
         ]}
       />
 

@@ -20,7 +20,7 @@ export default function WhatWeDo() {
     <>
       <Hero
         size="lg"
-        title="Pick the result. We make it happen."
+        title="Pick a result. We set it up and run it."
         lede="We fit around the tools you already use, take on the repetitive work and keep it running. A person approves anything that matters."
         notes={[
           { label: "More revenue", text: "Leads followed up, invoices paid." },
@@ -33,7 +33,7 @@ export default function WhatWeDo() {
       <SplitSection
         ground="dark"
         labelledBy="revenue-h"
-        left={{ basis: 380, children: <SplitHead id="revenue-h" title="More revenue, collected" lede="Every lead followed up while it is warm. Every invoice chased until it is paid. Nothing quietly slips." /> }}
+        left={{ basis: 380, children: <SplitHead id="revenue-h" title="More revenue, collected" lede="Every lead followed up while it is warm. Every invoice chased until it is paid." /> }}
         right={{ grow: 1.2, basis: 520, children: (
           <FeedPanel
             title="Revenue, this week"
@@ -56,7 +56,7 @@ export default function WhatWeDo() {
               { title: "Reports written for you", text: "Weekly numbers, ready before Monday." },
               { title: "No more copying between tools", text: "Information entered once, everywhere it is needed." },
               { title: "Chasing done on time", text: "Follow-ups and reminders that never get forgotten." },
-              { title: "Approvals in one place", text: "Your team decides. The rest runs." },
+              { title: "Approvals in one place", text: "Your team approves what matters. The rest runs on its own." },
             ]}
           />
         ) }}
@@ -78,7 +78,7 @@ export default function WhatWeDo() {
         right={{ grow: 1.1, basis: 480, children: (
           <Rows
             items={[
-              { title: "Daily and weekly", text: "Delivered to you, not hunted for." },
+              { title: "Daily and weekly", text: "Sent to you, so nobody has to dig for them." },
               { title: "Across your tools", text: "Sales, money, customers and team in one place." },
               { title: "Early warnings", text: "Problems flagged before they become costly." },
             ]}

@@ -1,5 +1,5 @@
 ---
-title: "The real cost of a slow reply"
+title: "What a slow reply costs you"
 category: "Customers"
 summary: "A customer who waits for an answer is a customer comparing you with someone else."
 slug: "slow-reply"
@@ -7,7 +7,7 @@ slug: "slow-reply"
 
 When someone asks about your product or service, they are rarely asking only you. While they wait for your answer, they are reading someone else's.
 
-## Speed is part of the service
+## A slow reply loses the sale
 
 Buyers read a fast, clear reply as a sign of how they'll be treated later. A slow reply, or none at all, tells them the opposite, however good the product is.
 
@@ -19,4 +19,4 @@ Enquiries arrive on email, chat, forms and phone, at all hours. Each one needs t
 
 Every enquiry gets a useful reply within minutes, on the channel it came in on, day or night. Common questions are answered straight away. Anything that needs judgement goes to the right person, with the context already gathered. Then every interested customer is followed up until they decide.
 
-You don't need more staff for this. You need the routine part to run on its own, so your people spend their time on the conversations that close.
+More staff won't fix this. Let the routine replies run on their own, and your people can spend their time on the conversations that close.

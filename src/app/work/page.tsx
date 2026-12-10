@@ -11,7 +11,7 @@ import s from "./work.module.css";
 
 export const metadata = pageMeta({
   title: "Work · GREAM",
-  description: "Every engagement is measured by what changed for the business, not by what we delivered.",
+  description: "We measure each project by what changed for the business.",
   path: "/work",
 });
 
@@ -21,8 +21,8 @@ export default function Work() {
     <>
       <Hero
         size="lg"
-        title="Results that run real businesses."
-        lede="Every engagement is measured by what changed for the business, not by what we delivered."
+        title="What changed for our clients."
+        lede="We measure each project by what changed for the business."
         notes={[
           { label: "Nobody owes money", text: "Every bill settled before checkout." },
           { label: "A client for years", text: "They came back for more." },
@@ -32,7 +32,7 @@ export default function Work() {
       <SplitSection
         ground="dark"
         labelledBy="owing-h"
-        left={{ basis: 380, children: <SplitHead id="owing-h" title="Nobody leaves owing money" lede="A hospitality business with rooms, a restaurant and a bar. One rule now runs through it: everything is paid in full before the customer leaves." /> }}
+        left={{ basis: 380, children: <SplitHead id="owing-h" title="Nobody leaves owing money" lede="A hospitality business with rooms, a restaurant and a bar. Now everything is paid in full before the customer leaves." /> }}
         right={{ grow: 1.2, basis: 520, children: (
           <FeedPanel
             title="A customer's bill"
@@ -68,7 +68,7 @@ export default function Work() {
             items={[
               { title: "The result", text: "Every booking, charge and bill is settled before the customer leaves, and management sees all of it in one place." },
               { title: "The situation", text: "Bookings, room charges, restaurant and bar sales were tracked separately. Money could be owed without anyone noticing until checkout." },
-              { title: "What we put in place", text: "One way of booking, charging and paying across the whole business, with every bill visible in real time." },
+              { title: "What we put in place", text: "One way of booking, charging and paying across the whole business, with every bill visible as it happens." },
               { title: "Who", text: "Victoria Luxury Hotel" },
             ]}
           />
@@ -79,7 +79,7 @@ export default function Work() {
         <SectionHead id="more-h" title="More of our work" />
         <div className={s.grid}>
           <Card rule label="Ply Oil Services" title="A client for over two years" text="We have looked after this company's online presence for two years. When they needed more, they came back to us." className={s.card} />
-          <Card rule href={bookHref} label="Free business check" title="Your business next" text="Tell us what is slowing you down. We will show you what is possible." className={s.card} />
+          <Card rule href={bookHref} label="Free business check" title="Your business next" text="Tell us what is slowing you down, and we will show you what we would change." className={s.card} />
         </div>
       </Section>
 

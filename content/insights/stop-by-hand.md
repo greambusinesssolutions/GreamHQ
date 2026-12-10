@@ -1,11 +1,11 @@
 ---
 title: "Five jobs your team should stop doing by hand"
-category: "Running smarter"
+category: "Saving time"
 summary: "The work that eats your week is usually the work that repeats. Here is where to start."
 slug: "stop-by-hand"
 ---
 
-Every growing business carries hidden work: tasks nobody was hired for, done the same way every week. They feel small. Together they take days.
+Every growing business has tasks nobody was hired for, done the same way every week. Each one is small, but together they take days.
 
 ## 1. Copying information between tools
 

@@ -6,7 +6,7 @@ type Ground = "paper" | "mist" | "sage";
 
 /** Proof: an example client quote beside the case study, both columns under a 2px rule at the same height.
     The quote and the countries line come from src/content/demo.ts and stay labelled until they are real. */
-export default function Proof({ heading = "Already working for real businesses.", ground = "mist", quote = demo.quotes.hospitality, id = "proof-h" }: { heading?: string; ground?: Ground; quote?: Quote; id?: string }) {
+export default function Proof({ heading = "Already working for businesses.", ground = "mist", quote = demo.quotes.hospitality, id = "proof-h" }: { heading?: string; ground?: Ground; quote?: Quote; id?: string }) {
   return (
     <section className={`${s.proof} ${s[ground]}`} aria-labelledby={id}>
       <div className={`wrap ${s.in}`}>

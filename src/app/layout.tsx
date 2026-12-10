@@ -15,7 +15,7 @@ import tokens from "@/styles/tokens.json";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.name, template: `%s` },
-  description: "GREAM Business Solutions helps businesses around the world stop losing customers, get paid on time and see how they are really doing.",
+  description: "GREAM Business Solutions helps businesses around the world stop losing customers, get paid on time and see how the business is doing.",
   icons: { icon: "/favicon.svg" },
   // Private preview: keep every page out of search engines until PREVIEW_MODE=false.
   robots: previewMode ? { index: false, follow: false } : undefined,

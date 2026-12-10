@@ -28,13 +28,13 @@ changes:
   heading: "What changes"
   lede: "What your team notices in the first month."
   items:
-    - { title: "Hours back for your team", text: "Time returned to clients and growth." }
+    - { title: "Hours back for your team", text: "Time for clients and growth." }
     - { title: "Fewer mistakes", text: "No more copying between tools." }
     - { title: "Nothing forgotten", text: "Follow-ups and checks run on schedule." }
     - { title: "Grow without hiring", text: "More work, same team." }
 proof: { quote: "hours" }
 steps:
-  heading: "Simple from the first conversation"
+  heading: "How it works"
   cta: true
   items:
     - { title: "Free business check", text: "20 minutes. We find what this is costing you." }
