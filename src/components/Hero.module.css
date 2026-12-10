@@ -12,8 +12,9 @@
 .statementLg { font-size: clamp(46px, 8vw, 116px); }
 .ledeWide { max-width: 620px; font-size: 20px; color: var(--text); }
 
-.side { flex: 1 1 320px; display: flex; flex-direction: column; justify-content: flex-end; gap: var(--space-6); padding-bottom: var(--space-2); }
-.sideStatement { flex-basis: 300px; gap: var(--space-6); padding-bottom: var(--space-2); }
+/* The side column starts level with the headline, like every other pair of columns on the site. */
+.side { flex: 1 1 320px; display: flex; flex-direction: column; gap: var(--space-6); }
+.sideStatement { flex-basis: 300px; }
 .note { border-top: 1px solid var(--line); padding-top: var(--space-4); }
 .noteLabel { margin-bottom: var(--space-1); font: 500 13px / 1.35 var(--font-sans); color: var(--text-muted); }
 .noteText { font: 400 17px / 1.5 var(--font-sans); color: var(--green); }
