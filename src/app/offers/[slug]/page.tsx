@@ -85,7 +85,7 @@ export default async function Offer({ params }: Params) {
         <Steps items={priced(o.steps.items)} />
         {o.steps.cta && (
           <div className={s.cta}>
-            <a className={s.button} href={bookHref}>Book a free business check</a>
+            <a className={s.button} href={bookHref} data-primary>Book a free business check</a>
             <p className={s.facts}><span>Free · 20 minutes</span><span>Setup from {demo.price.setup}</span><span>Your data stays yours</span></p>
           </div>
         )}

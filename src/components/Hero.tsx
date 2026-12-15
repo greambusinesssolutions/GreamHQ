@@ -54,7 +54,7 @@ export default function Hero({ lines, title, lede, sub, notes = [], cta, ctaNote
                   {n.sub && <p className={s.noteSub}>{n.sub}</p>}
                 </div>
               ))}
-              {cta && <Link className={s.cta} href={cta.href}>{cta.label}</Link>}
+              {cta && <Link className={s.cta} href={cta.href} data-primary>{cta.label}</Link>}
               {ctaNote && <p className={s.ctaNote}>{ctaNote}</p>}
             </div>
           )}

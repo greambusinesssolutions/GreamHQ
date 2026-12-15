@@ -22,8 +22,18 @@
 @container page (max-width: 900px) {
   .links { gap: var(--space-3); }
 }
+.whenOpen, .menu[open] .whenClosed { display: none; }
+.menu[open] .whenOpen { display: inline; }
+
+/* Phones: logo and Menu on one row; the booking button lives in the phone bar instead.
+   The menu opens as a full-width panel under the header, inside the page gutters. */
 @container page (max-width: 760px) {
-  .links { gap: var(--space-3); font-size: 13.5px; line-height: 1.45; }
-  .link { display: none; }
-  .menu { display: block; }
+  .header { position: relative; flex-wrap: nowrap; }
+  .links { gap: var(--space-3); font-size: 15px; line-height: 1.45; }
+  .link, .cta { display: none; }
+  .menu { display: block; position: static; }
+  .menuButton { font-size: 15px; }
+  .menuPanel { left: var(--gutter-phone); right: var(--gutter-phone); top: calc(100% - var(--space-4)); min-width: 0; padding: var(--space-2) var(--space-6); box-shadow: var(--shadow-card); }
+  .menuPanel a { min-height: var(--space-12); font-size: 17px; text-decoration: none; border-bottom: 1px solid var(--line); }
+  .menuPanel a:last-child { border-bottom: 0; }
 }

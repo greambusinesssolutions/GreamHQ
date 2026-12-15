@@ -10,5 +10,13 @@
 .foot a:hover, .foot button:hover { color: var(--ink-on-dark); }
 .foot button { text-decoration: underline; }
 .base { padding-top: var(--space-6); padding-bottom: var(--space-12); border-top: 1px solid var(--line-on-dark); font: 400 13.5px / 1.45 var(--font-sans); }
-/* Phones: room at the bottom so the fixed booking bar never covers the footer. */
-@container page (max-width: 760px) { .base { padding-bottom: calc(var(--space-12) + var(--space-18)); } }
+/* Phones: room at the bottom so the fixed booking bar never covers the footer;
+   the link lists sit two to a row, and each link is a full-height tap target. */
+@container page (max-width: 760px) {
+  .base { padding-bottom: calc(var(--space-12) + var(--space-18)); }
+  .cols { gap: var(--space-8) var(--space-6); }
+  .brand { flex-basis: 100%; }
+  .col { flex: 1 1 140px; gap: 0; }
+  .h { margin-bottom: var(--space-2); }
+  .col a, .col button { display: flex; align-items: center; min-height: var(--touch-min); }
+}

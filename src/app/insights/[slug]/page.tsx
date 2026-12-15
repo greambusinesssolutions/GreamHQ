@@ -52,7 +52,7 @@ export default async function Article({ params }: Params) {
               <div className={s.check}>
                 <p className={s.checkH}>Where is your business losing time and money?</p>
                 <p className={s.checkText}>Find out in a free 20-minute business check.</p>
-                <Link className={s.checkBtn} href={bookHref}>Book a free business check</Link>
+                <Link className={s.checkBtn} href={bookHref} data-primary>Book a free business check</Link>
               </div>
             </div>
           </aside>
