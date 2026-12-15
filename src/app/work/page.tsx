@@ -2,10 +2,8 @@ import Hero from "@/components/Hero";
 import Section, { SplitSection, SectionHead, SplitHead } from "@/components/Section";
 import FeedPanel from "@/components/FeedPanel";
 import Rows from "@/components/Rows";
-import Card from "@/components/Card";
 import CTABand from "@/components/CTABand";
 import { demo } from "@/content/demo";
-import { bookHref } from "@/data/nav";
 import { pageMeta } from "@/lib/seo";
 import s from "./work.module.css";
 
@@ -75,13 +73,24 @@ export default function Work() {
         ) }}
       />
 
-      <Section ground="sage" labelledBy="more-h">
-        <SectionHead id="more-h" title="More of our work" />
-        <div className={s.grid}>
-          <Card rule label="Ply Oil Services" title="A client for over two years" text="We have looked after this company's online presence for two years. When they needed more, they came back to us." className={s.card} />
-          <Card rule href={bookHref} label="Free business check" title="Your business next" text="Tell us what is slowing you down, and we will show you what we would change." className={s.card} />
-        </div>
-      </Section>
+      <SplitSection
+        ground="sage"
+        labelledBy="ply-h"
+        left={{ basis: 400, children: <SplitHead id="ply-h" title="Credible from day one" lede="Ply Oil Services, an oil and gas services company in Lagos, founded in 2022. A client since 2025." /> }}
+        right={{ grow: 1.1, basis: 480, children: (
+          <>
+            <Rows
+              items={[
+                { title: "The goal", text: "Look established from the start. In oil and gas, partners, clients and financiers check who is behind a company before they agree to meet." },
+                { title: "What we put in place", text: "A company website that shows what Ply Oil does, its commitments on safety and the environment, and the leadership and board behind it, with a direct line to the office." },
+                { title: "A reason to come back", text: "Live crude oil prices and the naira to dollar rate on every page: the numbers their industry checks every day." },
+                { title: "Still with us", text: "We keep it running and up to date as the company grows, from new services to changes in its leadership. When they needed more, they came back to us." },
+              ]}
+            />
+            <a className={s.visit} href="https://www.plyoilservices.com" target="_blank" rel="noopener">Visit plyoilservices.com</a>
+          </>
+        ) }}
+      />
 
       <CTABand heading="Want results like these?" />
     </>
