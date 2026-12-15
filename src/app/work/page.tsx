@@ -76,7 +76,7 @@ export default function Work() {
       <SplitSection
         ground="sage"
         labelledBy="ply-h"
-        left={{ basis: 400, children: <SplitHead id="ply-h" title="A website their market checks every day" lede="Ply Oil Services, an oil and gas services company in Lagos, founded in 2022. A client since 2025." /> }}
+        left={{ basis: 400, children: <SplitHead id="ply-h" title="Their market checks in with Ply Oil every day" lede="Ply Oil Services, an oil and gas services company in Lagos, founded in 2022. A client since 2025." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <>
             <FeedPanel
@@ -92,7 +92,7 @@ export default function Work() {
               <Rows
                 items={[
                   { title: "The goal", text: "Look established from the start. In oil and gas, partners, clients and financiers check who is behind a company before they agree to meet." },
-                  { title: "A reason to come back", text: "Crude oil prices and the naira to dollar rate are the numbers their industry checks every day. Now people come to Ply Oil's website to check them." },
+                  { title: "A reason to come back", text: "Crude oil prices and the naira to dollar rate are the numbers their industry checks every day. Now people come to Ply Oil to check them." },
                   { title: "Why it pays", text: "Every return visit puts Ply Oil's name in front of the partners and clients it wants to work with, and shows a company that follows the market as closely as they do." },
                   { title: "Everything else they need", text: "What Ply Oil does, its commitments on safety and the environment, the leadership and board behind it, and a direct line to the office." },
                   { title: "Still with us", text: "We keep it running and up to date as the company grows, from new services to changes in its leadership. When they needed more, they came back to us." },
