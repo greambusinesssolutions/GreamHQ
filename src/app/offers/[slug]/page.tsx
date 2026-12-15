@@ -81,7 +81,7 @@ export default async function Offer({ params }: Params) {
       )}
 
       <Section labelledBy="steps-h">
-        <SectionHead id="steps-h" title={o.steps.heading} />
+        <SectionHead id="steps-h" title={o.steps.heading} lede="You know what it is worth to your business before you pay anything." />
         <Steps items={priced(o.steps.items)} />
         {o.steps.cta && (
           <div className={s.cta}>

@@ -91,7 +91,7 @@ export default function Home() {
       />
 
       <Section ground="mist" labelledBy="how-h">
-        <SectionHead id="how-h" title="How it works" />
+        <SectionHead id="how-h" title="How it works" lede="You know what it is worth to your business before you pay anything." />
         <Steps
           items={[
             { title: "Free business check", text: "20 minutes. We find where time and money are being lost, and what it is worth." },
