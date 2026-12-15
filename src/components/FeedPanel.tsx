@@ -1,13 +1,13 @@
 import ExampleTag from "./ExampleTag";
 import s from "./FeedPanel.module.css";
 
-/** An example panel of time-stamped lines, each under a rule. Marked EXAMPLE. */
-export default function FeedPanel({ title, items }: { title: string; items: { time: string; text: string }[] }) {
+/** A panel of labelled lines, each under a rule. Marked EXAMPLE unless `tag` says what it is (e.g. LIVE for a real feature). */
+export default function FeedPanel({ title, items, tag }: { title: string; items: { time: string; text: string }[]; tag?: string }) {
   return (
-    <figure className={s.panel} aria-label={`${title}, example`}>
+    <figure className={s.panel} aria-label={tag ? title : `${title}, example`}>
       <div className={s.head}>
         <span className={s.title}>{title}</span>
-        <ExampleTag className={s.tag} />
+        <ExampleTag className={s.tag}>{tag ?? "EXAMPLE"}</ExampleTag>
       </div>
       <ul className={s.list}>
         {items.map((x) => (

@@ -76,17 +76,29 @@ export default function Work() {
       <SplitSection
         ground="sage"
         labelledBy="ply-h"
-        left={{ basis: 400, children: <SplitHead id="ply-h" title="Credible from day one" lede="Ply Oil Services, an oil and gas services company in Lagos, founded in 2022. A client since 2025." /> }}
+        left={{ basis: 400, children: <SplitHead id="ply-h" title="A website their market checks every day" lede="Ply Oil Services, an oil and gas services company in Lagos, founded in 2022. A client since 2025." /> }}
         right={{ grow: 1.1, basis: 480, children: (
           <>
-            <Rows
+            <FeedPanel
+              title="On every page of plyoilservices.com"
+              tag="LIVE"
               items={[
-                { title: "The goal", text: "Look established from the start. In oil and gas, partners, clients and financiers check who is behind a company before they agree to meet." },
-                { title: "What we put in place", text: "A company website that shows what Ply Oil does, its commitments on safety and the environment, and the leadership and board behind it, with a direct line to the office." },
-                { title: "A reason to come back", text: "Live crude oil prices and the naira to dollar rate on every page: the numbers their industry checks every day." },
-                { title: "Still with us", text: "We keep it running and up to date as the company grows, from new services to changes in its leadership. When they needed more, they came back to us." },
+                { time: "Brent crude", text: "Today's price" },
+                { time: "WTI crude", text: "Today's price" },
+                { time: "Naira to dollar", text: "Today's exchange rate" },
               ]}
             />
+            <div className={s.plyRows}>
+              <Rows
+                items={[
+                  { title: "The goal", text: "Look established from the start. In oil and gas, partners, clients and financiers check who is behind a company before they agree to meet." },
+                  { title: "A reason to come back", text: "Crude oil prices and the naira to dollar rate are the numbers their industry checks every day. Now people come to Ply Oil's website to check them." },
+                  { title: "Why it pays", text: "Every return visit puts Ply Oil's name in front of the partners and clients it wants to work with, and shows a company that follows the market as closely as they do." },
+                  { title: "Everything else they need", text: "What Ply Oil does, its commitments on safety and the environment, the leadership and board behind it, and a direct line to the office." },
+                  { title: "Still with us", text: "We keep it running and up to date as the company grows, from new services to changes in its leadership. When they needed more, they came back to us." },
+                ]}
+              />
+            </div>
             <a className={s.visit} href="https://www.plyoilservices.com" target="_blank" rel="noopener">Visit plyoilservices.com</a>
           </>
         ) }}
